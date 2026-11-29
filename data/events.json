@@ -1,35 +1,35 @@
 {
- "updated": "2026-11-28T05:46:29+00:00",
+ "updated": "2026-11-29T05:45:46+00:00",
  "sources": {
   "Rossocorsa": {
    "ok": true,
    "count": 2,
-   "last_success": "2026-11-28T05:46:29+00:00"
+   "last_success": "2026-11-29T05:45:46+00:00"
   },
   "Gully Racing": {
    "ok": true,
    "count": 3,
-   "last_success": "2026-11-28T05:46:29+00:00"
+   "last_success": "2026-11-29T05:45:46+00:00"
   },
   "Rehm Race Days": {
    "ok": true,
    "count": 11,
-   "last_success": "2026-11-28T05:46:29+00:00"
+   "last_success": "2026-11-29T05:45:46+00:00"
   },
   "Promoracing": {
    "ok": true,
    "count": 6,
-   "last_success": "2026-11-28T05:46:29+00:00"
+   "last_success": "2026-11-29T05:45:46+00:00"
   },
   "Actionbike": {
    "ok": true,
    "count": 11,
-   "last_success": "2026-11-28T05:46:29+00:00"
+   "last_success": "2026-11-29T05:45:46+00:00"
   },
   "CR Moto": {
    "ok": true,
    "count": 49,
-   "last_success": "2026-11-28T05:46:29+00:00"
+   "last_success": "2026-11-29T05:45:46+00:00"
   }
  },
  "events": [
@@ -54,7 +54,7 @@
    "circuit": "Cartagena",
    "date_start": "2026-12-27",
    "date_end": "2026-12-31",
-   "event_type": "4h Endurance",
+   "event_type": "4h Endurance with LeMans Start",
    "prices": [
     {
      "label": "Event: Cartagena IV",
@@ -63,7 +63,7 @@
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/90_Timetable_Cartagena_27.-31.12.2026.pdf",
-   "notes": "Briefing in tedesco, inglese, italiano e francese. Partenza LeMans. Massimo 25 piloti per gruppo."
+   "notes": "Briefing in DE, EN, IT, FR. Massimo 25 piloti per gruppo."
   },
   {
    "organizer": "Rehm Race Days",
@@ -73,15 +73,15 @@
    "event_type": "Races & Endurances",
    "prices": [
     {
-     "label": "30-31.12.2026 (2 giorni)",
+     "label": "Event 30.+31.12.2026",
      "amount_eur": 540
     },
     {
-     "label": "27-29.12.2026 (3 giorni)",
+     "label": "Event 27.-29.12.2026",
      "amount_eur": 790
     },
     {
-     "label": "27-31.12.2026 (5 giorni)",
+     "label": "Event 27.-31.12.2026",
      "amount_eur": 1290
     }
    ],
@@ -119,7 +119,7 @@
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/100_Timetable_Monteblanco_18.01.-20.0.2027.pdf",
-   "notes": "Briefing in tedesco, inglese, italiano, spagnolo e francese. MotoGP e LeMans Starts."
+   "notes": "Briefing in DE, EN, IT, ES, FR. MotoGP & LeMans Starts."
   },
   {
    "organizer": "Rehm Race Days",
@@ -135,7 +135,7 @@
    ],
    "availability": "disponibile",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/101_Timetable_Jerez_22.-24.01.2027.pdf",
-   "notes": "Briefing in tedesco, francese, italiano, spagnolo e inglese. Guida in gruppi di velocità. Pochi biglietti disponibili."
+   "notes": "Solo pochi biglietti disponibili. Briefing in DE, FR, IT, ES, EN. Riding in speed groups."
   },
   {
    "organizer": "Rossocorsa",
@@ -194,17 +194,17 @@
    "event_type": "Riding split into Skill/ability Groups",
    "prices": [
     {
-     "label": "prezzo indicato (primo valore)",
+     "label": "prezzo (primo valore indicato)",
      "amount_eur": 990.0
     },
     {
-     "label": "prezzo indicato (secondo valore)",
+     "label": "prezzo (secondo valore indicato)",
      "amount_eur": 1040.0
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.actionbike.de/en/events/sessions/event-02-andalucia-incl-transport",
-   "notes": "Evento con trasporto incluso. Il significato dei due prezzi non è specificato."
+   "notes": "Evento con trasporto incluso (incl. Transport)."
   },
   {
    "organizer": "Gully Racing",
@@ -215,11 +215,11 @@
    "prices": [
     {
      "label": "Prezzo promozionale 3 giorni",
-     "amount_eur": 759.0
+     "amount_eur": 759
     },
     {
      "label": "Prezzo intero 3 giorni",
-     "amount_eur": 779.0
+     "amount_eur": 779
     }
    ],
    "availability": "non_indicata",
@@ -240,7 +240,7 @@
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/108_Timetable_Cartagena_25.-27.02.2027.pdf",
-   "notes": "Briefing in tedesco, inglese, italiano, spagnolo e francese."
+   "notes": "Briefing in DE, EN, IT, ES, FR."
   },
   {
    "organizer": "Rossocorsa",
@@ -299,17 +299,17 @@
    "event_type": "Riding split into Skill/ability Groups",
    "prices": [
     {
-     "label": "prezzo indicato (primo valore)",
+     "label": "prezzo (primo valore indicato)",
      "amount_eur": 850.0
     },
     {
-     "label": "prezzo indicato (secondo valore)",
+     "label": "prezzo (secondo valore indicato)",
      "amount_eur": 890.0
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.actionbike.de/en/events/sessions/event-03-misano",
-   "notes": "Il significato dei due prezzi non è specificato nella pagina."
+   "notes": null
   },
   {
    "organizer": "Rehm Race Days",
@@ -325,7 +325,7 @@
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/105_Timetable_Rijeka_26.-28.03.2027.pdf",
-   "notes": "MotoGP e LeMans Starts."
+   "notes": "MotoGP & LeMans Starts."
   },
   {
    "organizer": "CR Moto",
@@ -387,17 +387,17 @@
    "event_type": "Combi Race Weekend/Free Riding",
    "prices": [
     {
-     "label": "prezzo indicato (primo valore)",
+     "label": "prezzo (primo valore indicato)",
      "amount_eur": 595.0
     },
     {
-     "label": "prezzo indicato (secondo valore)",
+     "label": "prezzo (secondo valore indicato)",
      "amount_eur": 660.0
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.actionbike.de/en/events/sessions/event-04-rijeka",
-   "notes": "Il significato dei due prezzi non è specificato nella pagina."
+   "notes": null
   },
   {
    "organizer": "CR Moto",
@@ -460,11 +460,11 @@
    "prices": [
     {
      "label": "Prezzo scontato",
-     "amount_eur": 919.0
+     "amount_eur": 919
     },
     {
      "label": "Prezzo intero",
-     "amount_eur": 959.0
+     "amount_eur": 959
     }
    ],
    "availability": "non_indicata",
@@ -507,7 +507,7 @@
   },
   {
    "organizer": "CR Moto",
-   "circuit": "Rijeka",
+   "circuit": "Grobnik",
    "date_start": "2027-05-03",
    "date_end": "2027-05-05",
    "event_type": null,
@@ -531,17 +531,17 @@
    "event_type": null,
    "prices": [
     {
-     "label": "prezzo indicato (primo valore)",
+     "label": "prezzo (primo valore indicato)",
      "amount_eur": 590.0
     },
     {
-     "label": "prezzo indicato (secondo valore)",
+     "label": "prezzo (secondo valore indicato)",
      "amount_eur": 650.0
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.actionbike.de/en/events/sessions/event-05-tazio-nuvolari",
-   "notes": "Il significato dei due prezzi non è specificato nella pagina."
+   "notes": null
   },
   {
    "organizer": "CR Moto",
@@ -609,10 +609,10 @@
      "amount_eur": 185
     }
    ],
-   "availability": "disponibile",
+   "availability": "esaurito",
    "url": "https://www.crmoto.eu/en/users/loginOrRegister?redirect=%2Fen%2Fevents%2Fregister%2F1190",
    "notes": "Prezzo valido fino all'8 febbraio 2027; prezzo barrato 289 €",
-   "status_label": "80% o più prenotato",
+   "status_label": "Sold out / lista d'attesa",
    "status_level": "bad"
   },
   {
@@ -635,7 +635,7 @@
   },
   {
    "organizer": "CR Moto",
-   "circuit": "Cremona Circuit",
+   "circuit": "Cremona",
    "date_start": "2027-05-31",
    "date_end": "2027-06-02",
    "event_type": null,
@@ -731,17 +731,17 @@
    "event_type": null,
    "prices": [
     {
-     "label": "prezzo indicato (primo valore)",
+     "label": "prezzo (primo valore indicato)",
      "amount_eur": 495.0
     },
     {
-     "label": "prezzo indicato (secondo valore)",
+     "label": "prezzo (secondo valore indicato)",
      "amount_eur": 560.0
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.actionbike.de/en/events/sessions/event-06-rijeka",
-   "notes": "Il significato dei due prezzi non è specificato nella pagina."
+   "notes": null
   },
   {
    "organizer": "CR Moto",
@@ -775,7 +775,7 @@
    ],
    "availability": "disponibile",
    "url": "https://www.crmoto.eu/en/users/loginOrRegister?redirect=%2Fen%2Fevents%2Fregister%2F1206",
-   "notes": "Prezzo valido fino all'8 febbraio 2027; prezzo barrato 499 €",
+   "notes": "Richiesto scarico di serie (stock exhaust). Prezzo valido fino all'8 febbraio 2027; prezzo barrato 499 €",
    "status_label": "30% o più prenotato",
    "status_level": "warn"
   },
@@ -897,12 +897,12 @@
    "availability": "disponibile",
    "url": "https://www.crmoto.eu/en/users/loginOrRegister?redirect=%2Fen%2Fevents%2Fregister%2F1203",
    "notes": "Prezzo valido fino all'8 febbraio 2027; prezzo barrato 459 €",
-   "status_label": "Meno del 30% prenotato",
-   "status_level": "ok"
+   "status_label": "30% o più prenotato",
+   "status_level": "warn"
   },
   {
    "organizer": "CR Moto",
-   "circuit": "Rijeka",
+   "circuit": "Grobnik",
    "date_start": "2027-07-05",
    "date_end": "2027-07-07",
    "event_type": null,
@@ -980,17 +980,17 @@
    "event_type": null,
    "prices": [
     {
-     "label": "prezzo indicato (primo valore)",
+     "label": "prezzo (primo valore indicato)",
      "amount_eur": 750.0
     },
     {
-     "label": "prezzo indicato (secondo valore)",
+     "label": "prezzo (secondo valore indicato)",
      "amount_eur": 780.0
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.actionbike.de/en/events/sessions/event-07-most",
-   "notes": "Il significato dei due prezzi non è specificato nella pagina."
+   "notes": null
   },
   {
    "organizer": "CR Moto",
@@ -1138,7 +1138,7 @@
   },
   {
    "organizer": "CR Moto",
-   "circuit": "Rijeka",
+   "circuit": "Grobnik",
    "date_start": "2027-08-19",
    "date_end": "2027-08-20",
    "event_type": null,
@@ -1162,21 +1162,21 @@
    "event_type": null,
    "prices": [
     {
-     "label": "prezzo indicato (primo valore)",
+     "label": "prezzo (primo valore indicato)",
      "amount_eur": 790.0
     },
     {
-     "label": "prezzo indicato (secondo valore)",
+     "label": "prezzo (secondo valore indicato)",
      "amount_eur": 840.0
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.actionbike.de/en/events/sessions/event-08-brno",
-   "notes": "Il significato dei due prezzi non è specificato nella pagina."
+   "notes": null
   },
   {
    "organizer": "CR Moto",
-   "circuit": "Rijeka",
+   "circuit": "Grobnik",
    "date_start": "2027-08-21",
    "date_end": "2027-08-22",
    "event_type": null,
@@ -1303,17 +1303,17 @@
    "event_type": null,
    "prices": [
     {
-     "label": "prezzo indicato (primo valore)",
+     "label": "prezzo (primo valore indicato)",
      "amount_eur": 489.0
     },
     {
-     "label": "prezzo indicato (secondo valore)",
+     "label": "prezzo (secondo valore indicato)",
      "amount_eur": 539.0
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.actionbike.de/en/events/sessions/event-09-pannoniaring",
-   "notes": "Il significato dei due prezzi non è specificato nella pagina."
+   "notes": null
   },
   {
    "organizer": "CR Moto",
@@ -1359,17 +1359,17 @@
    "event_type": "Combi Race Weekend/Free Riding",
    "prices": [
     {
-     "label": "prezzo indicato (primo valore)",
+     "label": "prezzo (primo valore indicato)",
      "amount_eur": 540.0
     },
     {
-     "label": "prezzo indicato (secondo valore)",
+     "label": "prezzo (secondo valore indicato)",
      "amount_eur": 590.0
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.actionbike.de/en/events/sessions/event-11-rijeka",
-   "notes": "Il significato dei due prezzi non è specificato nella pagina. Date in parziale sovrapposizione con l'evento 10."
+   "notes": null
   },
   {
    "organizer": "Actionbike",
@@ -1379,7 +1379,7 @@
    "event_type": null,
    "prices": [
     {
-     "label": "prezzo indicato",
+     "label": "prezzo",
      "amount_eur": 530.0
     }
    ],
@@ -1396,11 +1396,11 @@
    "prices": [
     {
      "label": "Prezzo scontato 3 giorni",
-     "amount_eur": 719.0
+     "amount_eur": 719
     },
     {
      "label": "Prezzo intero 3 giorni",
-     "amount_eur": 759.0
+     "amount_eur": 759
     }
    ],
    "availability": "non_indicata",
