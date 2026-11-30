@@ -1,20 +1,20 @@
 {
- "updated": "2026-11-29T16:21:45+00:00",
+ "updated": "2026-11-30T05:57:51+00:00",
  "sources": {
   "Rossocorsa": {
    "ok": true,
    "count": 2,
-   "last_success": "2026-11-29T16:21:45+00:00"
+   "last_success": "2026-11-30T05:57:51+00:00"
   },
   "Gully Racing": {
    "ok": true,
    "count": 3,
-   "last_success": "2026-11-29T16:21:45+00:00"
+   "last_success": "2026-11-30T05:57:51+00:00"
   },
   "Rehm Race Days": {
    "ok": true,
    "count": 11,
-   "last_success": "2026-11-29T16:21:45+00:00"
+   "last_success": "2026-11-30T05:57:51+00:00"
   },
   "Promoracing": {
    "ok": false,
@@ -25,12 +25,12 @@
   "Actionbike": {
    "ok": true,
    "count": 11,
-   "last_success": "2026-11-29T16:21:45+00:00"
+   "last_success": "2026-11-30T05:57:51+00:00"
   },
   "CR Moto": {
    "ok": true,
    "count": 49,
-   "last_success": "2026-11-29T16:21:45+00:00"
+   "last_success": "2026-11-30T05:57:51+00:00"
   }
  },
  "events": [
@@ -42,29 +42,29 @@
    "event_type": null,
    "prices": [
     {
-     "label": "Evento Cartagena III",
+     "label": "Event: Cartagena III",
      "amount_eur": 540.0
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/89_Timetable_Cartagena_22.-25.12.2026.pdf",
-   "notes": "Massimo 25 piloti per gruppo. Trasporto A/R con inoltro Cartagena-Valencia disponibile."
+   "notes": "Massimo 25 piloti per gruppo; disponibile opzione transport roundtrip Cartagena-Valencia (prezzo non indicato)"
   },
   {
    "organizer": "Rehm Race Days",
    "circuit": "Cartagena",
    "date_start": "2026-12-27",
    "date_end": "2026-12-31",
-   "event_type": "4h Endurance con LeMans Start",
+   "event_type": "4h Endurance",
    "prices": [
     {
-     "label": "Evento Cartagena IV",
+     "label": "Event: Cartagena IV",
      "amount_eur": 760.0
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/90_Timetable_Cartagena_27.-31.12.2026.pdf",
-   "notes": "Briefing in DE, EN, IT, FR. Massimo 25 piloti per gruppo."
+   "notes": "LeMans Start; briefing in DE, EN, IT, FR; massimo 25 piloti per gruppo"
   },
   {
    "organizer": "Rehm Race Days",
@@ -74,21 +74,21 @@
    "event_type": "Races & Endurances",
    "prices": [
     {
-     "label": "Evento Valencia II, 30.+31.12.2026",
+     "label": "Event Valencia II, 30.-31.12.2026",
      "amount_eur": 540.0
     },
     {
-     "label": "Evento Valencia II, 27.-29.12.2026",
+     "label": "Event Valencia II, 27.-29.12.2026",
      "amount_eur": 790.0
     },
     {
-     "label": "Evento Valencia II, 27.-31.12.2026",
+     "label": "Event Valencia II, 27.-31.12.2026",
      "amount_eur": 1290.0
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/91_Timetable_Valencia_27.-31.12.2026.pdf",
-   "notes": "Opzioni di periodo con trasporto A/R Valencia-Cartagena disponibile."
+   "notes": "Tariffe per periodo; disponibile opzione transport roundtrip Valencia-Cartagena (prezzo non indicato)"
   },
   {
    "organizer": "Rehm Race Days",
@@ -98,13 +98,13 @@
    "event_type": null,
    "prices": [
     {
-     "label": "Evento Cartagena I",
+     "label": "Event: Cartagena I",
      "amount_eur": 590.0
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/92_Timetable_Cartagena_02.-05.01.2027.pdf",
-   "notes": "Massimo 25 piloti per gruppo. Trasporto A/R Cartagena-Monteblanco disponibile."
+   "notes": "Massimo 25 piloti per gruppo; disponibile opzione transport roundtrip Cartagena-Monteblanco (prezzo non indicato)"
   },
   {
    "organizer": "Rehm Race Days",
@@ -114,13 +114,13 @@
    "event_type": "Endurance 2h",
    "prices": [
     {
-     "label": "Evento Monteblanco",
+     "label": "Event: Monteblanco",
      "amount_eur": 630.0
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/100_Timetable_Monteblanco_18.01.-20.0.2027.pdf",
-   "notes": "Briefing in DE, EN, IT, ES, FR. MotoGP e LeMans Starts. Opzioni di trasporto disponibili."
+   "notes": "MotoGP & LeMans Starts; briefing in DE, EN, IT, ES, FR; opzioni transport (prezzo non indicato)"
   },
   {
    "organizer": "Rehm Race Days",
@@ -130,13 +130,13 @@
    "event_type": null,
    "prices": [
     {
-     "label": "Evento Jerez I",
+     "label": "Event: Jerez I",
      "amount_eur": 790.0
     }
    ],
    "availability": "disponibile",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/101_Timetable_Jerez_22.-24.01.2027.pdf",
-   "notes": "Pochi biglietti disponibili. Riding in speed groups. Briefing in DE, FR, IT, ES, EN."
+   "notes": "Riding in speed groups; briefing in DE, FR, IT, ES, EN; solo pochi biglietti disponibili"
   },
   {
    "organizer": "Rossocorsa",
@@ -152,7 +152,7 @@
    ],
    "availability": "non_indicata",
    "url": "https://www.rossocorsaonline.com/prove/detail/391",
-   "notes": null
+   "notes": "Tipo di evento non specificato nella pagina. Prezzo indicato come 'a partire da'."
   },
   {
    "organizer": "Promoracing",
@@ -195,13 +195,13 @@
    "event_type": "Riding split into Skill/ability Groups",
    "prices": [
     {
-     "label": "prezzo",
+     "label": "Event 02 incl. trasporto",
      "amount_eur": 1040.0
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.actionbike.de/en/events/sessions/event-02-andalucia-incl-transport",
-   "notes": "Evento con trasporto incluso (come indicato nel titolo)."
+   "notes": "Include il trasporto."
   },
   {
    "organizer": "Gully Racing",
@@ -212,11 +212,11 @@
    "prices": [
     {
      "label": "Prezzo promozionale 3 giorni",
-     "amount_eur": 759.0
+     "amount_eur": 759
     },
     {
      "label": "Prezzo intero 3 giorni",
-     "amount_eur": 779.0
+     "amount_eur": 779
     }
    ],
    "availability": "non_indicata",
@@ -231,13 +231,13 @@
    "event_type": null,
    "prices": [
     {
-     "label": "Evento Cartagena II",
+     "label": "Event: Cartagena II",
      "amount_eur": 480.0
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/108_Timetable_Cartagena_25.-27.02.2027.pdf",
-   "notes": "Briefing in DE, EN, IT, ES, FR."
+   "notes": "Briefing in DE, EN, IT, ES, FR"
   },
   {
    "organizer": "Rossocorsa",
@@ -253,7 +253,7 @@
    ],
    "availability": "non_indicata",
    "url": "https://www.rossocorsaonline.com/prove/detail/393",
-   "notes": null
+   "notes": "Tipo di evento non specificato nella pagina. Prezzo indicato come 'a partire da'."
   },
   {
    "organizer": "Promoracing",
@@ -296,7 +296,7 @@
    "event_type": "Riding split into Skill/ability Groups",
    "prices": [
     {
-     "label": "prezzo",
+     "label": "Event 03",
      "amount_eur": 890.0
     }
    ],
@@ -312,13 +312,13 @@
    "event_type": "Endurance 2h",
    "prices": [
     {
-     "label": "Evento Rijeka I",
+     "label": "Event: Rijeka I",
      "amount_eur": 590.0
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/105_Timetable_Rijeka_26.-28.03.2027.pdf",
-   "notes": "MotoGP e LeMans Starts."
+   "notes": "MotoGP & LeMans Starts"
   },
   {
    "organizer": "CR Moto",
@@ -346,13 +346,13 @@
    "event_type": null,
    "prices": [
     {
-     "label": "Evento Portimao I",
+     "label": "Event: Portimao I",
      "amount_eur": 890.0
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/109_Timetable_Portimao_03.-05.04.2027.pdf",
-   "notes": "Opzioni disponibili: box (Perfect Box by Alf) e trasporto A/R, prezzi non indicati."
+   "notes": "Opzioni extra disponibili (prezzi non indicati): boxen PT, Perfect Box by Alf, transport roundtrip PT"
   },
   {
    "organizer": "CR Moto",
@@ -380,7 +380,7 @@
    "event_type": "Combi Race Weekend/Free Riding",
    "prices": [
     {
-     "label": "prezzo",
+     "label": "Event 04",
      "amount_eur": 660.0
     }
    ],
@@ -397,7 +397,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 185
+     "amount_eur": 195
     }
    ],
    "availability": "disponibile",
@@ -414,13 +414,13 @@
    "event_type": null,
    "prices": [
     {
-     "label": "Evento Aragon I",
+     "label": "Event: Aragon I",
      "amount_eur": 840.0
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/11/110_Timetable_Aragon_22.-24.04.2027.pdf",
-   "notes": "Trasporto A/R disponibile (Aragon-Barcelona o ex Lager Cartagena). Disclaimer disponibile."
+   "notes": "Opzioni transport (prezzo non indicato): Aragon-Barcelona; ex Lager Cartagena"
   },
   {
    "organizer": "CR Moto",
@@ -431,7 +431,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 245
+     "amount_eur": 259
     }
    ],
    "availability": "disponibile",
@@ -449,11 +449,11 @@
    "prices": [
     {
      "label": "Prezzo scontato",
-     "amount_eur": 919.0
+     "amount_eur": 919
     },
     {
      "label": "Prezzo intero",
-     "amount_eur": 959.0
+     "amount_eur": 959
     }
    ],
    "availability": "non_indicata",
@@ -468,13 +468,13 @@
    "event_type": null,
    "prices": [
     {
-     "label": "Evento Barcelona",
+     "label": "Event: Barcelona",
      "amount_eur": 970.0
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/11/111_Timetable_Barcelona_27.-29.04.2027.pdf",
-   "notes": "Trasporto A/R ex Lager Cartagena disponibile. Responsabilità web disponibile."
+   "notes": "Opzione transport roundtrip ex Lager Cartagena (prezzo non indicato)"
   },
   {
    "organizer": "CR Moto",
@@ -520,7 +520,7 @@
    "event_type": null,
    "prices": [
     {
-     "label": "prezzo",
+     "label": "Event 05",
      "amount_eur": 650.0
     }
    ],
@@ -543,7 +543,7 @@
    "availability": "disponibile",
    "url": "https://www.crmoto.eu/en/users/loginOrRegister?redirect=%2Fen%2Fevents%2Fregister%2F1179",
    "notes": "Prezzo valido fino all'8 febbraio 2027; prezzo barrato 299 €",
-   "status_label": "30% o più prenotato",
+   "status_label": "50% o più prenotato",
    "status_level": "warn"
   },
   {
@@ -591,13 +591,13 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 185
+     "amount_eur": 195
     }
    ],
-   "availability": "esaurito",
+   "availability": "disponibile",
    "url": "https://www.crmoto.eu/en/users/loginOrRegister?redirect=%2Fen%2Fevents%2Fregister%2F1190",
    "notes": "Prezzo valido fino all'8 febbraio 2027; prezzo barrato 289 €",
-   "status_label": "Sold out / lista d'attesa",
+   "status_label": "80% o più prenotato",
    "status_level": "bad"
   },
   {
@@ -609,7 +609,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 245
+     "amount_eur": 259
     }
    ],
    "availability": "disponibile",
@@ -627,7 +627,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 435
+     "amount_eur": 445
     }
    ],
    "availability": "disponibile",
@@ -668,7 +668,7 @@
    ],
    "availability": "esaurito",
    "url": "https://www.crmoto.eu/en/users/loginOrRegister?redirect=%2Fen%2Fevents%2Fregister%2F1217",
-   "notes": "Prezzo valido fino all'8 febbraio 2027; prezzo barrato 650 €",
+   "notes": "Prezzo valido fino al 7 dicembre 2026; prezzo barrato 650 €",
    "status_label": "Sold out / lista d'attesa",
    "status_level": "bad"
   },
@@ -681,7 +681,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 170
+     "amount_eur": 180
     }
    ],
    "availability": "disponibile",
@@ -716,7 +716,7 @@
    "event_type": null,
    "prices": [
     {
-     "label": "prezzo",
+     "label": "Event 06",
      "amount_eur": 560.0
     }
    ],
@@ -756,7 +756,7 @@
    ],
    "availability": "disponibile",
    "url": "https://www.crmoto.eu/en/users/loginOrRegister?redirect=%2Fen%2Fevents%2Fregister%2F1206",
-   "notes": "Scarico di serie richiesto. Prezzo valido fino all'8 febbraio 2027; prezzo barrato 499 €",
+   "notes": "Scarico di serie (stock exhaust). Prezzo valido fino all'8 febbraio 2027; prezzo barrato 499 €",
    "status_label": "30% o più prenotato",
    "status_level": "warn"
   },
@@ -829,8 +829,8 @@
    "availability": "disponibile",
    "url": "https://www.crmoto.eu/en/users/loginOrRegister?redirect=%2Fen%2Fevents%2Fregister%2F1193",
    "notes": "Prezzo valido fino all'8 febbraio 2027; prezzo barrato 276 €",
-   "status_label": "Meno del 30% prenotato",
-   "status_level": "ok"
+   "status_label": "30% o più prenotato",
+   "status_level": "warn"
   },
   {
    "organizer": "CR Moto",
@@ -896,8 +896,8 @@
    "availability": "disponibile",
    "url": "https://www.crmoto.eu/en/users/loginOrRegister?redirect=%2Fen%2Fevents%2Fregister%2F1211",
    "notes": "Prezzo valido fino all'8 febbraio 2027; prezzo barrato 399 €",
-   "status_label": "Meno del 30% prenotato",
-   "status_level": "ok"
+   "status_label": "30% o più prenotato",
+   "status_level": "warn"
   },
   {
    "organizer": "CR Moto",
@@ -914,8 +914,8 @@
    "availability": "disponibile",
    "url": "https://www.crmoto.eu/en/users/loginOrRegister?redirect=%2Fen%2Fevents%2Fregister%2F1194",
    "notes": "Prezzo valido fino all'8 febbraio 2027; prezzo barrato 289 €",
-   "status_label": "Meno del 30% prenotato",
-   "status_level": "ok"
+   "status_label": "30% o più prenotato",
+   "status_level": "warn"
   },
   {
    "organizer": "CR Moto",
@@ -961,7 +961,7 @@
    "event_type": null,
    "prices": [
     {
-     "label": "prezzo",
+     "label": "Event 07",
      "amount_eur": 780.0
     }
    ],
@@ -978,7 +978,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 689
+     "amount_eur": 699
     }
    ],
    "availability": "disponibile",
@@ -1014,7 +1014,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 366
+     "amount_eur": 399
     }
    ],
    "availability": "disponibile",
@@ -1139,7 +1139,7 @@
    "event_type": null,
    "prices": [
     {
-     "label": "prezzo",
+     "label": "Event 08",
      "amount_eur": 840.0
     }
    ],
@@ -1162,8 +1162,8 @@
    "availability": "disponibile",
    "url": "https://www.crmoto.eu/en/users/loginOrRegister?redirect=%2Fen%2Fevents%2Fregister%2F1213",
    "notes": "Prezzo valido fino all'8 febbraio 2027; prezzo barrato 355 €",
-   "status_label": "Meno del 30% prenotato",
-   "status_level": "ok"
+   "status_label": "30% o più prenotato",
+   "status_level": "warn"
   },
   {
    "organizer": "CR Moto",
@@ -1276,7 +1276,7 @@
    "event_type": null,
    "prices": [
     {
-     "label": "prezzo",
+     "label": "Event 09",
      "amount_eur": 489.0
     },
     {
@@ -1332,13 +1332,13 @@
    "event_type": "Combi Race Weekend/Free Riding",
    "prices": [
     {
-     "label": "prezzo",
+     "label": "Event 11",
      "amount_eur": 590.0
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.actionbike.de/en/events/sessions/event-11-rijeka",
-   "notes": "Data di inizio riportata come 21.10.2027 nella pagina, prima dell'Event 10."
+   "notes": null
   },
   {
    "organizer": "Actionbike",
@@ -1348,7 +1348,7 @@
    "event_type": null,
    "prices": [
     {
-     "label": "prezzo",
+     "label": "Event 10",
      "amount_eur": 530.0
     }
    ],
@@ -1365,11 +1365,11 @@
    "prices": [
     {
      "label": "Prezzo scontato 3 giorni",
-     "amount_eur": 719.0
+     "amount_eur": 719
     },
     {
      "label": "Prezzo intero 3 giorni",
-     "amount_eur": 759.0
+     "amount_eur": 759
     }
    ],
    "availability": "non_indicata",
