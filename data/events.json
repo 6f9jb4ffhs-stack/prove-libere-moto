@@ -1,35 +1,35 @@
 {
- "updated": "2026-12-01T07:02:22+00:00",
+ "updated": "2026-12-02T07:00:24+00:00",
  "sources": {
   "Rossocorsa": {
    "ok": true,
    "count": 2,
-   "last_success": "2026-12-01T07:02:22+00:00"
+   "last_success": "2026-12-02T07:00:24+00:00"
   },
   "Gully Racing": {
    "ok": true,
    "count": 3,
-   "last_success": "2026-12-01T07:02:22+00:00"
+   "last_success": "2026-12-02T07:00:24+00:00"
   },
   "Rehm Race Days": {
    "ok": true,
    "count": 11,
-   "last_success": "2026-12-01T07:02:22+00:00"
+   "last_success": "2026-12-02T07:00:24+00:00"
   },
   "Promoracing": {
    "ok": true,
-   "count": 6,
-   "last_success": "2026-12-01T07:02:22+00:00"
+   "count": 51,
+   "last_success": "2026-12-02T07:00:24+00:00"
   },
   "Actionbike": {
    "ok": true,
    "count": 11,
-   "last_success": "2026-12-01T07:02:22+00:00"
+   "last_success": "2026-12-02T07:00:24+00:00"
   },
   "CR Moto": {
    "ok": true,
    "count": 49,
-   "last_success": "2026-12-01T07:02:22+00:00"
+   "last_success": "2026-12-02T07:00:24+00:00"
   }
  },
  "events": [
@@ -47,14 +47,14 @@
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/89_Timetable_Cartagena_22.-25.12.2026.pdf",
-   "notes": "Massimo 25 piloti per gruppo. Transfer opzionale Cartagena - Valencia disponibile."
+   "notes": "Massimo 25 piloti per gruppo."
   },
   {
    "organizer": "Rehm Race Days",
    "circuit": "Cartagena",
    "date_start": "2026-12-27",
    "date_end": "2026-12-31",
-   "event_type": "4h Endurance",
+   "event_type": "4h Endurance with LeMans Start",
    "prices": [
     {
      "label": "Event Cartagena IV",
@@ -63,7 +63,7 @@
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/90_Timetable_Cartagena_27.-31.12.2026.pdf",
-   "notes": "Briefing in DE, EN, IT, FR. LeMans Start. Massimo 25 piloti per gruppo."
+   "notes": "Briefing in DE, EN, IT, FR. Massimo 25 piloti per gruppo."
   },
   {
    "organizer": "Rehm Race Days",
@@ -73,21 +73,21 @@
    "event_type": "Races & Endurances",
    "prices": [
     {
-     "label": "Event Valencia II, 30-31 dicembre (2 giorni)",
+     "label": "Event Valencia II 30-31.12.2026 (2 giorni)",
      "amount_eur": 540
     },
     {
-     "label": "Event Valencia II, 27-29 dicembre (3 giorni)",
+     "label": "Event Valencia II 27-29.12.2026 (3 giorni)",
      "amount_eur": 790
     },
     {
-     "label": "Event Valencia II, 27-31 dicembre (5 giorni)",
+     "label": "Event Valencia II 27-31.12.2026 (5 giorni)",
      "amount_eur": 1290
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/91_Timetable_Valencia_27.-31.12.2026.pdf",
-   "notes": "Prezzi includono transport roundtrip opzionale Valencia - Cartagena."
+   "notes": "Trasporto Valencia-Cartagena offerto come servizio separato."
   },
   {
    "organizer": "Rehm Race Days",
@@ -103,7 +103,7 @@
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/92_Timetable_Cartagena_02.-05.01.2027.pdf",
-   "notes": "Massimo 25 piloti per gruppo. Transport roundtrip verso Monteblanco disponibile."
+   "notes": "Massimo 25 piloti per gruppo. Trasporto Cartagena-Monteblanco offerto separatamente."
   },
   {
    "organizer": "Rehm Race Days",
@@ -119,7 +119,7 @@
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/100_Timetable_Monteblanco_18.01.-20.0.2027.pdf",
-   "notes": "Briefing in DE, EN, IT, ES, FR. MotoGP & LeMans Starts. Transport opzionale da Cartagena."
+   "notes": "Briefing in DE, EN, IT, ES, FR. MotoGP & LeMans Starts."
   },
   {
    "organizer": "Rehm Race Days",
@@ -135,7 +135,7 @@
    ],
    "availability": "disponibile",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/101_Timetable_Jerez_22.-24.01.2027.pdf",
-   "notes": "Briefing in DE, FR, IT, ES, EN. Guida in gruppi di velocità. Solo pochi biglietti disponibili."
+   "notes": "Rimangono pochi biglietti. Briefing in DE, FR, IT, ES, EN. Riding in speed groups."
   },
   {
    "organizer": "Rossocorsa",
@@ -158,7 +158,7 @@
    "circuit": "Portimao",
    "date_start": "2027-02-08",
    "date_end": "2027-02-08",
-   "event_type": "Prove moto",
+   "event_type": "PROVE MOTO",
    "prices": [],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.690/prove-moto#08",
@@ -169,7 +169,7 @@
    "circuit": "Portimao",
    "date_start": "2027-02-09",
    "date_end": "2027-02-09",
-   "event_type": "Prove moto",
+   "event_type": "PROVE MOTO",
    "prices": [],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.690/prove-moto#09",
@@ -180,7 +180,7 @@
    "circuit": "Portimao",
    "date_start": "2027-02-10",
    "date_end": "2027-02-10",
-   "event_type": "Prove moto",
+   "event_type": "PROVE MOTO",
    "prices": [],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.690/prove-moto#10",
@@ -194,13 +194,13 @@
    "event_type": "Riding split into Skill/ability Groups",
    "prices": [
     {
-     "label": "Prezzo incl. transport",
+     "label": "Prezzo incl. trasporto",
      "amount_eur": 1040
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.actionbike.de/en/events/sessions/event-02-andalucia-incl-transport",
-   "notes": "Prezzo comprensivo di trasporto."
+   "notes": "Versione con trasporto incluso."
   },
   {
    "organizer": "Gully Racing",
@@ -320,6 +320,17 @@
    "notes": "MotoGP & LeMans Starts."
   },
   {
+   "organizer": "Promoracing",
+   "circuit": "Mugello",
+   "date_start": "2027-03-29",
+   "date_end": "2027-03-29",
+   "event_type": "PROVE MOTO ▻ SPECIAL PRICE",
+   "prices": [],
+   "availability": "disponibile",
+   "url": "https://www.promoracing.it/it/calendario/moto.692/prove-moto-▻-special-price#29",
+   "notes": null
+  },
+  {
    "organizer": "CR Moto",
    "circuit": "Aragon",
    "date_start": "2027-04-02",
@@ -351,7 +362,7 @@
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/109_Timetable_Portimao_03.-05.04.2027.pdf",
-   "notes": "Opzioni aggiuntive: box Perfect Box by Alf e transport roundtrip."
+   "notes": "Box e trasporto disponibili come servizi extra."
   },
   {
    "organizer": "CR Moto",
@@ -372,6 +383,28 @@
    "status_level": "ok"
   },
   {
+   "organizer": "Promoracing",
+   "circuit": "Mugello",
+   "date_start": "2027-04-09",
+   "date_end": "2027-04-09",
+   "event_type": "PROVE MOTO ▻ SPECIAL PRICE",
+   "prices": [],
+   "availability": "disponibile",
+   "url": "https://www.promoracing.it/it/calendario/moto.707/prove-moto-▻-special-price#09",
+   "notes": null
+  },
+  {
+   "organizer": "Promoracing",
+   "circuit": "Mugello",
+   "date_start": "2027-04-10",
+   "date_end": "2027-04-10",
+   "event_type": "PROVE MOTO ▻ SPECIAL PRICE",
+   "prices": [],
+   "availability": "disponibile",
+   "url": "https://www.promoracing.it/it/calendario/moto.707/prove-moto-▻-special-price#10",
+   "notes": null
+  },
+  {
    "organizer": "Actionbike",
    "circuit": "Rijeka",
    "date_start": "2027-04-15",
@@ -385,6 +418,39 @@
    ],
    "availability": "non_indicata",
    "url": "https://www.actionbike.de/en/events/sessions/event-04-rijeka",
+   "notes": null
+  },
+  {
+   "organizer": "Promoracing",
+   "circuit": "Cremona",
+   "date_start": "2027-04-16",
+   "date_end": "2027-04-16",
+   "event_type": "PROVE MOTO turni / sessione finale",
+   "prices": [],
+   "availability": "disponibile",
+   "url": "https://www.promoracing.it/it/calendario/moto.708/prove-moto-turni-sessione-finale#16",
+   "notes": null
+  },
+  {
+   "organizer": "Promoracing",
+   "circuit": "Cremona",
+   "date_start": "2027-04-17",
+   "date_end": "2027-04-17",
+   "event_type": "PROVE MOTO turni / sessione finale",
+   "prices": [],
+   "availability": "disponibile",
+   "url": "https://www.promoracing.it/it/calendario/moto.708/prove-moto-turni-sessione-finale#17",
+   "notes": null
+  },
+  {
+   "organizer": "Promoracing",
+   "circuit": "Cremona",
+   "date_start": "2027-04-18",
+   "date_end": "2027-04-18",
+   "event_type": "PROVE MOTO turni / sessione finale",
+   "prices": [],
+   "availability": "disponibile",
+   "url": "https://www.promoracing.it/it/calendario/moto.708/prove-moto-turni-sessione-finale#18",
    "notes": null
   },
   {
@@ -419,7 +485,18 @@
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/11/110_Timetable_Aragon_22.-24.04.2027.pdf",
-   "notes": "Transport roundtrip opzionale da Barcelona o da Cartagena."
+   "notes": null
+  },
+  {
+   "organizer": "Promoracing",
+   "circuit": "Mugello",
+   "date_start": "2027-04-23",
+   "date_end": "2027-04-23",
+   "event_type": "PROVE MOTO turni / sessione finale ▻ SPECIAL PRICE",
+   "prices": [],
+   "availability": "disponibile",
+   "url": "https://www.promoracing.it/it/calendario/moto.709/prove-moto-turni-sessione-finale-▻-special-price#23",
+   "notes": null
   },
   {
    "organizer": "CR Moto",
@@ -460,6 +537,28 @@
    "notes": null
   },
   {
+   "organizer": "Promoracing",
+   "circuit": "Mugello",
+   "date_start": "2027-04-24",
+   "date_end": "2027-04-24",
+   "event_type": "PROVE MOTO turni / sessione finale ▻ SPECIAL PRICE",
+   "prices": [],
+   "availability": "disponibile",
+   "url": "https://www.promoracing.it/it/calendario/moto.709/prove-moto-turni-sessione-finale-▻-special-price#24",
+   "notes": null
+  },
+  {
+   "organizer": "Promoracing",
+   "circuit": "Mugello",
+   "date_start": "2027-04-25",
+   "date_end": "2027-04-25",
+   "event_type": "PROVE MOTO turni / sessione finale ▻ SPECIAL PRICE",
+   "prices": [],
+   "availability": "disponibile",
+   "url": "https://www.promoracing.it/it/calendario/moto.709/prove-moto-turni-sessione-finale-▻-special-price#25",
+   "notes": null
+  },
+  {
    "organizer": "Rehm Race Days",
    "circuit": "Barcelona",
    "date_start": "2027-04-27",
@@ -473,7 +572,7 @@
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/11/111_Timetable_Barcelona_27.-29.04.2027.pdf",
-   "notes": "Transport roundtrip opzionale ex Cartagena."
+   "notes": null
   },
   {
    "organizer": "CR Moto",
@@ -528,6 +627,28 @@
    "notes": null
   },
   {
+   "organizer": "Promoracing",
+   "circuit": "Cremona",
+   "date_start": "2027-05-08",
+   "date_end": "2027-05-08",
+   "event_type": "SUZUKI TESTER DAY EXPERIENCE",
+   "prices": [],
+   "availability": "disponibile",
+   "url": "https://www.promoracing.it/it/calendario/moto.710/suzuki-tester-day-experience#08",
+   "notes": null
+  },
+  {
+   "organizer": "Promoracing",
+   "circuit": "Cremona",
+   "date_start": "2027-05-09",
+   "date_end": "2027-05-09",
+   "event_type": "PROVE MOTO con sessione finale",
+   "prices": [],
+   "availability": "disponibile",
+   "url": "https://www.promoracing.it/it/calendario/moto.711/prove-moto-con-sessione-finale#09",
+   "notes": null
+  },
+  {
    "organizer": "CR Moto",
    "circuit": "Slovakia Ring",
    "date_start": "2027-05-13",
@@ -564,6 +685,28 @@
    "status_level": "warn"
   },
   {
+   "organizer": "Promoracing",
+   "circuit": "Mugello",
+   "date_start": "2027-05-15",
+   "date_end": "2027-05-15",
+   "event_type": "Prove moto",
+   "prices": [],
+   "availability": "disponibile",
+   "url": "https://www.promoracing.it/it/calendario/moto.712/prove-moto#15",
+   "notes": null
+  },
+  {
+   "organizer": "Promoracing",
+   "circuit": "Mugello",
+   "date_start": "2027-05-16",
+   "date_end": "2027-05-16",
+   "event_type": "Prove moto",
+   "prices": [],
+   "availability": "disponibile",
+   "url": "https://www.promoracing.it/it/calendario/moto.712/prove-moto#16",
+   "notes": null
+  },
+  {
    "organizer": "CR Moto",
    "circuit": "Brno",
    "date_start": "2027-05-17",
@@ -580,6 +723,17 @@
    "notes": "Prezzo valido fino all'8 febbraio 2027; prezzo barrato 450 €",
    "status_label": "Sold out / lista d'attesa",
    "status_level": "bad"
+  },
+  {
+   "organizer": "Promoracing",
+   "circuit": "Misano World Circuit",
+   "date_start": "2027-05-17",
+   "date_end": "2027-05-17",
+   "event_type": "PROVE MOTO con sessione finale",
+   "prices": [],
+   "availability": "disponibile",
+   "url": "https://www.promoracing.it/it/calendario/moto.713/prove-moto-con-sessione-finale#17",
+   "notes": null
   },
   {
    "organizer": "CR Moto",
@@ -654,6 +808,17 @@
    "status_level": "warn"
   },
   {
+   "organizer": "Promoracing",
+   "circuit": "Mugello",
+   "date_start": "2027-06-02",
+   "date_end": "2027-06-02",
+   "event_type": "PROVE MOTO",
+   "prices": [],
+   "availability": "disponibile",
+   "url": "https://www.promoracing.it/it/calendario/moto.714/prove-moto#02",
+   "notes": null
+  },
+  {
    "organizer": "CR Moto",
    "circuit": "Brno",
    "date_start": "2027-06-04",
@@ -688,6 +853,17 @@
    "notes": "Prezzo valido fino all'8 febbraio 2027; prezzo barrato 276 €",
    "status_label": "80% o più prenotato",
    "status_level": "bad"
+  },
+  {
+   "organizer": "Promoracing",
+   "circuit": "Misano World Circuit",
+   "date_start": "2027-06-07",
+   "date_end": "2027-06-07",
+   "event_type": "PROVE MOTO",
+   "prices": [],
+   "availability": "disponibile",
+   "url": "https://www.promoracing.it/it/calendario/moto.715/prove-moto#07",
+   "notes": null
   },
   {
    "organizer": "CR Moto",
@@ -742,6 +918,28 @@
    "status_level": "ok"
   },
   {
+   "organizer": "Promoracing",
+   "circuit": "Mugello",
+   "date_start": "2027-06-13",
+   "date_end": "2027-06-13",
+   "event_type": "PROVE MOTO",
+   "prices": [],
+   "availability": "disponibile",
+   "url": "https://www.promoracing.it/it/calendario/moto.716/prove-moto#13",
+   "notes": null
+  },
+  {
+   "organizer": "Promoracing",
+   "circuit": "Mugello",
+   "date_start": "2027-06-14",
+   "date_end": "2027-06-14",
+   "event_type": "PROVE MOTO",
+   "prices": [],
+   "availability": "disponibile",
+   "url": "https://www.promoracing.it/it/calendario/moto.716/prove-moto#14",
+   "notes": null
+  },
+  {
    "organizer": "CR Moto",
    "circuit": "Sachsenring",
    "date_start": "2027-06-17",
@@ -755,7 +953,7 @@
    ],
    "availability": "disponibile",
    "url": "https://www.crmoto.eu/en/users/loginOrRegister?redirect=%2Fen%2Fevents%2Fregister%2F1206",
-   "notes": "Scarico di serie richiesto. Prezzo valido fino all'8 febbraio 2027; prezzo barrato 499 €",
+   "notes": "Prezzo valido fino all'8 febbraio 2027; prezzo barrato 499 €. Indicazione sul sito: Stock exhaust",
    "status_label": "50% o più prenotato",
    "status_level": "warn"
   },
@@ -776,6 +974,39 @@
    "notes": "Prezzo valido fino all'8 febbraio 2027; prezzo barrato 399 €",
    "status_label": "Meno del 30% prenotato",
    "status_level": "ok"
+  },
+  {
+   "organizer": "Promoracing",
+   "circuit": "Mugello",
+   "date_start": "2027-06-18",
+   "date_end": "2027-06-18",
+   "event_type": "Prove moto",
+   "prices": [],
+   "availability": "disponibile",
+   "url": "https://www.promoracing.it/it/calendario/moto.717/prove-moto#18",
+   "notes": null
+  },
+  {
+   "organizer": "Promoracing",
+   "circuit": "Mugello",
+   "date_start": "2027-06-19",
+   "date_end": "2027-06-19",
+   "event_type": "Prove moto",
+   "prices": [],
+   "availability": "disponibile",
+   "url": "https://www.promoracing.it/it/calendario/moto.717/prove-moto#19",
+   "notes": null
+  },
+  {
+   "organizer": "Promoracing",
+   "circuit": "Mugello",
+   "date_start": "2027-06-20",
+   "date_end": "2027-06-20",
+   "event_type": "Prove moto",
+   "prices": [],
+   "availability": "disponibile",
+   "url": "https://www.promoracing.it/it/calendario/moto.717/prove-moto#20",
+   "notes": null
   },
   {
    "organizer": "CR Moto",
@@ -814,6 +1045,17 @@
    "status_level": "warn"
   },
   {
+   "organizer": "Promoracing",
+   "circuit": "Cremona",
+   "date_start": "2027-06-21",
+   "date_end": "2027-06-21",
+   "event_type": "PROVE MOTO",
+   "prices": [],
+   "availability": "disponibile",
+   "url": "https://www.promoracing.it/it/calendario/moto.718/prove-moto-#21",
+   "notes": null
+  },
+  {
    "organizer": "CR Moto",
    "circuit": "Pannoniaring",
    "date_start": "2027-06-23",
@@ -844,7 +1086,7 @@
     }
    ],
    "availability": "disponibile",
-   "url": "https://www.crmoto.eu/en/event/oschersleben",
+   "url": "https://www.crmoto.eu/en/users/loginOrRegister?redirect=%2Fen%2Fevents%2Fregister%2F1214",
    "notes": "Prezzo valido fino all'8 febbraio 2027; prezzo barrato 499 €",
    "status_label": "Meno del 30% prenotato",
    "status_level": "ok"
@@ -974,6 +1216,61 @@
    "notes": null
   },
   {
+   "organizer": "Promoracing",
+   "circuit": "Mugello",
+   "date_start": "2027-07-16",
+   "date_end": "2027-07-16",
+   "event_type": "Prove moto",
+   "prices": [],
+   "availability": "disponibile",
+   "url": "https://www.promoracing.it/it/calendario/moto.706/prove-moto#16",
+   "notes": null
+  },
+  {
+   "organizer": "Promoracing",
+   "circuit": "Mugello",
+   "date_start": "2027-07-17",
+   "date_end": "2027-07-17",
+   "event_type": "Prove moto",
+   "prices": [],
+   "availability": "disponibile",
+   "url": "https://www.promoracing.it/it/calendario/moto.706/prove-moto#17",
+   "notes": null
+  },
+  {
+   "organizer": "Promoracing",
+   "circuit": "Cremona",
+   "date_start": "2027-07-17",
+   "date_end": "2027-07-17",
+   "event_type": "PROVE MOTO con sessione finale",
+   "prices": [],
+   "availability": "disponibile",
+   "url": "https://www.promoracing.it/it/calendario/moto.719/prove-moto-con-sessione-finale#17",
+   "notes": null
+  },
+  {
+   "organizer": "Promoracing",
+   "circuit": "Mugello",
+   "date_start": "2027-07-18",
+   "date_end": "2027-07-18",
+   "event_type": "Prove moto",
+   "prices": [],
+   "availability": "disponibile",
+   "url": "https://www.promoracing.it/it/calendario/moto.706/prove-moto#18",
+   "notes": null
+  },
+  {
+   "organizer": "Promoracing",
+   "circuit": "Cremona",
+   "date_start": "2027-07-18",
+   "date_end": "2027-07-18",
+   "event_type": "PROVE MOTO con sessione finale",
+   "prices": [],
+   "availability": "disponibile",
+   "url": "https://www.promoracing.it/it/calendario/moto.719/prove-moto-con-sessione-finale#18",
+   "notes": null
+  },
+  {
    "organizer": "CR Moto",
    "circuit": "Mugello",
    "date_start": "2027-07-19",
@@ -1008,6 +1305,28 @@
    "notes": "Prezzo valido fino all'8 febbraio 2027; prezzo barrato 450 €",
    "status_label": "Sold out / lista d'attesa",
    "status_level": "bad"
+  },
+  {
+   "organizer": "Promoracing",
+   "circuit": "Misano World Circuit",
+   "date_start": "2027-07-26",
+   "date_end": "2027-07-26",
+   "event_type": "PROVE MOTO turni / sessione finale",
+   "prices": [],
+   "availability": "disponibile",
+   "url": "https://www.promoracing.it/it/calendario/moto.720/prove-moto-turni-sessione-finale#26",
+   "notes": null
+  },
+  {
+   "organizer": "Promoracing",
+   "circuit": "Misano World Circuit",
+   "date_start": "2027-07-27",
+   "date_end": "2027-07-27",
+   "event_type": "PROVE MOTO turni / sessione finale",
+   "prices": [],
+   "availability": "disponibile",
+   "url": "https://www.promoracing.it/it/calendario/moto.720/prove-moto-turni-sessione-finale#27",
+   "notes": null
   },
   {
    "organizer": "CR Moto",
@@ -1152,6 +1471,17 @@
    "notes": null
   },
   {
+   "organizer": "Promoracing",
+   "circuit": "Mugello",
+   "date_start": "2027-08-20",
+   "date_end": "2027-08-20",
+   "event_type": "Prove moto",
+   "prices": [],
+   "availability": "disponibile",
+   "url": "https://www.promoracing.it/it/calendario/moto.721/prove-moto#20",
+   "notes": null
+  },
+  {
    "organizer": "CR Moto",
    "circuit": "Rijeka",
    "date_start": "2027-08-21",
@@ -1168,6 +1498,28 @@
    "notes": "Prezzo valido fino all'8 febbraio 2027; prezzo barrato 355 €",
    "status_label": "30% o più prenotato",
    "status_level": "warn"
+  },
+  {
+   "organizer": "Promoracing",
+   "circuit": "Mugello",
+   "date_start": "2027-08-21",
+   "date_end": "2027-08-21",
+   "event_type": "Prove moto",
+   "prices": [],
+   "availability": "disponibile",
+   "url": "https://www.promoracing.it/it/calendario/moto.721/prove-moto#21",
+   "notes": null
+  },
+  {
+   "organizer": "Promoracing",
+   "circuit": "Mugello",
+   "date_start": "2027-08-22",
+   "date_end": "2027-08-22",
+   "event_type": "Prove moto",
+   "prices": [],
+   "availability": "disponibile",
+   "url": "https://www.promoracing.it/it/calendario/moto.721/prove-moto#22",
+   "notes": null
   },
   {
    "organizer": "CR Moto",
@@ -1188,6 +1540,28 @@
    "status_level": "warn"
   },
   {
+   "organizer": "Promoracing",
+   "circuit": "Mugello",
+   "date_start": "2027-08-28",
+   "date_end": "2027-08-28",
+   "event_type": "PROVE MOTO",
+   "prices": [],
+   "availability": "disponibile",
+   "url": "https://www.promoracing.it/it/calendario/moto.722/prove-moto#28",
+   "notes": null
+  },
+  {
+   "organizer": "Promoracing",
+   "circuit": "Mugello",
+   "date_start": "2027-08-29",
+   "date_end": "2027-08-29",
+   "event_type": "PROVE MOTO",
+   "prices": [],
+   "availability": "disponibile",
+   "url": "https://www.promoracing.it/it/calendario/moto.722/prove-moto#29",
+   "notes": null
+  },
+  {
    "organizer": "CR Moto",
    "circuit": "Oschersleben",
    "date_start": "2027-09-06",
@@ -1200,7 +1574,7 @@
     }
    ],
    "availability": "disponibile",
-   "url": "https://www.crmoto.eu/en/event/oschersleben",
+   "url": "https://www.crmoto.eu/en/users/loginOrRegister?redirect=%2Fen%2Fevents%2Fregister%2F1215",
    "notes": "Prezzo valido fino all'8 febbraio 2027; prezzo barrato 499 €",
    "status_label": "Meno del 30% prenotato",
    "status_level": "ok"
@@ -1260,6 +1634,17 @@
    "status_level": "ok"
   },
   {
+   "organizer": "Promoracing",
+   "circuit": "Mugello",
+   "date_start": "2027-09-14",
+   "date_end": "2027-09-14",
+   "event_type": "PROVE MOTO con sessione finale",
+   "prices": [],
+   "availability": "disponibile",
+   "url": "https://www.promoracing.it/it/calendario/moto.723/prove-moto-con-sessione-finale#14",
+   "notes": null
+  },
+  {
    "organizer": "CR Moto",
    "circuit": "Pannoniaring",
    "date_start": "2027-09-15",
@@ -1316,6 +1701,17 @@
    "status_level": "ok"
   },
   {
+   "organizer": "Promoracing",
+   "circuit": "Cremona",
+   "date_start": "2027-09-19",
+   "date_end": "2027-09-19",
+   "event_type": "PROVE MOTO con sessione finale",
+   "prices": [],
+   "availability": "disponibile",
+   "url": "https://www.promoracing.it/it/calendario/moto.724/prove-moto-con-sessione-finale#19",
+   "notes": null
+  },
+  {
    "organizer": "CR Moto",
    "circuit": "Anneau du Rhin",
    "date_start": "2027-09-23",
@@ -1332,6 +1728,105 @@
    "notes": "Prezzo valido fino all'8 febbraio 2027; prezzo barrato 399 €",
    "status_label": "Meno del 30% prenotato",
    "status_level": "ok"
+  },
+  {
+   "organizer": "Promoracing",
+   "circuit": "Mugello",
+   "date_start": "2027-09-26",
+   "date_end": "2027-09-26",
+   "event_type": "PROVE MOTO turni / sessione finale",
+   "prices": [],
+   "availability": "disponibile",
+   "url": "https://www.promoracing.it/it/calendario/moto.725/prove-moto-turni-sessione-finale#26",
+   "notes": null
+  },
+  {
+   "organizer": "Promoracing",
+   "circuit": "Mugello",
+   "date_start": "2027-09-27",
+   "date_end": "2027-09-27",
+   "event_type": "PROVE MOTO turni / sessione finale",
+   "prices": [],
+   "availability": "disponibile",
+   "url": "https://www.promoracing.it/it/calendario/moto.725/prove-moto-turni-sessione-finale#27",
+   "notes": null
+  },
+  {
+   "organizer": "Promoracing",
+   "circuit": "Mugello",
+   "date_start": "2027-09-28",
+   "date_end": "2027-09-28",
+   "event_type": "PROVE MOTO turni / sessione finale",
+   "prices": [],
+   "availability": "disponibile",
+   "url": "https://www.promoracing.it/it/calendario/moto.725/prove-moto-turni-sessione-finale#28",
+   "notes": null
+  },
+  {
+   "organizer": "Promoracing",
+   "circuit": "Misano World Circuit",
+   "date_start": "2027-10-02",
+   "date_end": "2027-10-02",
+   "event_type": "PROVE MOTO",
+   "prices": [],
+   "availability": "disponibile",
+   "url": "https://www.promoracing.it/it/calendario/moto.726/prove-moto#02",
+   "notes": null
+  },
+  {
+   "organizer": "Promoracing",
+   "circuit": "Mugello",
+   "date_start": "2027-10-08",
+   "date_end": "2027-10-08",
+   "event_type": "Prove moto",
+   "prices": [],
+   "availability": "disponibile",
+   "url": "https://www.promoracing.it/it/calendario/moto.729/prove-moto#08",
+   "notes": null
+  },
+  {
+   "organizer": "Promoracing",
+   "circuit": "Mugello",
+   "date_start": "2027-10-09",
+   "date_end": "2027-10-09",
+   "event_type": "Prove moto",
+   "prices": [],
+   "availability": "disponibile",
+   "url": "https://www.promoracing.it/it/calendario/moto.729/prove-moto#09",
+   "notes": null
+  },
+  {
+   "organizer": "Promoracing",
+   "circuit": "Mugello",
+   "date_start": "2027-10-10",
+   "date_end": "2027-10-10",
+   "event_type": "Prove moto",
+   "prices": [],
+   "availability": "disponibile",
+   "url": "https://www.promoracing.it/it/calendario/moto.729/prove-moto#10",
+   "notes": null
+  },
+  {
+   "organizer": "Promoracing",
+   "circuit": "Misano World Circuit",
+   "date_start": "2027-10-17",
+   "date_end": "2027-10-17",
+   "event_type": "PROVE MOTO",
+   "prices": [],
+   "availability": "disponibile",
+   "url": "https://www.promoracing.it/it/calendario/moto.727/prove-moto#17",
+   "notes": null
+  },
+  {
+   "organizer": "Promoracing",
+   "circuit": "Mugello",
+   "date_start": "2027-10-18",
+   "date_end": "2027-10-18",
+   "event_type": "PROVE MOTO con sessione finale",
+   "prices": [],
+   "availability": "disponibile",
+   "url": "https://www.promoracing.it/it/calendario/moto.728/prove-moto-con-sessione-finale#18",
+   "notes": null
   },
   {
    "organizer": "Actionbike",
