@@ -3,10 +3,11 @@ import json
 import os
 import re
 import sys
+import time
 import unicodedata
 from collections import Counter
 from datetime import date, datetime, timezone
-from urllib.parse import urljoin
+from urllib.parse import urldefrag, urljoin
 
 import anthropic
 import requests
@@ -22,7 +23,7 @@ SITES = [
     {"organizer": "Rossocorsa", "url": "https://www.rossocorsaonline.com/prove"},
     {"organizer": "Gully Racing", "url": "https://www.gullyracing.it/calendario", "keep_repeats": True},
     {"organizer": "Rehm Race Days", "url": "https://www.rehmracedays.com/it/rehm-race-calendario/"},
-    {"organizer": "Promoracing", "url": "https://www.promoracing.it/it/calendario/moto"},
+    {"organizer": "Promoracing", "url": "https://www.promoracing.it/it/calendario/moto", "details": True},
     {"organizer": "Actionbike", "url": "https://www.actionbike.de/en/booking"},
     {"organizer": "CR Moto", "url": "https://www.crmoto.eu/", "keep_repeats": True, "booked_levels": True,
      "hint": "Questa è la home di CR Moto (in inglese) con tutti i mesi. Regole per questo sito:\n- circuit: il nome del circuito dell'evento (es. 'Aragón', 'Slovakia Ring').\n- Le date sono scritte come 'April 2-4, 2027' o 'May 31 – June 2, 2027': usa il primo e l'ultimo giorno.\n- prices: un solo prezzo, quello in grassetto (es. €550.00), con label vuota. Il prezzo barrato non va in prices. Se il prezzo manca, lista vuota.\n- notes: se la pagina indica una scadenza del prezzo ('valid till 2027-02-08') e un prezzo barrato, scrivi la nota in italiano, per esempio: 'Prezzo valido fino all'8 febbraio 2027; prezzo barrato 810 €'. Non scrivere che il prezzo barrato tornerà in vigore. Non inserire il limite di rumore (dB) né altre informazioni. Senza scadenza o prezzo barrato, notes è null.\n- booked: stato di prenotazione dell'evento, uno tra: 'meno_30' (Less than 30% booked), '30_piu' (30% or more booked), '50_piu' (50% or more booked), '80_piu' (80% or more booked), 'sold_out' (Sold out senza pulsante Join Waitlist), 'sold_out_lista_attesa' (Sold out con pulsante Join Waitlist); null se non indicato.\n- url: il link del pulsante 'Register' o 'Join Waitlist' di quell'evento; se manca, il link del circuito.\n- event_type: null."},
@@ -51,6 +52,24 @@ Regole:
 - Includi solo vere giornate in pista, con una data e un circuito. Ignora buoni regalo, abbonamenti, servizi, assicurazioni, merchandising e qualsiasi altra cosa che non sia una giornata in pista.
 - Non riportare in notes il limite di rumore (dB): non serve.
 {hint}
+
+TESTO DELLA PAGINA:
+{text}
+"""
+
+DETAIL_PROMPT = """Oggi è {today}. Ti passo il testo della pagina di dettaglio di un evento di {organizer} (giornate in pista per moto).
+Le date dell'evento sono: {dates}.
+Rispondi SOLO con un oggetto JSON valido, senza testo prima o dopo e senza backtick, fatto così:
+{{"prices": [{{"label": testo, "amount_eur": numero, "days": numero, "date": "YYYY-MM-DD" oppure null}}], "notes": testo oppure null}}
+
+Regole:
+- In prices inserisci SOLO il prezzo del pacchetto base della giornata (o delle giornate) in pista, come scritto nella pagina. Escludi box, trasporto moto, assicurazioni, noleggio, foto, supplementi e qualsiasi altro servizio o variante con servizi aggiunti.
+- Se la pagina riporta più formule base (per esempio 1 giorno e 3 giorni, o pacchetti con un numero diverso di turni), inserisci ciascuna.
+- days: quanti giorni copre quel prezzo (1 per una giornata singola, 3 per un pacchetto di tre giorni).
+- date: se il prezzo vale per una data precisa (per esempio nel blocco di quel giorno), scrivila in formato YYYY-MM-DD usando l'anno delle date dell'evento; altrimenti null.
+- Se lo stesso pacchetto ha prezzi diversi in base alla data (per esempio "fino al 30 novembre" e "dal 1° dicembre"), inserisci solo il prezzo in vigore oggi.
+- notes: se la pagina indica che i prezzi sono "Early Booking", scrivi per esempio "Prezzo Early Booking, valido fino al 2 maggio 2027" (con la data indicata nella pagina); altrimenti null. Non scrivere altro.
+- Non inventare nulla. Se non trovi prezzi, prices è una lista vuota.
 
 TESTO DELLA PAGINA:
 {text}
@@ -204,6 +223,121 @@ def clean_event(ev, site, today):
         return None
 
 
+def ask_json(client, prompt, max_tokens=8000):
+    msg = client.messages.create(
+        model=MODEL, max_tokens=max_tokens, messages=[{"role": "user", "content": prompt}]
+    )
+    if msg.stop_reason == "max_tokens":
+        raise RuntimeError("risposta dell'AI troncata")
+    raw = "".join(b.text for b in msg.content if b.type == "text").strip()
+    raw = re.sub(r"^```(?:json)?|```$", "", raw, flags=re.M).strip()
+    return json.loads(raw)
+
+
+def get_page_text(url, keep_repeats=False):
+    resp = requests.get(url, headers=HEADERS, timeout=30)
+    resp.raise_for_status()
+    if resp.encoding and resp.encoding.lower() == "iso-8859-1":
+        resp.encoding = resp.apparent_encoding
+    text = page_to_text(resp.text, url, keep_repeats)
+    if len(text) < 600 and "request is being verified" in text:
+        raise RuntimeError("pagina di verifica anti-robot")  # non cerchiamo di aggirarla
+    return text
+
+
+def consecutive_runs(rows):
+    """Divide le giornate in gruppi di giorni consecutivi."""
+    rows = sorted(rows, key=lambda e: e["date_start"])
+    runs, current = [], []
+    for e in rows:
+        gap = (date.fromisoformat(e["date_start"]) - date.fromisoformat(current[-1]["date_end"])).days if current else None
+        if current and gap == 1:
+            current.append(e)
+        else:
+            if current:
+                runs.append(current)
+            current = [e]
+    if current:
+        runs.append(current)
+    return runs
+
+
+def clean_detail_prices(raw):
+    out = []
+    for p in raw or []:
+        if not isinstance(p, dict):
+            continue
+        amount = p.get("amount_eur")
+        if not (isinstance(amount, (int, float)) and amount > 0):
+            continue
+        try:
+            days = int(p.get("days") or 1)
+        except (TypeError, ValueError):
+            days = 1
+        d = p.get("date")
+        d = d if isinstance(d, str) and DATE_RE.match(d) else None
+        out.append({"label": str(p.get("label") or "").strip(), "amount_eur": amount, "days": days, "date": d})
+    return out
+
+
+def apply_detail_prices(client, events, site, today):
+    """Legge la pagina di ogni evento e assegna il prezzo della giornata (o del pacchetto di giorni).
+    Giorni consecutivi con solo il prezzo del pacchetto diventano un unico evento dal - al.
+    Restituisce (eventi, problemi)."""
+    pages, order, result, problems = {}, [], [], []
+    for e in events:
+        if e["url"] == site["url"]:
+            result.append(e)
+            continue
+        key = (urldefrag(e["url"])[0], e["circuit"].lower())
+        if key not in pages:
+            pages[key] = []
+            order.append(key)
+        pages[key].append(e)
+
+    for key in order:
+        rows, page_url = pages[key], key[0]
+        label = f"{rows[0]['circuit']} {rows[0]['date_start']}"
+        prices, notes = [], None
+        try:
+            time.sleep(1)
+            text = get_page_text(page_url, keep_repeats=True)
+            dates = ", ".join(sorted({e["date_start"] for e in rows} | {e["date_end"] for e in rows}))
+            data = ask_json(client, DETAIL_PROMPT.format(today=today.isoformat(), organizer=site["organizer"], dates=dates, text=text))
+            if not isinstance(data, dict):
+                raise RuntimeError("risposta non valida")
+            prices = clean_detail_prices(data.get("prices"))
+            notes = data.get("notes") if isinstance(data.get("notes"), str) and data["notes"].strip() else None
+            if not prices:
+                problems.append(f"{label}: nessun prezzo trovato")
+        except Exception as exc:
+            problems.append(f"{label}: {str(exc)[:80]}")
+
+        for run in consecutive_runs(rows):
+            n_days = (date.fromisoformat(run[-1]["date_end"]) - date.fromisoformat(run[0]["date_start"])).days + 1
+            daily = [p for p in prices if p["days"] <= 1]
+            package = [p for p in prices if n_days > 1 and p["days"] == n_days]
+            if n_days > 1 and not daily and package:
+                ev = dict(run[0])                                   # solo il pacchetto: un unico evento dal - al
+                ev["date_end"] = run[-1]["date_end"]
+                ev["url"] = page_url
+                states = {x["availability"] for x in run}
+                ev["availability"] = states.pop() if len(states) == 1 else "non_indicata"
+                ev["prices"] = [{"label": p["label"], "amount_eur": p["amount_eur"]} for p in package]
+                if notes:
+                    ev["notes"] = notes[:200]
+                result.append(ev)
+                continue
+            for ev in run:                                          # prezzo della singola giornata
+                ev = dict(ev)
+                ev["prices"] = [{"label": p["label"], "amount_eur": p["amount_eur"]} for p in daily
+                                if p["date"] in (None, ev["date_start"])]
+                if notes and ev["prices"]:
+                    ev["notes"] = notes[:200]
+                result.append(ev)
+    return result, problems
+
+
 def load_previous():
     try:
         with open(OUT, encoding="utf-8") as f:
@@ -232,8 +366,15 @@ def main():
             found = [e for e in (clean_event(x, site, today) for x in raw) if e]
             if not found:
                 raise RuntimeError("0 eventi trovati: controlla la pagina o il testo estratto")
+            problems = []
+            if site.get("details"):
+                found, problems = apply_detail_prices(client, found, site, today)
             events += found
             sources[org] = {"ok": True, "count": len(found), "last_success": now}
+            if problems:
+                sources[org]["warning"] = f"prezzi non letti per {len(problems)} pagine (es. {problems[0]})"[:300]
+                for p in problems:
+                    print(f"[ATTENZIONE] {org}: {p}")
             print(f"[OK] {org}: {len(found)} eventi")
         except Exception as exc:  # un sito che fallisce non deve bloccare gli altri
             failures += 1
