@@ -27,7 +27,7 @@ h1{font:700 clamp(1.9rem,6vw,2.6rem)/1.05 var(--head);margin:0;letter-spacing:.0
 .upd{margin:2px 0 0;font-size:.9rem;opacity:.6}
 main{max-width:820px;margin:0 auto;padding:16px 16px 56px}
 .filters{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-@media (min-width:640px){.filters{grid-template-columns:repeat(3,1fr)}}
+@media (min-width:640px){.filters{grid-template-columns:repeat(4,1fr)}}
 select{width:100%;padding:11px 10px;font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:8px}
 select:focus-visible,a:focus-visible,input:focus-visible,button:focus-visible{outline:2px solid var(--kerb);outline-offset:2px}
 .opts{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:10px 0 4px;color:var(--muted);font-size:.9rem}
@@ -43,6 +43,7 @@ ul{list-style:none;margin:0;padding:0}
 .date{font-family:var(--head);text-align:center;line-height:1}
 .date b{display:block;font-size:2.2rem}
 .date span{display:block;font-size:1rem;color:var(--muted);margin-top:2px}
+.date small{display:block;font-size:.85rem;color:var(--muted);margin-bottom:3px}
 .date i{display:block;font-style:normal;font-size:.78rem;color:var(--muted);margin-top:6px;line-height:1.2}
 .circuit{font:700 1.35rem/1.15 var(--head);margin:0}
 .meta{color:var(--muted);font-size:.92rem;margin:3px 0 0}
@@ -77,6 +78,11 @@ footer{color:var(--muted);font-size:.85rem;margin-top:26px;border-top:1px solid 
     <select id="f-org" aria-label="Organizzatore"></select>
     <select id="f-circuit" aria-label="Circuito"></select>
     <select id="f-month" aria-label="Mese"></select>
+    <select id="f-sort" aria-label="Ordina per">
+      <option value="">Ordina per data</option>
+      <option value="asc">Prezzo, dal più basso</option>
+      <option value="desc">Prezzo, dal più alto</option>
+    </select>
   </div>
   <div class="opts">
     <label><input type="checkbox" id="f-hide"> Nascondi gli esauriti</label>
@@ -90,11 +96,12 @@ footer{color:var(--muted);font-size:.85rem;margin-top:26px;border-top:1px solid 
 const $ = id => document.getElementById(id);
 const LABEL = {disponibile:"Disponibile", lista_attesa:"Lista d'attesa", esaurito:"Esaurito", non_indicata:"Disponibilità non indicata"};
 const LEVEL = {disponibile:"ok", lista_attesa:"warn", esaurito:"bad", non_indicata:"none"};
-const SEL = {org:$("f-org"), circuit:$("f-circuit"), month:$("f-month")};
+const SEL = {org:$("f-org"), circuit:$("f-circuit"), month:$("f-month"), sort:$("f-sort")};
 const ALL = {org:"Tutti gli organizzatori", circuit:"Tutti i circuiti", month:"Tutti i mesi"};
 let events = [];
 
 const day = s => new Date(s + "T00:00:00");
+const wd = d => d.toLocaleDateString("it-IT", {weekday:"short"}).replace(".", "");
 const monthKey = s => s.slice(0, 7);
 const cap = t => t[0].toUpperCase() + t.slice(1);
 const monthName = k => cap(day(k + "-01").toLocaleDateString("it-IT", {month:"long", year:"numeric"}));
@@ -130,8 +137,8 @@ function card(e) {
   const li = el("li", "ev st-" + av + " lv-" + level);
 
   const d = el("div", "date");
-  d.append(el("b", null, a.getDate()), el("span", null, a.toLocaleDateString("it-IT", {month:"short"})));
-  if (multi) d.append(el("i", null, "fino al " + b.getDate() + " " + b.toLocaleDateString("it-IT", {month:"short"})));
+  d.append(el("small", "wd", wd(a)), el("b", null, a.getDate()), el("span", null, a.toLocaleDateString("it-IT", {month:"short"})));
+  if (multi) d.append(el("i", null, "fino a " + wd(b) + " " + b.getDate() + " " + b.toLocaleDateString("it-IT", {month:"short"})));
 
   const body = el("div", "body");
   body.append(el("h2", "circuit", e.circuit), el("p", "meta", [e.organizer, e.event_type].filter(Boolean).join(", ")));
@@ -153,8 +160,23 @@ function card(e) {
   return li;
 }
 
+const minPrice = e => e.prices.length ? Math.min(...e.prices.map(p => p.amount_eur)) : null;
+
+function sorted(rows) {
+  const mode = SEL.sort.value;
+  if (!mode) return rows;
+  const dir = mode === "desc" ? -1 : 1;
+  return [...rows].sort((a, b) => {
+    const pa = minPrice(a), pb = minPrice(b);
+    if (pa === null && pb === null) return a.date_start.localeCompare(b.date_start);
+    if (pa === null) return 1;
+    if (pb === null) return -1;
+    return (pa - pb) * dir || a.date_start.localeCompare(b.date_start);
+  });
+}
+
 function render() {
-  const list = $("list"), rows = visible();
+  const list = $("list"), rows = sorted(visible());
   list.replaceChildren();
   $("sub").textContent = rows.length + (rows.length === 1 ? " giornata trovata" : " giornate trovate");
   if (!rows.length) {
@@ -164,7 +186,7 @@ function render() {
   let last = "";
   for (const e of rows) {
     const k = monthKey(e.date_start);
-    if (k !== last) { list.append(el("li", "month", monthName(k))); last = k; }
+    if (!SEL.sort.value && k !== last) { list.append(el("li", "month", monthName(k))); last = k; }
     list.append(card(e));
   }
 }
@@ -173,6 +195,7 @@ function showStatus(data) {
   const src = Object.entries(data.sources || {});
   const failed = src.filter(([, s]) => !s.ok).map(([n]) => n);
   if (failed.length) $("warn").append(el("p", "warn", "Ultimo aggiornamento non riuscito per: " + failed.join(", ") + ". Per questi siti potresti vedere dati meno recenti o nessun dato."));
+  src.filter(([, s]) => s.ok && s.warning).forEach(([n, s]) => $("warn").append(el("p", "warn", n + ": dati incompleti. " + s.warning)));
   if (data.updated) {
     const t = new Date(data.updated);
     $("updated").textContent = "Ultimo aggiornamento: " +
