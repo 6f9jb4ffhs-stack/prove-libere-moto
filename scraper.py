@@ -23,7 +23,9 @@ SITES = [
     {"organizer": "Rossocorsa", "url": "https://www.rossocorsaonline.com/prove"},
     {"organizer": "Gully Racing", "url": "https://www.gullyracing.it/calendario", "keep_repeats": True},
     {"organizer": "Rehm Race Days", "url": "https://www.rehmracedays.com/it/rehm-race-calendario/"},
-    {"organizer": "Promoracing", "url": "https://www.promoracing.it/it/calendario/moto", "details": True},
+    {"organizer": "Promoracing", "url": "https://www.promoracing.it/it/calendario/moto", "details": True,
+     "box_url": "https://www.promoracing.it/inc/php/box-item.php?lng=it&box={id}",
+     "hint": "In notes scrivi sempre null."},
     {"organizer": "Actionbike", "url": "https://www.actionbike.de/en/booking"},
     {"organizer": "CR Moto", "url": "https://www.crmoto.eu/", "keep_repeats": True, "booked_levels": True,
      "hint": "Questa è la home di CR Moto (in inglese) con tutti i mesi. Regole per questo sito:\n- circuit: il nome del circuito dell'evento (es. 'Aragón', 'Slovakia Ring').\n- Le date sono scritte come 'April 2-4, 2027' o 'May 31 – June 2, 2027': usa il primo e l'ultimo giorno.\n- prices: un solo prezzo, quello in grassetto (es. €550.00), con label vuota. Il prezzo barrato non va in prices. Se il prezzo manca, lista vuota.\n- notes: se la pagina indica una scadenza del prezzo ('valid till 2027-02-08') e un prezzo barrato, scrivi la nota in italiano, per esempio: 'Prezzo valido fino all'8 febbraio 2027; prezzo barrato 810 €'. Non scrivere che il prezzo barrato tornerà in vigore. Non inserire il limite di rumore (dB) né altre informazioni. Senza scadenza o prezzo barrato, notes è null.\n- booked: stato di prenotazione dell'evento, uno tra: 'meno_30' (Less than 30% booked), '30_piu' (30% or more booked), '50_piu' (50% or more booked), '80_piu' (80% or more booked), 'sold_out' (Sold out senza pulsante Join Waitlist), 'sold_out_lista_attesa' (Sold out con pulsante Join Waitlist); null se non indicato.\n- url: il link del pulsante 'Register' o 'Join Waitlist' di quell'evento; se manca, il link del circuito.\n- event_type: null."},
@@ -69,6 +71,7 @@ Regole:
 - date: se il prezzo vale per una data precisa (per esempio nel blocco di quel giorno), scrivila in formato YYYY-MM-DD usando l'anno delle date dell'evento; altrimenti null.
 - Se lo stesso pacchetto ha prezzi diversi in base alla data (per esempio "fino al 30 novembre" e "dal 1° dicembre"), inserisci solo il prezzo in vigore oggi.
 - notes: se la pagina indica che i prezzi sono "Early Booking", scrivi per esempio "Prezzo Early Booking, valido fino al 2 maggio 2027" (con la data indicata nella pagina); altrimenti null. Non scrivere altro.
+- Il testo può contenere in fondo una sezione "TABELLE DEI PREZZI PER GIORNATA" con la tabella di ogni giornata: usala.
 - Non inventare nulla. Se non trovi prezzi, prices è una lista vuota.
 
 TESTO DELLA PAGINA:
@@ -234,15 +237,20 @@ def ask_json(client, prompt, max_tokens=8000):
     return json.loads(raw)
 
 
-def get_page_text(url, keep_repeats=False):
+def fetch_html(url):
     resp = requests.get(url, headers=HEADERS, timeout=30)
     resp.raise_for_status()
     if resp.encoding and resp.encoding.lower() == "iso-8859-1":
         resp.encoding = resp.apparent_encoding
-    text = page_to_text(resp.text, url, keep_repeats)
+    return resp.text
+
+
+def get_page(url, keep_repeats=False):
+    html = fetch_html(url)
+    text = page_to_text(html, url, keep_repeats)
     if len(text) < 600 and "request is being verified" in text:
         raise RuntimeError("pagina di verifica anti-robot")  # non cerchiamo di aggirarla
-    return text
+    return html, text
 
 
 def consecutive_runs(rows):
@@ -281,9 +289,9 @@ def clean_detail_prices(raw):
 
 
 def apply_detail_prices(client, events, site, today):
-    """Legge la pagina di ogni evento e assegna il prezzo della giornata (o del pacchetto di giorni).
-    Giorni consecutivi con solo il prezzo del pacchetto diventano un unico evento dal - al.
-    Restituisce (eventi, problemi)."""
+    """Legge la pagina di ogni evento (e le tabelle prezzi che il sito carica dopo) e assegna il prezzo
+    della giornata o del pacchetto di giorni. Giorni consecutivi con solo il prezzo del pacchetto diventano
+    un unico evento dal - al. Restituisce (eventi, problemi, numero di pagine)."""
     pages, order, result, problems = {}, [], [], []
     for e in events:
         if e["url"] == site["url"]:
@@ -297,11 +305,23 @@ def apply_detail_prices(client, events, site, today):
 
     for key in order:
         rows, page_url = pages[key], key[0]
-        label = f"{rows[0]['circuit']} {rows[0]['date_start']}"
-        prices, notes = [], None
+        first = date.fromisoformat(rows[0]["date_start"]).strftime("%d/%m/%Y")
+        label = f"{rows[0]['circuit']} del {first}"
+        prices, notes, page_problem = [], None, None
         try:
             time.sleep(1)
-            text = get_page_text(page_url, keep_repeats=True)
+            html, text = get_page(page_url, keep_repeats=True)
+            box_url = site.get("box_url")
+            if box_url:
+                tables = []
+                for box_id in dict.fromkeys(re.findall(r'data-box="(\d+)"', html)):  # una volta sola, in ordine
+                    try:
+                        time.sleep(1)
+                        tables.append(page_to_text(fetch_html(box_url.format(id=box_id)), page_url, True))
+                    except Exception as exc:
+                        page_problem = f"tabella prezzi di una giornata non letta ({str(exc)[:60]})"
+                if tables:
+                    text += "\n\nTABELLE DEI PREZZI PER GIORNATA:\n" + "\n\n".join(tables)
             dates = ", ".join(sorted({e["date_start"] for e in rows} | {e["date_end"] for e in rows}))
             data = ask_json(client, DETAIL_PROMPT.format(today=today.isoformat(), organizer=site["organizer"], dates=dates, text=text))
             if not isinstance(data, dict):
@@ -309,9 +329,11 @@ def apply_detail_prices(client, events, site, today):
             prices = clean_detail_prices(data.get("prices"))
             notes = data.get("notes") if isinstance(data.get("notes"), str) and data["notes"].strip() else None
             if not prices:
-                problems.append(f"{label}: nessun prezzo trovato")
+                page_problem = "nessun prezzo trovato"
         except Exception as exc:
-            problems.append(f"{label}: {str(exc)[:80]}")
+            page_problem = str(exc)[:80]
+        if page_problem:
+            problems.append(f"{label}: {page_problem}")
 
         for run in consecutive_runs(rows):
             n_days = (date.fromisoformat(run[-1]["date_end"]) - date.fromisoformat(run[0]["date_start"])).days + 1
@@ -324,18 +346,16 @@ def apply_detail_prices(client, events, site, today):
                 states = {x["availability"] for x in run}
                 ev["availability"] = states.pop() if len(states) == 1 else "non_indicata"
                 ev["prices"] = [{"label": p["label"], "amount_eur": p["amount_eur"]} for p in package]
-                if notes:
-                    ev["notes"] = notes[:200]
+                ev["notes"] = notes[:200] if notes else None        # la nota dell'elenco viene scartata
                 result.append(ev)
                 continue
             for ev in run:                                          # prezzo della singola giornata
                 ev = dict(ev)
                 ev["prices"] = [{"label": p["label"], "amount_eur": p["amount_eur"]} for p in daily
                                 if p["date"] in (None, ev["date_start"])]
-                if notes and ev["prices"]:
-                    ev["notes"] = notes[:200]
+                ev["notes"] = notes[:200] if (notes and ev["prices"]) else None
                 result.append(ev)
-    return result, problems
+    return result, problems, len(order)
 
 
 def load_previous():
@@ -366,13 +386,14 @@ def main():
             found = [e for e in (clean_event(x, site, today) for x in raw) if e]
             if not found:
                 raise RuntimeError("0 eventi trovati: controlla la pagina o il testo estratto")
-            problems = []
+            problems, total_pages = [], 0
             if site.get("details"):
-                found, problems = apply_detail_prices(client, found, site, today)
+                found, problems, total_pages = apply_detail_prices(client, found, site, today)
             events += found
             sources[org] = {"ok": True, "count": len(found), "last_success": now}
             if problems:
-                sources[org]["warning"] = f"prezzi non letti per {len(problems)} pagine (es. {problems[0]})"[:300]
+                word = "pagina" if len(problems) == 1 else "pagine"
+                sources[org]["warning"] = f"Prezzi non letti per {len(problems)} {word} su {total_pages} (ad esempio {problems[0]})."[:300]
                 for p in problems:
                     print(f"[ATTENZIONE] {org}: {p}")
             print(f"[OK] {org}: {len(found)} eventi")
