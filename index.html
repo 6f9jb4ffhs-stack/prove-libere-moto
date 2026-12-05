@@ -195,7 +195,7 @@ function showStatus(data) {
   const src = Object.entries(data.sources || {});
   const failed = src.filter(([, s]) => !s.ok).map(([n]) => n);
   if (failed.length) $("warn").append(el("p", "warn", "Ultimo aggiornamento non riuscito per: " + failed.join(", ") + ". Per questi siti potresti vedere dati meno recenti o nessun dato."));
-  src.filter(([, s]) => s.ok && s.warning).forEach(([n, s]) => $("warn").append(el("p", "warn", n + ": dati incompleti. " + s.warning)));
+  src.filter(([, s]) => s.ok && s.warning).forEach(([n, s]) => $("warn").append(el("p", "warn", n + ": alcuni dati sono incompleti. " + s.warning)));
   if (data.updated) {
     const t = new Date(data.updated);
     $("updated").textContent = "Ultimo aggiornamento: " +
