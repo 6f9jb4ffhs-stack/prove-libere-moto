@@ -1,36 +1,36 @@
 {
- "updated": "2026-12-04T05:39:04+00:00",
+ "updated": "2026-12-05T13:16:30+00:00",
  "sources": {
   "Rossocorsa": {
    "ok": true,
    "count": 2,
-   "last_success": "2026-12-04T05:39:04+00:00"
+   "last_success": "2026-12-05T13:16:30+00:00"
   },
   "Gully Racing": {
    "ok": true,
    "count": 3,
-   "last_success": "2026-12-04T05:39:04+00:00"
+   "last_success": "2026-12-05T13:16:30+00:00"
   },
   "Rehm Race Days": {
    "ok": true,
    "count": 11,
-   "last_success": "2026-12-04T05:39:04+00:00"
+   "last_success": "2026-12-05T13:16:30+00:00"
   },
   "Promoracing": {
    "ok": true,
    "count": 47,
-   "last_success": "2026-12-04T05:39:04+00:00",
-   "warning": "prezzi non letti per 25 pagine (es. Mugello Circuit 2027-03-29: nessun prezzo trovato)"
+   "last_success": "2026-12-05T13:16:30+00:00",
+   "warning": "Prezzi non letti per 1 pagina su 27 (ad esempio Cremona Circuit del 08/05/2027: nessun prezzo trovato)."
   },
   "Actionbike": {
    "ok": true,
    "count": 11,
-   "last_success": "2026-12-04T05:39:04+00:00"
+   "last_success": "2026-12-05T13:16:30+00:00"
   },
   "CR Moto": {
    "ok": true,
    "count": 49,
-   "last_success": "2026-12-04T05:39:04+00:00"
+   "last_success": "2026-12-05T13:16:30+00:00"
   }
  },
  "events": [
@@ -48,14 +48,14 @@
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/89_Timetable_Cartagena_22.-25.12.2026.pdf",
-   "notes": "Massimo 25 piloti per gruppo."
+   "notes": "Massimo 25 piloti per gruppo. Disponibile opzione di trasporto Cartagena-Valencia."
   },
   {
    "organizer": "Rehm Race Days",
    "circuit": "Cartagena",
    "date_start": "2026-12-27",
    "date_end": "2026-12-31",
-   "event_type": "4h Endurance",
+   "event_type": "4h Endurance with LeMans Start",
    "prices": [
     {
      "label": "Event: Cartagena IV",
@@ -64,7 +64,7 @@
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/90_Timetable_Cartagena_27.-31.12.2026.pdf",
-   "notes": "Briefing in DE, EN, IT, FR. LeMans Start. Massimo 25 piloti per gruppo."
+   "notes": "Briefing in tedesco, inglese, italiano e francese. Massimo 25 piloti per gruppo."
   },
   {
    "organizer": "Rehm Race Days",
@@ -74,21 +74,21 @@
    "event_type": "Races & Endurances",
    "prices": [
     {
-     "label": "30-31.12.2026",
+     "label": "Event: Valencia II, 30.-31.12.2026 (con trasporto A/R Valencia-Cartagena)",
      "amount_eur": 540
     },
     {
-     "label": "27-29.12.2026",
+     "label": "Event: Valencia II, 27.-29.12.2026 (con trasporto A/R Valencia-Cartagena)",
      "amount_eur": 790
     },
     {
-     "label": "27-31.12.2026",
+     "label": "Event: Valencia II, 27.-31.12.2026 (con trasporto A/R Valencia-Cartagena)",
      "amount_eur": 1290
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/91_Timetable_Valencia_27.-31.12.2026.pdf",
-   "notes": "Tariffe per periodo diverso (30-31, 27-29, 27-31 dicembre)."
+   "notes": "Prezzi diversi in base ai giorni prenotati; include opzione di trasporto Valencia-Cartagena."
   },
   {
    "organizer": "Rehm Race Days",
@@ -104,7 +104,7 @@
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/92_Timetable_Cartagena_02.-05.01.2027.pdf",
-   "notes": "Massimo 25 piloti per gruppo."
+   "notes": "Massimo 25 piloti per gruppo. Opzione di trasporto Cartagena-Monteblanco."
   },
   {
    "organizer": "Rehm Race Days",
@@ -120,7 +120,7 @@
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/100_Timetable_Monteblanco_18.01.-20.0.2027.pdf",
-   "notes": "Briefing in DE, EN, IT, ES, FR. MotoGP & LeMans Starts."
+   "notes": "Briefing in tedesco, inglese, italiano, spagnolo e francese. Partenze MotoGP e LeMans. Opzioni di trasporto da Cartagena e verso Jerez."
   },
   {
    "organizer": "Rehm Race Days",
@@ -136,7 +136,7 @@
    ],
    "availability": "disponibile",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/101_Timetable_Jerez_22.-24.01.2027.pdf",
-   "notes": "Solo pochi biglietti disponibili. Briefing in DE, FR, IT, ES, EN. Riding in Speed Groups."
+   "notes": "Solo pochi biglietti disponibili. Briefing in cinque lingue. Guida in gruppi di velocità. Opzione trasporto Jerez-Cartagena."
   },
   {
    "organizer": "Rossocorsa",
@@ -178,13 +178,13 @@
    "event_type": "Riding split into Skill/ability Groups",
    "prices": [
     {
-     "label": "Prezzo",
+     "label": "Prezzo incl. transport",
      "amount_eur": 1040.0
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.actionbike.de/en/events/sessions/event-02-andalucia-incl-transport",
-   "notes": "Titolo evento: Andalucía incl. Transport (include il trasporto)"
+   "notes": "Trasporto incluso."
   },
   {
    "organizer": "Gully Racing",
@@ -220,7 +220,7 @@
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/108_Timetable_Cartagena_25.-27.02.2027.pdf",
-   "notes": "Briefing in DE, EN, IT, ES, FR."
+   "notes": "Briefing in tedesco, inglese, italiano, spagnolo e francese."
   },
   {
    "organizer": "Rossocorsa",
@@ -284,18 +284,23 @@
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/105_Timetable_Rijeka_26.-28.03.2027.pdf",
-   "notes": "MotoGP & LeMans Starts."
+   "notes": "Partenze MotoGP e LeMans."
   },
   {
    "organizer": "Promoracing",
    "circuit": "Mugello Circuit",
    "date_start": "2027-03-29",
    "date_end": "2027-03-29",
-   "event_type": "Prove moto - Special Price",
-   "prices": [],
+   "event_type": "Prove moto ▻ Special Price",
+   "prices": [
+    {
+     "label": "Pacchetto 6 turni",
+     "amount_eur": 329.0
+    }
+   ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.692/prove-moto-▻-special-price#29",
-   "notes": "Tariffa Special Price, prezzi non indicati nella pagina."
+   "notes": "Prezzo Early Booking, valido fino al 28/02/2027"
   },
   {
    "organizer": "CR Moto",
@@ -306,7 +311,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 550
+     "amount_eur": 550.0
     }
    ],
    "availability": "disponibile",
@@ -329,7 +334,7 @@
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/109_Timetable_Portimao_03.-05.04.2027.pdf",
-   "notes": null
+   "notes": "Disponibili opzioni extra: box PT, Perfect Box by Alf e trasporto A/R PT."
   },
   {
    "organizer": "CR Moto",
@@ -340,7 +345,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 310
+     "amount_eur": 310.0
     }
    ],
    "availability": "disponibile",
@@ -354,22 +359,32 @@
    "circuit": "Mugello Circuit",
    "date_start": "2027-04-09",
    "date_end": "2027-04-09",
-   "event_type": "Prove moto - Special Price",
-   "prices": [],
+   "event_type": "Prove moto ▻ Special Price",
+   "prices": [
+    {
+     "label": "Venerdì 9 Aprile - Pacchetto 5 o 6 turni",
+     "amount_eur": 295
+    }
+   ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.707/prove-moto-▻-special-price#09",
-   "notes": "Tariffa Special Price, prezzi non indicati nella pagina."
+   "notes": "Prezzo Early Booking, valido fino al 9 marzo 2027"
   },
   {
    "organizer": "Promoracing",
    "circuit": "Mugello Circuit",
    "date_start": "2027-04-10",
    "date_end": "2027-04-10",
-   "event_type": "Prove moto - Special Price",
-   "prices": [],
+   "event_type": "Prove moto ▻ Special Price",
+   "prices": [
+    {
+     "label": "Sabato 10 Aprile - Pacchetto 5 o 6 turni",
+     "amount_eur": 329
+    }
+   ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.707/prove-moto-▻-special-price#10",
-   "notes": "Tariffa Special Price, prezzi non indicati nella pagina."
+   "notes": "Prezzo Early Booking, valido fino al 9 marzo 2027"
   },
   {
    "organizer": "Actionbike",
@@ -393,10 +408,15 @@
    "date_start": "2027-04-16",
    "date_end": "2027-04-16",
    "event_type": "Prove moto turni / sessione finale",
-   "prices": [],
+   "prices": [
+    {
+     "label": "Venerdì 16 aprile - Pacchetto 5/6 turni",
+     "amount_eur": 179
+    }
+   ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.708/prove-moto-turni-sessione-finale#16",
-   "notes": "Prevede turni e sessione finale."
+   "notes": "Prezzo Early Booking, valido fino al 16 marzo 2027"
   },
   {
    "organizer": "Promoracing",
@@ -404,10 +424,15 @@
    "date_start": "2027-04-17",
    "date_end": "2027-04-17",
    "event_type": "Prove moto turni / sessione finale",
-   "prices": [],
+   "prices": [
+    {
+     "label": "Sabato 17 aprile - Pacchetto 5 turni con sessione finale",
+     "amount_eur": 239
+    }
+   ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.708/prove-moto-turni-sessione-finale#17",
-   "notes": "Prevede turni e sessione finale."
+   "notes": "Prezzo Early Booking, valido fino al 16 marzo 2027"
   },
   {
    "organizer": "Promoracing",
@@ -415,10 +440,15 @@
    "date_start": "2027-04-18",
    "date_end": "2027-04-18",
    "event_type": "Prove moto turni / sessione finale",
-   "prices": [],
+   "prices": [
+    {
+     "label": "Domenica 18 aprile - Pacchetto 5 turni con sessione finale",
+     "amount_eur": 239
+    }
+   ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.708/prove-moto-turni-sessione-finale#18",
-   "notes": "Prevede turni e sessione finale."
+   "notes": "Prezzo Early Booking, valido fino al 16 marzo 2027"
   },
   {
    "organizer": "CR Moto",
@@ -429,7 +459,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 195
+     "amount_eur": 195.0
     }
    ],
    "availability": "disponibile",
@@ -452,18 +482,23 @@
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/11/110_Timetable_Aragon_22.-24.04.2027.pdf",
-   "notes": null
+   "notes": "Opzioni di trasporto da Cartagena e verso Barcellona."
   },
   {
    "organizer": "Promoracing",
    "circuit": "Mugello Circuit",
    "date_start": "2027-04-23",
    "date_end": "2027-04-23",
-   "event_type": "Prove moto turni / sessione finale - Special Price",
-   "prices": [],
+   "event_type": "Prove moto turni / sessione finale ▻ Special Price",
+   "prices": [
+    {
+     "label": "Venerdì 23 aprile - Pacchetto 5 turni",
+     "amount_eur": 295
+    }
+   ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.709/prove-moto-turni-sessione-finale-▻-special-price#23",
-   "notes": "Tariffa Special Price, prezzi non indicati. Prevede turni e sessione finale."
+   "notes": "Prezzo Early Booking, valido fino al 23 marzo 2027"
   },
   {
    "organizer": "CR Moto",
@@ -474,7 +509,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 259
+     "amount_eur": 259.0
     }
    ],
    "availability": "disponibile",
@@ -508,22 +543,32 @@
    "circuit": "Mugello Circuit",
    "date_start": "2027-04-24",
    "date_end": "2027-04-24",
-   "event_type": "Prove moto turni / sessione finale - Special Price",
-   "prices": [],
+   "event_type": "Prove moto turni / sessione finale ▻ Special Price",
+   "prices": [
+    {
+     "label": "Sabato 24 aprile - Pacchetto 5 turni",
+     "amount_eur": 329
+    }
+   ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.709/prove-moto-turni-sessione-finale-▻-special-price#24",
-   "notes": "Tariffa Special Price, prezzi non indicati. Prevede turni e sessione finale."
+   "notes": "Prezzo Early Booking, valido fino al 23 marzo 2027"
   },
   {
    "organizer": "Promoracing",
    "circuit": "Mugello Circuit",
    "date_start": "2027-04-25",
    "date_end": "2027-04-25",
-   "event_type": "Prove moto turni / sessione finale - Special Price",
-   "prices": [],
+   "event_type": "Prove moto turni / sessione finale ▻ Special Price",
+   "prices": [
+    {
+     "label": "Domenica 25 aprile - Pacchetto 5 turni con sessione finale",
+     "amount_eur": 329
+    }
+   ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.709/prove-moto-turni-sessione-finale-▻-special-price#25",
-   "notes": "Tariffa Special Price, prezzi non indicati. Prevede turni e sessione finale."
+   "notes": "Prezzo Early Booking, valido fino al 23 marzo 2027"
   },
   {
    "organizer": "Rehm Race Days",
@@ -539,7 +584,7 @@
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/11/111_Timetable_Barcelona_27.-29.04.2027.pdf",
-   "notes": null
+   "notes": "Opzione di trasporto A/R dal magazzino di Cartagena."
   },
   {
    "organizer": "CR Moto",
@@ -550,7 +595,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 275
+     "amount_eur": 275.0
     }
    ],
    "availability": "disponibile",
@@ -568,7 +613,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 295
+     "amount_eur": 295.0
     }
    ],
    "availability": "disponibile",
@@ -610,10 +655,15 @@
    "date_start": "2027-05-09",
    "date_end": "2027-05-09",
    "event_type": "Prove moto con sessione finale",
-   "prices": [],
+   "prices": [
+    {
+     "label": "Pacchetto 5 turni con sessione finale",
+     "amount_eur": 239
+    }
+   ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.711/prove-moto-con-sessione-finale#09",
-   "notes": "Prevede sessione finale."
+   "notes": "Prezzo Early Booking, valido fino al 9 aprile 2027"
   },
   {
    "organizer": "CR Moto",
@@ -624,7 +674,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 185
+     "amount_eur": 185.0
     }
    ],
    "availability": "disponibile",
@@ -642,7 +692,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 235
+     "amount_eur": 235.0
     }
    ],
    "availability": "disponibile",
@@ -657,10 +707,15 @@
    "date_start": "2027-05-15",
    "date_end": "2027-05-15",
    "event_type": "Prove moto",
-   "prices": [],
+   "prices": [
+    {
+     "label": "Pacchetto 5 turni - Sabato 15 maggio",
+     "amount_eur": 355
+    }
+   ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.712/prove-moto#15",
-   "notes": null
+   "notes": "Prezzo Early Booking, valido fino al 15 aprile 2027"
   },
   {
    "organizer": "Promoracing",
@@ -668,10 +723,15 @@
    "date_start": "2027-05-16",
    "date_end": "2027-05-16",
    "event_type": "Prove moto",
-   "prices": [],
+   "prices": [
+    {
+     "label": "Pacchetto 5 turni - Domenica 16 maggio",
+     "amount_eur": 355
+    }
+   ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.712/prove-moto#16",
-   "notes": null
+   "notes": "Prezzo Early Booking, valido fino al 15 aprile 2027"
   },
   {
    "organizer": "CR Moto",
@@ -682,7 +742,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 399
+     "amount_eur": 399.0
     }
    ],
    "availability": "esaurito",
@@ -697,10 +757,15 @@
    "date_start": "2027-05-17",
    "date_end": "2027-05-17",
    "event_type": "Prove moto con sessione finale",
-   "prices": [],
+   "prices": [
+    {
+     "label": "Pacchetto 5 turni con sessione finale",
+     "amount_eur": 249.0
+    }
+   ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.713/prove-moto-con-sessione-finale#17",
-   "notes": "Prevede sessione finale."
+   "notes": "Prezzo Early Booking, valido fino al 17 aprile 2027"
   },
   {
    "organizer": "CR Moto",
@@ -711,7 +776,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 195
+     "amount_eur": 195.0
     }
    ],
    "availability": "disponibile",
@@ -729,7 +794,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 259
+     "amount_eur": 259.0
     }
    ],
    "availability": "disponibile",
@@ -747,7 +812,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 445
+     "amount_eur": 445.0
     }
    ],
    "availability": "disponibile",
@@ -765,7 +830,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 249
+     "amount_eur": 249.0
     }
    ],
    "availability": "disponibile",
@@ -780,10 +845,15 @@
    "date_start": "2027-06-02",
    "date_end": "2027-06-02",
    "event_type": "Prove moto",
-   "prices": [],
+   "prices": [
+    {
+     "label": "Pacchetto 5 turni",
+     "amount_eur": 355.0
+    }
+   ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.714/prove-moto#02",
-   "notes": null
+   "notes": "Prezzo Early Booking, valido fino al 2 maggio 2027"
   },
   {
    "organizer": "CR Moto",
@@ -794,7 +864,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 599
+     "amount_eur": 599.0
     }
    ],
    "availability": "esaurito",
@@ -812,7 +882,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 180
+     "amount_eur": 180.0
     }
    ],
    "availability": "disponibile",
@@ -827,10 +897,15 @@
    "date_start": "2027-06-07",
    "date_end": "2027-06-07",
    "event_type": "Prove moto",
-   "prices": [],
+   "prices": [
+    {
+     "label": "Pacchetto 5 turni (1 giorno, Misano World Circuit)",
+     "amount_eur": 249.0
+    }
+   ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.715/prove-moto#07",
-   "notes": null
+   "notes": "Prezzo Early Booking, valido fino al 7 maggio 2027"
   },
   {
    "organizer": "CR Moto",
@@ -841,7 +916,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 171
+     "amount_eur": 171.0
     }
    ],
    "availability": "disponibile",
@@ -875,7 +950,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 240
+     "amount_eur": 240.0
     }
    ],
    "availability": "disponibile",
@@ -890,10 +965,15 @@
    "date_start": "2027-06-13",
    "date_end": "2027-06-13",
    "event_type": "Prove moto",
-   "prices": [],
+   "prices": [
+    {
+     "label": "Pacchetto 5 turni - Domenica 13 giugno",
+     "amount_eur": 355
+    }
+   ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.716/prove-moto#13",
-   "notes": null
+   "notes": "Prezzo Early Booking, valido fino al 13/05/2027"
   },
   {
    "organizer": "Promoracing",
@@ -901,10 +981,15 @@
    "date_start": "2027-06-14",
    "date_end": "2027-06-14",
    "event_type": "Prove moto",
-   "prices": [],
+   "prices": [
+    {
+     "label": "Pacchetto 5 turni - Lunedì 14 giugno",
+     "amount_eur": 315
+    }
+   ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.716/prove-moto#14",
-   "notes": null
+   "notes": "Prezzo Early Booking, valido fino al 13/05/2027"
   },
   {
    "organizer": "CR Moto",
@@ -915,12 +1000,12 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 387
+     "amount_eur": 387.0
     }
    ],
    "availability": "disponibile",
    "url": "https://www.crmoto.eu/en/users/loginOrRegister?redirect=%2Fen%2Fevents%2Fregister%2F1206",
-   "notes": "Prezzo valido fino all'8 febbraio 2027; prezzo barrato 499 €. Indicato: Stock exhaust.",
+   "notes": "Prezzo valido fino all'8 febbraio 2027; prezzo barrato 499 €",
    "status_label": "50% o più prenotato",
    "status_level": "warn"
   },
@@ -933,14 +1018,14 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 285
+     "amount_eur": 285.0
     }
    ],
    "availability": "disponibile",
    "url": "https://www.crmoto.eu/en/users/loginOrRegister?redirect=%2Fen%2Fevents%2Fregister%2F1208",
    "notes": "Prezzo valido fino all'8 febbraio 2027; prezzo barrato 399 €",
-   "status_label": "Meno del 30% prenotato",
-   "status_level": "ok"
+   "status_label": "30% o più prenotato",
+   "status_level": "warn"
   },
   {
    "organizer": "Promoracing",
@@ -948,10 +1033,15 @@
    "date_start": "2027-06-18",
    "date_end": "2027-06-18",
    "event_type": "Prove moto",
-   "prices": [],
+   "prices": [
+    {
+     "label": "Pacchetto 5 turni - Venerdì 18 giugno",
+     "amount_eur": 315
+    }
+   ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.717/prove-moto#18",
-   "notes": null
+   "notes": "Prezzo Early Booking, valido fino al 18 maggio 2027"
   },
   {
    "organizer": "Promoracing",
@@ -959,10 +1049,15 @@
    "date_start": "2027-06-19",
    "date_end": "2027-06-19",
    "event_type": "Prove moto",
-   "prices": [],
+   "prices": [
+    {
+     "label": "Pacchetto 5 turni - Sabato 19 giugno",
+     "amount_eur": 355
+    }
+   ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.717/prove-moto#19",
-   "notes": null
+   "notes": "Prezzo Early Booking, valido fino al 18 maggio 2027"
   },
   {
    "organizer": "Promoracing",
@@ -970,10 +1065,15 @@
    "date_start": "2027-06-20",
    "date_end": "2027-06-20",
    "event_type": "Prove moto",
-   "prices": [],
+   "prices": [
+    {
+     "label": "Pacchetto 5 turni - Domenica 20 giugno",
+     "amount_eur": 355
+    }
+   ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.717/prove-moto#20",
-   "notes": null
+   "notes": "Prezzo Early Booking, valido fino al 18 maggio 2027"
   },
   {
    "organizer": "CR Moto",
@@ -984,7 +1084,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 359
+     "amount_eur": 359.0
     }
    ],
    "availability": "esaurito",
@@ -1002,7 +1102,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 171
+     "amount_eur": 171.0
     }
    ],
    "availability": "disponibile",
@@ -1017,10 +1117,15 @@
    "date_start": "2027-06-21",
    "date_end": "2027-06-21",
    "event_type": "Prove moto",
-   "prices": [],
+   "prices": [
+    {
+     "label": "Pacchetto 5 turni",
+     "amount_eur": 179.0
+    }
+   ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.718/prove-moto-#21",
-   "notes": null
+   "notes": "Prezzo Early Booking, valido fino al 21 maggio 2027"
   },
   {
    "organizer": "CR Moto",
@@ -1031,7 +1136,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 170
+     "amount_eur": 170.0
     }
    ],
    "availability": "disponibile",
@@ -1049,14 +1154,14 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 399
+     "amount_eur": 399.0
     }
    ],
    "availability": "disponibile",
    "url": "https://www.crmoto.eu/en/users/loginOrRegister?redirect=%2Fen%2Fevents%2Fregister%2F1214",
    "notes": "Prezzo valido fino all'8 febbraio 2027; prezzo barrato 499 €",
-   "status_label": "Meno del 30% prenotato",
-   "status_level": "ok"
+   "status_label": "30% o più prenotato",
+   "status_level": "warn"
   },
   {
    "organizer": "CR Moto",
@@ -1067,14 +1172,14 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 249
+     "amount_eur": 249.0
     }
    ],
    "availability": "disponibile",
    "url": "https://www.crmoto.eu/en/users/loginOrRegister?redirect=%2Fen%2Fevents%2Fregister%2F1200",
    "notes": "Prezzo valido fino all'8 febbraio 2027; prezzo barrato 349 €",
-   "status_label": "Meno del 30% prenotato",
-   "status_level": "ok"
+   "status_label": "30% o più prenotato",
+   "status_level": "warn"
   },
   {
    "organizer": "CR Moto",
@@ -1085,7 +1190,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 359
+     "amount_eur": 359.0
     }
    ],
    "availability": "disponibile",
@@ -1103,7 +1208,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 295
+     "amount_eur": 295.0
     }
    ],
    "availability": "disponibile",
@@ -1121,7 +1226,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 185
+     "amount_eur": 185.0
     }
    ],
    "availability": "disponibile",
@@ -1139,7 +1244,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 249
+     "amount_eur": 249.0
     }
    ],
    "availability": "disponibile",
@@ -1157,7 +1262,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 171
+     "amount_eur": 171.0
     }
    ],
    "availability": "disponibile",
@@ -1188,10 +1293,15 @@
    "date_start": "2027-07-16",
    "date_end": "2027-07-16",
    "event_type": "Prove moto",
-   "prices": [],
+   "prices": [
+    {
+     "label": "Venerdì 16 luglio - Pacchetto 5/6 turni",
+     "amount_eur": 315
+    }
+   ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.706/prove-moto#16",
-   "notes": null
+   "notes": "Prezzo Early Booking, valido fino al 16 giugno 2027"
   },
   {
    "organizer": "Promoracing",
@@ -1199,10 +1309,15 @@
    "date_start": "2027-07-17",
    "date_end": "2027-07-17",
    "event_type": "Prove moto",
-   "prices": [],
+   "prices": [
+    {
+     "label": "Sabato 17 luglio - Pacchetto 5/6 turni",
+     "amount_eur": 355
+    }
+   ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.706/prove-moto#17",
-   "notes": null
+   "notes": "Prezzo Early Booking, valido fino al 16 giugno 2027"
   },
   {
    "organizer": "Promoracing",
@@ -1210,10 +1325,15 @@
    "date_start": "2027-07-17",
    "date_end": "2027-07-17",
    "event_type": "Prove moto con sessione finale",
-   "prices": [],
+   "prices": [
+    {
+     "label": "Pacchetto 5 turni con sessione finale - Sabato 17 luglio",
+     "amount_eur": 239
+    }
+   ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.719/prove-moto-con-sessione-finale#17",
-   "notes": "Prevede sessione finale."
+   "notes": "Prezzo Early Booking, valido fino al 17 giugno 2027"
   },
   {
    "organizer": "Promoracing",
@@ -1221,10 +1341,15 @@
    "date_start": "2027-07-18",
    "date_end": "2027-07-18",
    "event_type": "Prove moto",
-   "prices": [],
+   "prices": [
+    {
+     "label": "Domenica 18 luglio - Pacchetto 4 turni",
+     "amount_eur": 269
+    }
+   ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.706/prove-moto#18",
-   "notes": null
+   "notes": "Prezzo Early Booking, valido fino al 16 giugno 2027"
   },
   {
    "organizer": "Promoracing",
@@ -1232,10 +1357,15 @@
    "date_start": "2027-07-18",
    "date_end": "2027-07-18",
    "event_type": "Prove moto con sessione finale",
-   "prices": [],
+   "prices": [
+    {
+     "label": "Pacchetto 5 turni con sessione finale - Domenica 18 luglio",
+     "amount_eur": 239
+    }
+   ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.719/prove-moto-con-sessione-finale#18",
-   "notes": "Prevede sessione finale."
+   "notes": "Prezzo Early Booking, valido fino al 17 giugno 2027"
   },
   {
    "organizer": "CR Moto",
@@ -1246,7 +1376,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 699
+     "amount_eur": 699.0
     }
    ],
    "availability": "disponibile",
@@ -1264,7 +1394,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 399
+     "amount_eur": 399.0
     }
    ],
    "availability": "esaurito",
@@ -1279,10 +1409,15 @@
    "date_start": "2027-07-26",
    "date_end": "2027-07-26",
    "event_type": "Prove moto turni / sessione finale",
-   "prices": [],
+   "prices": [
+    {
+     "label": "Pacchetto 5 turni",
+     "amount_eur": 249.0
+    }
+   ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.720/prove-moto-turni-sessione-finale#26",
-   "notes": "Prevede turni e sessione finale."
+   "notes": "Prezzo Early Booking, valido fino al 26 giugno 2027"
   },
   {
    "organizer": "Promoracing",
@@ -1290,10 +1425,15 @@
    "date_start": "2027-07-27",
    "date_end": "2027-07-27",
    "event_type": "Prove moto turni / sessione finale",
-   "prices": [],
+   "prices": [
+    {
+     "label": "Pacchetto 5 turni con sessione finale",
+     "amount_eur": 249.0
+    }
+   ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.720/prove-moto-turni-sessione-finale#27",
-   "notes": "Prevede turni e sessione finale."
+   "notes": "Prezzo Early Booking, valido fino al 26 giugno 2027"
   },
   {
    "organizer": "CR Moto",
@@ -1304,7 +1444,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 399
+     "amount_eur": 399.0
     }
    ],
    "availability": "disponibile",
@@ -1322,7 +1462,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 499
+     "amount_eur": 499.0
     }
    ],
    "availability": "esaurito",
@@ -1340,7 +1480,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 539
+     "amount_eur": 539.0
     }
    ],
    "availability": "disponibile",
@@ -1358,7 +1498,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 170
+     "amount_eur": 170.0
     }
    ],
    "availability": "disponibile",
@@ -1376,7 +1516,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 171
+     "amount_eur": 171.0
     }
    ],
    "availability": "disponibile",
@@ -1394,7 +1534,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 310
+     "amount_eur": 310.0
     }
    ],
    "availability": "disponibile",
@@ -1412,7 +1552,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 199
+     "amount_eur": 199.0
     }
    ],
    "availability": "disponibile",
@@ -1443,10 +1583,15 @@
    "date_start": "2027-08-20",
    "date_end": "2027-08-20",
    "event_type": "Prove moto",
-   "prices": [],
+   "prices": [
+    {
+     "label": "Venerdì 20 agosto - Pacchetto 6 turni",
+     "amount_eur": 315
+    }
+   ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.721/prove-moto#20",
-   "notes": null
+   "notes": "Prezzo Early Booking, valido fino al 20 luglio 2027"
   },
   {
    "organizer": "CR Moto",
@@ -1457,7 +1602,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 255
+     "amount_eur": 255.0
     }
    ],
    "availability": "disponibile",
@@ -1472,10 +1617,15 @@
    "date_start": "2027-08-21",
    "date_end": "2027-08-21",
    "event_type": "Prove moto",
-   "prices": [],
+   "prices": [
+    {
+     "label": "Sabato 21 agosto - Pacchetto 6 turni",
+     "amount_eur": 355
+    }
+   ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.721/prove-moto#21",
-   "notes": null
+   "notes": "Prezzo Early Booking, valido fino al 20 luglio 2027"
   },
   {
    "organizer": "Promoracing",
@@ -1483,10 +1633,15 @@
    "date_start": "2027-08-22",
    "date_end": "2027-08-22",
    "event_type": "Prove moto",
-   "prices": [],
+   "prices": [
+    {
+     "label": "Domenica 22 agosto - Pacchetto 6 turni",
+     "amount_eur": 355
+    }
+   ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.721/prove-moto#22",
-   "notes": null
+   "notes": "Prezzo Early Booking, valido fino al 20 luglio 2027"
   },
   {
    "organizer": "CR Moto",
@@ -1497,7 +1652,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 440
+     "amount_eur": 440.0
     }
    ],
    "availability": "disponibile",
@@ -1512,10 +1667,15 @@
    "date_start": "2027-08-28",
    "date_end": "2027-08-28",
    "event_type": "Prove moto",
-   "prices": [],
+   "prices": [
+    {
+     "label": "Sabato 28 agosto - Pacchetto 5 turni",
+     "amount_eur": 355
+    }
+   ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.722/prove-moto#28",
-   "notes": null
+   "notes": "Prezzo Early Booking, valido fino al 28 luglio 2027"
   },
   {
    "organizer": "Promoracing",
@@ -1523,10 +1683,15 @@
    "date_start": "2027-08-29",
    "date_end": "2027-08-29",
    "event_type": "Prove moto",
-   "prices": [],
+   "prices": [
+    {
+     "label": "Domenica 29 agosto - Pacchetto 5 turni",
+     "amount_eur": 355
+    }
+   ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.722/prove-moto#29",
-   "notes": null
+   "notes": "Prezzo Early Booking, valido fino al 28 luglio 2027"
   },
   {
    "organizer": "CR Moto",
@@ -1537,7 +1702,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 399
+     "amount_eur": 399.0
     }
    ],
    "availability": "disponibile",
@@ -1555,7 +1720,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 455
+     "amount_eur": 455.0
     }
    ],
    "availability": "disponibile",
@@ -1573,7 +1738,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 539
+     "amount_eur": 539.0
     }
    ],
    "availability": "disponibile",
@@ -1591,7 +1756,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 171
+     "amount_eur": 171.0
     }
    ],
    "availability": "disponibile",
@@ -1606,10 +1771,15 @@
    "date_start": "2027-09-14",
    "date_end": "2027-09-14",
    "event_type": "Prove moto con sessione finale",
-   "prices": [],
+   "prices": [
+    {
+     "label": "Pacchetto 5 turni con sessione finale",
+     "amount_eur": 315.0
+    }
+   ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.723/prove-moto-con-sessione-finale#14",
-   "notes": "Prevede sessione finale."
+   "notes": "Prezzo Early Booking, valido fino al 14 agosto 2027"
   },
   {
    "organizer": "CR Moto",
@@ -1620,7 +1790,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 170
+     "amount_eur": 170.0
     }
    ],
    "availability": "disponibile",
@@ -1658,7 +1828,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 310
+     "amount_eur": 310.0
     }
    ],
    "availability": "disponibile",
@@ -1673,10 +1843,15 @@
    "date_start": "2027-09-19",
    "date_end": "2027-09-19",
    "event_type": "Prove moto con sessione finale",
-   "prices": [],
+   "prices": [
+    {
+     "label": "Pacchetto 5 turni con sessione finale",
+     "amount_eur": 239.0
+    }
+   ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.724/prove-moto-con-sessione-finale#19",
-   "notes": "Prevede sessione finale."
+   "notes": "Prezzo Early Booking, valido fino al 21 maggio 2027"
   },
   {
    "organizer": "CR Moto",
@@ -1687,7 +1862,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 285
+     "amount_eur": 285.0
     }
    ],
    "availability": "disponibile",
@@ -1702,10 +1877,15 @@
    "date_start": "2027-09-26",
    "date_end": "2027-09-26",
    "event_type": "Prove moto turni / sessione finale",
-   "prices": [],
+   "prices": [
+    {
+     "label": "Domenica - Pacchetto 5 turni",
+     "amount_eur": 355
+    }
+   ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.725/prove-moto-turni-sessione-finale#26",
-   "notes": "Prevede turni e sessione finale."
+   "notes": "Prezzo Early Booking, valido fino al 26 agosto 2027"
   },
   {
    "organizer": "Promoracing",
@@ -1713,10 +1893,15 @@
    "date_start": "2027-09-27",
    "date_end": "2027-09-27",
    "event_type": "Prove moto turni / sessione finale",
-   "prices": [],
+   "prices": [
+    {
+     "label": "Lunedì - Pacchetto 5 turni",
+     "amount_eur": 315
+    }
+   ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.725/prove-moto-turni-sessione-finale#27",
-   "notes": "Prevede turni e sessione finale."
+   "notes": "Prezzo Early Booking, valido fino al 26 agosto 2027"
   },
   {
    "organizer": "Promoracing",
@@ -1724,10 +1909,15 @@
    "date_start": "2027-09-28",
    "date_end": "2027-09-28",
    "event_type": "Prove moto turni / sessione finale",
-   "prices": [],
+   "prices": [
+    {
+     "label": "Martedì - Pacchetto 5 turni con sessione finale",
+     "amount_eur": 315
+    }
+   ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.725/prove-moto-turni-sessione-finale#28",
-   "notes": "Prevede turni e sessione finale."
+   "notes": "Prezzo Early Booking, valido fino al 26 agosto 2027"
   },
   {
    "organizer": "Promoracing",
@@ -1735,10 +1925,15 @@
    "date_start": "2027-10-02",
    "date_end": "2027-10-02",
    "event_type": "Prove moto",
-   "prices": [],
+   "prices": [
+    {
+     "label": "Pacchetto 5 turni",
+     "amount_eur": 279.0
+    }
+   ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.726/prove-moto#02",
-   "notes": null
+   "notes": "Prezzo Early Booking, valido fino al 2 settembre 2027"
   },
   {
    "organizer": "Promoracing",
@@ -1746,10 +1941,15 @@
    "date_start": "2027-10-08",
    "date_end": "2027-10-08",
    "event_type": "Prove moto",
-   "prices": [],
+   "prices": [
+    {
+     "label": "Venerdì 8 ottobre - Pacchetto 5 turni",
+     "amount_eur": 315
+    }
+   ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.729/prove-moto#08",
-   "notes": null
+   "notes": "Prezzo Early Booking, valido fino al 8 settembre 2027"
   },
   {
    "organizer": "Promoracing",
@@ -1757,10 +1957,15 @@
    "date_start": "2027-10-09",
    "date_end": "2027-10-09",
    "event_type": "Prove moto",
-   "prices": [],
+   "prices": [
+    {
+     "label": "Sabato 9 ottobre - Pacchetto 5 turni",
+     "amount_eur": 355
+    }
+   ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.729/prove-moto#09",
-   "notes": null
+   "notes": "Prezzo Early Booking, valido fino al 8 settembre 2027"
   },
   {
    "organizer": "Promoracing",
@@ -1768,10 +1973,15 @@
    "date_start": "2027-10-10",
    "date_end": "2027-10-10",
    "event_type": "Prove moto",
-   "prices": [],
+   "prices": [
+    {
+     "label": "Domenica 10 ottobre - Pacchetto 5 turni",
+     "amount_eur": 355
+    }
+   ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.729/prove-moto#10",
-   "notes": null
+   "notes": "Prezzo Early Booking, valido fino al 8 settembre 2027"
   },
   {
    "organizer": "Promoracing",
@@ -1779,10 +1989,15 @@
    "date_start": "2027-10-17",
    "date_end": "2027-10-17",
    "event_type": "Prove moto",
-   "prices": [],
+   "prices": [
+    {
+     "label": "Pacchetto 5 turni",
+     "amount_eur": 279.0
+    }
+   ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.727/prove-moto#17",
-   "notes": null
+   "notes": "Prezzo Early Booking, valido fino al 17 settembre 2027"
   },
   {
    "organizer": "Promoracing",
@@ -1790,10 +2005,15 @@
    "date_start": "2027-10-18",
    "date_end": "2027-10-18",
    "event_type": "Prove moto con sessione finale",
-   "prices": [],
+   "prices": [
+    {
+     "label": "Pacchetto 5 turni con sessione finale",
+     "amount_eur": 355
+    }
+   ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.728/prove-moto-con-sessione-finale#18",
-   "notes": "Prevede sessione finale."
+   "notes": "Prezzo Early Booking, valido fino al 18 settembre 2027"
   },
   {
    "organizer": "Actionbike",
@@ -1856,7 +2076,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 530
+     "amount_eur": 530.0
     }
    ],
    "availability": "disponibile",
@@ -1874,7 +2094,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 485
+     "amount_eur": 485.0
     }
    ],
    "availability": "disponibile",
