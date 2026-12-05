@@ -105,6 +105,9 @@ CIRCUIT_NAMES = {
     "Pannonia Ring": "Pannoniaring",
     "Slovakiaring": "Slovakia Ring",
     "Redbull Ring": "Red Bull Ring",
+    "Misano World Circuit": "Misano",
+    "Mugello Circuit": "Mugello",
+    "Barcelona": "Barcellona",
 }
 
 
