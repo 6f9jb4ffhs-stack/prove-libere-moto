@@ -1,36 +1,36 @@
 {
- "updated": "2026-12-08T16:04:25+00:00",
+ "updated": "2026-12-09T18:34:36+00:00",
  "sources": {
   "Rossocorsa": {
    "ok": true,
    "count": 2,
-   "last_success": "2026-12-08T16:04:25+00:00"
+   "last_success": "2026-12-09T18:34:36+00:00"
   },
   "Gully Racing": {
    "ok": true,
    "count": 3,
-   "last_success": "2026-12-08T16:04:25+00:00"
+   "last_success": "2026-12-09T18:34:36+00:00"
   },
   "Rehm Race Days": {
    "ok": true,
    "count": 11,
-   "last_success": "2026-12-08T16:04:25+00:00"
+   "last_success": "2026-12-09T18:34:36+00:00"
   },
   "Promoracing": {
    "ok": true,
    "count": 47,
-   "last_success": "2026-12-08T16:04:25+00:00",
+   "last_success": "2026-12-09T18:34:36+00:00",
    "warning": "Prezzi non letti per 1 pagina su 27 (ad esempio Cremona Circuit del 08/05/2027: nessun prezzo trovato)."
   },
   "Actionbike": {
    "ok": true,
    "count": 11,
-   "last_success": "2026-12-08T16:04:25+00:00"
+   "last_success": "2026-12-09T18:34:36+00:00"
   },
   "CR Moto": {
    "ok": true,
    "count": 49,
-   "last_success": "2026-12-08T16:04:25+00:00"
+   "last_success": "2026-12-09T18:34:36+00:00"
   }
  },
  "events": [
@@ -43,7 +43,7 @@
    "prices": [
     {
      "label": "Event: Cartagena III",
-     "amount_eur": 540
+     "amount_eur": 540.0
     }
    ],
    "availability": "non_indicata",
@@ -55,16 +55,16 @@
    "circuit": "Cartagena",
    "date_start": "2026-12-27",
    "date_end": "2026-12-31",
-   "event_type": "Endurance 4h",
+   "event_type": "4h Endurance with LeMans Start",
    "prices": [
     {
      "label": "Event: Cartagena IV",
-     "amount_eur": 760
+     "amount_eur": 760.0
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/90_Timetable_Cartagena_27.-31.12.2026.pdf",
-   "notes": "Briefing in tedesco, inglese, italiano e francese. Partenza LeMans. Massimo 25 piloti per gruppo."
+   "notes": "Briefing in DE, EN, IT, FR. Massimo 25 piloti per gruppo."
   },
   {
    "organizer": "Rehm Race Days",
@@ -74,21 +74,21 @@
    "event_type": "Races & Endurances",
    "prices": [
     {
-     "label": "Event Valencia II, 30-31.12.2026 (2 giorni)",
-     "amount_eur": 540
+     "label": "Event 30.+31.12.2026",
+     "amount_eur": 540.0
     },
     {
-     "label": "Event Valencia II, 27-29.12.2026 (3 giorni)",
-     "amount_eur": 790
+     "label": "Event 27.-29.12.2026",
+     "amount_eur": 790.0
     },
     {
-     "label": "Event Valencia II, 27-31.12.2026 (5 giorni)",
-     "amount_eur": 1290
+     "label": "Event 27.-31.12.2026",
+     "amount_eur": 1290.0
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/91_Timetable_Valencia_27.-31.12.2026.pdf",
-   "notes": "Tariffe per diversi periodi di partecipazione. Trasporto andata e ritorno Valencia-Cartagena disponibile, prezzo non indicato."
+   "notes": "Tariffe per periodo. Le voci di trasporto Valencia-Cartagena presenti nella pagina non sono incluse negli importi."
   },
   {
    "organizer": "Rehm Race Days",
@@ -99,12 +99,12 @@
    "prices": [
     {
      "label": "Event: Cartagena I",
-     "amount_eur": 590
+     "amount_eur": 590.0
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/92_Timetable_Cartagena_02.-05.01.2027.pdf",
-   "notes": "Massimo 25 piloti per gruppo. Trasporto andata e ritorno verso Monteblanco disponibile, prezzo non indicato."
+   "notes": "Massimo 25 piloti per gruppo."
   },
   {
    "organizer": "Rehm Race Days",
@@ -115,12 +115,12 @@
    "prices": [
     {
      "label": "Event: Monteblanco",
-     "amount_eur": 630
+     "amount_eur": 630.0
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/100_Timetable_Monteblanco_18.01.-20.0.2027.pdf",
-   "notes": "Briefing in tedesco, inglese, italiano, spagnolo e francese. Partenze MotoGP e LeMans. Opzioni trasporto elencate, prezzi non indicati."
+   "notes": "Briefing in DE, EN, IT, ES, FR. MotoGP & LeMans Starts."
   },
   {
    "organizer": "Rehm Race Days",
@@ -131,12 +131,12 @@
    "prices": [
     {
      "label": "Event: Jerez I",
-     "amount_eur": 790
+     "amount_eur": 790.0
     }
    ],
    "availability": "disponibile",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/101_Timetable_Jerez_22.-24.01.2027.pdf",
-   "notes": "Solo pochi biglietti disponibili. Briefing in cinque lingue. Guida in gruppi di velocità. Trasporto verso Cartagena disponibile, prezzo non indicato."
+   "notes": "Nur wenige Tickets verfügbar (poche biglietti disponibili). Briefing in DE, FR, IT, ES, EN. Riding in Speed Groups."
   },
   {
    "organizer": "Rossocorsa",
@@ -152,7 +152,7 @@
    ],
    "availability": "non_indicata",
    "url": "https://www.rossocorsaonline.com/prove/detail/391",
-   "notes": null
+   "notes": "Prezzo indicato come 'a partire da'; tariffe complete non riportate nel testo."
   },
   {
    "organizer": "Promoracing",
@@ -178,13 +178,13 @@
    "event_type": "Riding split into Skill/ability Groups",
    "prices": [
     {
-     "label": "Prezzo",
-     "amount_eur": 1040
+     "label": "prezzo incl. Transport",
+     "amount_eur": 1040.0
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.actionbike.de/en/events/sessions/event-02-andalucia-incl-transport",
-   "notes": "Trasporto incluso"
+   "notes": "Versione con trasporto incluso (incl. Transport)."
   },
   {
    "organizer": "Gully Racing",
@@ -215,12 +215,12 @@
    "prices": [
     {
      "label": "Event: Cartagena II",
-     "amount_eur": 480
+     "amount_eur": 480.0
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/108_Timetable_Cartagena_25.-27.02.2027.pdf",
-   "notes": "Briefing in tedesco, inglese, italiano, spagnolo e francese."
+   "notes": "Briefing in DE, EN, IT, ES, FR."
   },
   {
    "organizer": "Rossocorsa",
@@ -236,7 +236,7 @@
    ],
    "availability": "non_indicata",
    "url": "https://www.rossocorsaonline.com/prove/detail/393",
-   "notes": null
+   "notes": "Prezzo indicato come 'a partire da'; tariffe complete non riportate nel testo."
   },
   {
    "organizer": "Promoracing",
@@ -262,8 +262,8 @@
    "event_type": "Riding split into Skill/ability Groups",
    "prices": [
     {
-     "label": "Prezzo",
-     "amount_eur": 890
+     "label": "prezzo",
+     "amount_eur": 890.0
     }
    ],
    "availability": "non_indicata",
@@ -279,12 +279,12 @@
    "prices": [
     {
      "label": "Event: Rijeka I",
-     "amount_eur": 590
+     "amount_eur": 590.0
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/105_Timetable_Rijeka_26.-28.03.2027.pdf",
-   "notes": "Partenze MotoGP e LeMans."
+   "notes": "MotoGP & LeMans Starts."
   },
   {
    "organizer": "Promoracing",
@@ -294,8 +294,8 @@
    "event_type": "Prove moto - Special Price",
    "prices": [
     {
-     "label": "Pacchetto 6 turni",
-     "amount_eur": 329.0
+     "label": "PROVE MOTO ▻ SPECIAL PRICE - Pacchetto 6 turni",
+     "amount_eur": 329
     }
    ],
    "availability": "disponibile",
@@ -311,7 +311,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 550
+     "amount_eur": 550.0
     }
    ],
    "availability": "disponibile",
@@ -329,12 +329,12 @@
    "prices": [
     {
      "label": "Event: Portimao I",
-     "amount_eur": 890
+     "amount_eur": 890.0
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/109_Timetable_Portimao_03.-05.04.2027.pdf",
-   "notes": "Opzioni extra elencate: box, Perfect Box by Alf e trasporto andata e ritorno, prezzi non indicati."
+   "notes": null
   },
   {
    "organizer": "CR Moto",
@@ -345,7 +345,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 310
+     "amount_eur": 310.0
     }
    ],
    "availability": "disponibile",
@@ -362,13 +362,13 @@
    "event_type": "Prove moto - Special Price",
    "prices": [
     {
-     "label": "Pacchetto 5 o 6 turni",
+     "label": "Pacchetto 5 o 6 turni - Venerdì 9 Aprile",
      "amount_eur": 295
     }
    ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.707/prove-moto-▻-special-price#09",
-   "notes": "Prezzo Early Booking, valido fino al 09/03/2027"
+   "notes": "Prezzo Early Booking, valido fino al 9 marzo 2027"
   },
   {
    "organizer": "Promoracing",
@@ -378,13 +378,13 @@
    "event_type": "Prove moto - Special Price",
    "prices": [
     {
-     "label": "Pacchetto 5 o 6 turni",
+     "label": "Pacchetto 5 o 6 turni - Sabato 10 Aprile",
      "amount_eur": 329
     }
    ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.707/prove-moto-▻-special-price#10",
-   "notes": "Prezzo Early Booking, valido fino al 09/03/2027"
+   "notes": "Prezzo Early Booking, valido fino al 9 marzo 2027"
   },
   {
    "organizer": "Actionbike",
@@ -394,8 +394,8 @@
    "event_type": "Combi Race Weekend/Free Riding",
    "prices": [
     {
-     "label": "Prezzo",
-     "amount_eur": 660
+     "label": "prezzo",
+     "amount_eur": 660.0
     }
    ],
    "availability": "non_indicata",
@@ -410,7 +410,7 @@
    "event_type": "Prove moto turni / sessione finale",
    "prices": [
     {
-     "label": "Pacchetto 5/6 turni, venerdì 16 aprile",
+     "label": "Venerdì 16 aprile - Pacchetto 5/6 turni",
      "amount_eur": 179
     }
    ],
@@ -426,7 +426,7 @@
    "event_type": "Prove moto turni / sessione finale",
    "prices": [
     {
-     "label": "Pacchetto 5 turni con sessione finale, sabato 17 aprile",
+     "label": "Sabato 17 aprile - Pacchetto 5 turni con sessione finale",
      "amount_eur": 239
     }
    ],
@@ -442,7 +442,7 @@
    "event_type": "Prove moto turni / sessione finale",
    "prices": [
     {
-     "label": "Pacchetto 5 turni con sessione finale, domenica 18 aprile",
+     "label": "Domenica 18 aprile - Pacchetto 5 turni con sessione finale",
      "amount_eur": 239
     }
    ],
@@ -459,7 +459,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 199
+     "amount_eur": 199.0
     }
    ],
    "availability": "disponibile",
@@ -477,12 +477,12 @@
    "prices": [
     {
      "label": "Event: Aragon I",
-     "amount_eur": 840
+     "amount_eur": 840.0
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/11/110_Timetable_Aragon_22.-24.04.2027.pdf",
-   "notes": "Opzioni trasporto andata e ritorno elencate (da Barcellona e da Cartagena), prezzi non indicati."
+   "notes": null
   },
   {
    "organizer": "Promoracing",
@@ -509,7 +509,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 269
+     "amount_eur": 269.0
     }
    ],
    "availability": "disponibile",
@@ -579,12 +579,12 @@
    "prices": [
     {
      "label": "Event: Barcelona",
-     "amount_eur": 970
+     "amount_eur": 970.0
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/11/111_Timetable_Barcelona_27.-29.04.2027.pdf",
-   "notes": "Trasporto andata e ritorno da Cartagena disponibile, prezzo non indicato."
+   "notes": null
   },
   {
    "organizer": "CR Moto",
@@ -595,7 +595,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 275
+     "amount_eur": 275.0
     }
    ],
    "availability": "disponibile",
@@ -613,14 +613,14 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 295
+     "amount_eur": 295.0
     }
    ],
    "availability": "disponibile",
    "url": "https://www.crmoto.eu/en/users/loginOrRegister?redirect=%2Fen%2Fevents%2Fregister%2F1210",
    "notes": "Prezzo valido fino all'8 febbraio 2027; prezzo barrato 399 €",
-   "status_label": "50% o più prenotato",
-   "status_level": "warn"
+   "status_label": "80% o più prenotato",
+   "status_level": "bad"
   },
   {
    "organizer": "Actionbike",
@@ -630,8 +630,8 @@
    "event_type": null,
    "prices": [
     {
-     "label": "Prezzo",
-     "amount_eur": 650
+     "label": "prezzo",
+     "amount_eur": 650.0
     }
    ],
    "availability": "non_indicata",
@@ -658,7 +658,7 @@
    "prices": [
     {
      "label": "Pacchetto 5 turni con sessione finale",
-     "amount_eur": 239.0
+     "amount_eur": 239
     }
    ],
    "availability": "disponibile",
@@ -674,7 +674,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 185
+     "amount_eur": 185.0
     }
    ],
    "availability": "disponibile",
@@ -692,7 +692,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 235
+     "amount_eur": 235.0
     }
    ],
    "availability": "disponibile",
@@ -709,7 +709,7 @@
    "event_type": "Prove moto",
    "prices": [
     {
-     "label": "Pacchetto 5 turni - Sabato 15 maggio",
+     "label": "Sabato 15 maggio - Pacchetto 5 turni",
      "amount_eur": 355
     }
    ],
@@ -725,7 +725,7 @@
    "event_type": "Prove moto",
    "prices": [
     {
-     "label": "Pacchetto 5 turni - Domenica 16 maggio",
+     "label": "Domenica 16 maggio - Pacchetto 5 turni",
      "amount_eur": 355
     }
    ],
@@ -742,7 +742,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 450
+     "amount_eur": 450.0
     }
    ],
    "availability": "esaurito",
@@ -765,7 +765,7 @@
    ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.713/prove-moto-con-sessione-finale#17",
-   "notes": "Prezzo Early Booking, valido fino al 17/04/2027"
+   "notes": "Prezzo Early Booking, valido fino al 17 aprile 2027"
   },
   {
    "organizer": "CR Moto",
@@ -776,12 +776,12 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 199
+     "amount_eur": 199.0
     }
    ],
    "availability": "esaurito",
    "url": "https://www.crmoto.eu/en/users/loginOrRegister?redirect=%2Fen%2Fevents%2Fregister%2F1190",
-   "notes": "Prezzo valido fino all'8 febbraio 2027; prezzo barrato 289 €",
+   "notes": "Prezzo valido fino al 18 dicembre 2026; prezzo barrato 289 €",
    "status_label": "Sold out / lista d'attesa",
    "status_level": "bad"
   },
@@ -794,7 +794,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 269
+     "amount_eur": 269.0
     }
    ],
    "availability": "disponibile",
@@ -812,7 +812,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 445
+     "amount_eur": 445.0
     }
    ],
    "availability": "disponibile",
@@ -830,7 +830,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 249
+     "amount_eur": 249.0
     }
    ],
    "availability": "disponibile",
@@ -848,7 +848,7 @@
    "prices": [
     {
      "label": "Pacchetto 5 turni",
-     "amount_eur": 355.0
+     "amount_eur": 355
     }
    ],
    "availability": "disponibile",
@@ -864,7 +864,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 650
+     "amount_eur": 650.0
     }
    ],
    "availability": "esaurito",
@@ -882,7 +882,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 180
+     "amount_eur": 180.0
     }
    ],
    "availability": "disponibile",
@@ -900,7 +900,7 @@
    "prices": [
     {
      "label": "Pacchetto 5 turni",
-     "amount_eur": 249
+     "amount_eur": 249.0
     }
    ],
    "availability": "disponibile",
@@ -916,7 +916,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 171
+     "amount_eur": 171.0
     }
    ],
    "availability": "disponibile",
@@ -933,8 +933,8 @@
    "event_type": null,
    "prices": [
     {
-     "label": "Prezzo",
-     "amount_eur": 560
+     "label": "prezzo",
+     "amount_eur": 560.0
     }
    ],
    "availability": "non_indicata",
@@ -950,7 +950,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 240
+     "amount_eur": 240.0
     }
    ],
    "availability": "disponibile",
@@ -1000,7 +1000,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 387
+     "amount_eur": 387.0
     }
    ],
    "availability": "disponibile",
@@ -1018,7 +1018,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 285
+     "amount_eur": 285.0
     }
    ],
    "availability": "disponibile",
@@ -1035,7 +1035,7 @@
    "event_type": "Prove moto",
    "prices": [
     {
-     "label": "Pacchetto 5 turni - Venerdì 18 giugno",
+     "label": "Venerdì 18 giugno - Pacchetto 5 turni",
      "amount_eur": 315
     }
    ],
@@ -1051,7 +1051,7 @@
    "event_type": "Prove moto",
    "prices": [
     {
-     "label": "Pacchetto 5 turni - Sabato 19 giugno",
+     "label": "Sabato 19 giugno - Pacchetto 5 turni",
      "amount_eur": 355
     }
    ],
@@ -1067,7 +1067,7 @@
    "event_type": "Prove moto",
    "prices": [
     {
-     "label": "Pacchetto 5 turni - Domenica 20 giugno",
+     "label": "Domenica 20 giugno - Pacchetto 5 turni",
      "amount_eur": 355
     }
    ],
@@ -1084,7 +1084,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 359
+     "amount_eur": 359.0
     }
    ],
    "availability": "esaurito",
@@ -1102,7 +1102,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 171
+     "amount_eur": 171.0
     }
    ],
    "availability": "disponibile",
@@ -1120,7 +1120,7 @@
    "prices": [
     {
      "label": "Pacchetto 5 turni",
-     "amount_eur": 179.0
+     "amount_eur": 179
     }
    ],
    "availability": "disponibile",
@@ -1136,7 +1136,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 170
+     "amount_eur": 170.0
     }
    ],
    "availability": "disponibile",
@@ -1154,7 +1154,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 399
+     "amount_eur": 399.0
     }
    ],
    "availability": "disponibile",
@@ -1172,7 +1172,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 249
+     "amount_eur": 249.0
     }
    ],
    "availability": "disponibile",
@@ -1190,7 +1190,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 359
+     "amount_eur": 359.0
     }
    ],
    "availability": "disponibile",
@@ -1208,7 +1208,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 295
+     "amount_eur": 295.0
     }
    ],
    "availability": "disponibile",
@@ -1226,7 +1226,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 185
+     "amount_eur": 185.0
     }
    ],
    "availability": "disponibile",
@@ -1244,7 +1244,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 249
+     "amount_eur": 249.0
     }
    ],
    "availability": "disponibile",
@@ -1262,7 +1262,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 171
+     "amount_eur": 171.0
     }
    ],
    "availability": "disponibile",
@@ -1279,8 +1279,8 @@
    "event_type": null,
    "prices": [
     {
-     "label": "Prezzo",
-     "amount_eur": 780
+     "label": "prezzo",
+     "amount_eur": 780.0
     }
    ],
    "availability": "non_indicata",
@@ -1327,7 +1327,7 @@
    "event_type": "Prove moto con sessione finale",
    "prices": [
     {
-     "label": "Sabato - Pacchetto 5 turni con sessione finale",
+     "label": "Sabato 17 luglio - Pacchetto 5 turni con sessione finale",
      "amount_eur": 239
     }
    ],
@@ -1359,7 +1359,7 @@
    "event_type": "Prove moto con sessione finale",
    "prices": [
     {
-     "label": "Domenica - Pacchetto 5 turni con sessione finale",
+     "label": "Domenica 18 luglio - Pacchetto 5 turni con sessione finale",
      "amount_eur": 239
     }
    ],
@@ -1376,14 +1376,14 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 699
+     "amount_eur": 720.0
     }
    ],
    "availability": "disponibile",
    "url": "https://www.crmoto.eu/en/users/loginOrRegister?redirect=%2Fen%2Fevents%2Fregister%2F1207",
    "notes": "Prezzo valido fino all'8 febbraio 2027; prezzo barrato 799 €",
-   "status_label": "50% o più prenotato",
-   "status_level": "warn"
+   "status_label": "80% o più prenotato",
+   "status_level": "bad"
   },
   {
    "organizer": "CR Moto",
@@ -1394,7 +1394,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 450
+     "amount_eur": 450.0
     }
    ],
    "availability": "esaurito",
@@ -1411,7 +1411,7 @@
    "event_type": "Prove moto turni / sessione finale",
    "prices": [
     {
-     "label": "Pacchetto 5 turni (lunedì 26 luglio)",
+     "label": "Pacchetto 5 turni (Lunedì 26 luglio)",
      "amount_eur": 249
     }
    ],
@@ -1427,7 +1427,7 @@
    "event_type": "Prove moto turni / sessione finale",
    "prices": [
     {
-     "label": "Pacchetto 5 turni con sessione finale (martedì 27 luglio)",
+     "label": "Pacchetto 5 turni con sessione finale (Martedì 27 luglio)",
      "amount_eur": 249
     }
    ],
@@ -1444,7 +1444,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 399
+     "amount_eur": 399.0
     }
    ],
    "availability": "disponibile",
@@ -1462,7 +1462,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 499
+     "amount_eur": 499.0
     }
    ],
    "availability": "esaurito",
@@ -1480,7 +1480,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 539
+     "amount_eur": 539.0
     }
    ],
    "availability": "disponibile",
@@ -1498,7 +1498,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 170
+     "amount_eur": 170.0
     }
    ],
    "availability": "disponibile",
@@ -1516,7 +1516,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 171
+     "amount_eur": 171.0
     }
    ],
    "availability": "disponibile",
@@ -1534,7 +1534,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 310
+     "amount_eur": 310.0
     }
    ],
    "availability": "disponibile",
@@ -1552,7 +1552,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 199
+     "amount_eur": 199.0
     }
    ],
    "availability": "disponibile",
@@ -1569,8 +1569,8 @@
    "event_type": null,
    "prices": [
     {
-     "label": "Prezzo",
-     "amount_eur": 840
+     "label": "prezzo",
+     "amount_eur": 840.0
     }
    ],
    "availability": "non_indicata",
@@ -1585,7 +1585,7 @@
    "event_type": "Prove moto",
    "prices": [
     {
-     "label": "Venerdì 20 agosto - Pacchetto 6 turni",
+     "label": "Pacchetto 6 turni - Venerdì 20 agosto",
      "amount_eur": 315
     }
    ],
@@ -1602,7 +1602,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 255
+     "amount_eur": 255.0
     }
    ],
    "availability": "disponibile",
@@ -1619,7 +1619,7 @@
    "event_type": "Prove moto",
    "prices": [
     {
-     "label": "Sabato 21 agosto - Pacchetto 6 turni",
+     "label": "Pacchetto 6 turni - Sabato 21 agosto",
      "amount_eur": 355
     }
    ],
@@ -1635,7 +1635,7 @@
    "event_type": "Prove moto",
    "prices": [
     {
-     "label": "Domenica 22 agosto - Pacchetto 6 turni",
+     "label": "Pacchetto 6 turni - Domenica 22 agosto",
      "amount_eur": 355
     }
    ],
@@ -1652,7 +1652,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 440
+     "amount_eur": 440.0
     }
    ],
    "availability": "disponibile",
@@ -1702,7 +1702,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 399
+     "amount_eur": 399.0
     }
    ],
    "availability": "disponibile",
@@ -1720,7 +1720,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 455
+     "amount_eur": 455.0
     }
    ],
    "availability": "disponibile",
@@ -1738,7 +1738,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 539
+     "amount_eur": 539.0
     }
    ],
    "availability": "disponibile",
@@ -1756,7 +1756,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 171
+     "amount_eur": 171.0
     }
    ],
    "availability": "disponibile",
@@ -1790,7 +1790,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 170
+     "amount_eur": 170.0
     }
    ],
    "availability": "disponibile",
@@ -1807,12 +1807,12 @@
    "event_type": null,
    "prices": [
     {
-     "label": "Prezzo",
-     "amount_eur": 489
+     "label": "prezzo",
+     "amount_eur": 489.0
     },
     {
      "label": "prezzo alternativo (significato non indicato)",
-     "amount_eur": 539
+     "amount_eur": 539.0
     }
    ],
    "availability": "non_indicata",
@@ -1828,7 +1828,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 310
+     "amount_eur": 310.0
     }
    ],
    "availability": "disponibile",
@@ -1846,7 +1846,7 @@
    "prices": [
     {
      "label": "Pacchetto 5 turni con sessione finale",
-     "amount_eur": 239
+     "amount_eur": 239.0
     }
    ],
    "availability": "disponibile",
@@ -1862,7 +1862,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 285
+     "amount_eur": 285.0
     }
    ],
    "availability": "disponibile",
@@ -1879,13 +1879,13 @@
    "event_type": "Prove moto turni / sessione finale",
    "prices": [
     {
-     "label": "Pacchetto 5 turni - Domenica 26 settembre",
+     "label": "Pacchetto 5 turni",
      "amount_eur": 355
     }
    ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.725/prove-moto-turni-sessione-finale#26",
-   "notes": "Prezzo Early Booking, valido fino al 26/08/2027"
+   "notes": "Prezzo Early Booking, valido fino al 26 agosto 2027"
   },
   {
    "organizer": "Promoracing",
@@ -1895,13 +1895,13 @@
    "event_type": "Prove moto turni / sessione finale",
    "prices": [
     {
-     "label": "Pacchetto 5 turni - Lunedì 27 settembre",
+     "label": "Pacchetto 5 turni",
      "amount_eur": 315
     }
    ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.725/prove-moto-turni-sessione-finale#27",
-   "notes": "Prezzo Early Booking, valido fino al 26/08/2027"
+   "notes": "Prezzo Early Booking, valido fino al 26 agosto 2027"
   },
   {
    "organizer": "Promoracing",
@@ -1911,13 +1911,13 @@
    "event_type": "Prove moto turni / sessione finale",
    "prices": [
     {
-     "label": "Pacchetto 5 turni con sessione finale - Martedì 28 settembre",
+     "label": "Pacchetto 5 turni con sessione finale",
      "amount_eur": 315
     }
    ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.725/prove-moto-turni-sessione-finale#28",
-   "notes": "Prezzo Early Booking, valido fino al 26/08/2027"
+   "notes": "Prezzo Early Booking, valido fino al 26 agosto 2027"
   },
   {
    "organizer": "Promoracing",
@@ -1928,7 +1928,7 @@
    "prices": [
     {
      "label": "Pacchetto 5 turni",
-     "amount_eur": 279.0
+     "amount_eur": 279
     }
    ],
    "availability": "disponibile",
@@ -1943,7 +1943,7 @@
    "event_type": "Prove moto",
    "prices": [
     {
-     "label": "Pacchetto 5 turni - Venerdì 8 ottobre",
+     "label": "Venerdì 8 ottobre - Pacchetto 5 turni",
      "amount_eur": 315
     }
    ],
@@ -1959,7 +1959,7 @@
    "event_type": "Prove moto",
    "prices": [
     {
-     "label": "Pacchetto 5 turni - Sabato 9 ottobre",
+     "label": "Sabato 9 ottobre - Pacchetto 5 turni",
      "amount_eur": 355
     }
    ],
@@ -1975,7 +1975,7 @@
    "event_type": "Prove moto",
    "prices": [
     {
-     "label": "Pacchetto 5 turni - Domenica 10 ottobre",
+     "label": "Domenica 10 ottobre - Pacchetto 5 turni",
      "amount_eur": 355
     }
    ],
@@ -1992,7 +1992,7 @@
    "prices": [
     {
      "label": "Pacchetto 5 turni",
-     "amount_eur": 279.0
+     "amount_eur": 279
     }
    ],
    "availability": "disponibile",
@@ -2013,7 +2013,7 @@
    ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.728/prove-moto-con-sessione-finale#18",
-   "notes": "Prezzo Early Booking, valido fino al 18 settembre 2027"
+   "notes": "Prezzo Early Booking, valido fino al 18/09/2027"
   },
   {
    "organizer": "Actionbike",
@@ -2023,8 +2023,8 @@
    "event_type": "Combi Race Weekend/Free Riding",
    "prices": [
     {
-     "label": "Prezzo",
-     "amount_eur": 590
+     "label": "prezzo",
+     "amount_eur": 590.0
     }
    ],
    "availability": "non_indicata",
@@ -2039,8 +2039,8 @@
    "event_type": null,
    "prices": [
     {
-     "label": "Prezzo",
-     "amount_eur": 530
+     "label": "prezzo",
+     "amount_eur": 530.0
     }
    ],
    "availability": "non_indicata",
@@ -2076,7 +2076,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 530
+     "amount_eur": 530.0
     }
    ],
    "availability": "disponibile",
@@ -2094,7 +2094,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 485
+     "amount_eur": 485.0
     }
    ],
    "availability": "disponibile",
