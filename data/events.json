@@ -1,36 +1,36 @@
 {
- "updated": "2026-12-12T20:16:39+00:00",
+ "updated": "2026-12-13T19:37:36+00:00",
  "sources": {
   "Rossocorsa": {
    "ok": true,
    "count": 2,
-   "last_success": "2026-12-12T20:16:39+00:00"
+   "last_success": "2026-12-13T19:37:36+00:00"
   },
   "Gully Racing": {
    "ok": true,
    "count": 3,
-   "last_success": "2026-12-12T20:16:39+00:00"
+   "last_success": "2026-12-13T19:37:36+00:00"
   },
   "Rehm Race Days": {
    "ok": true,
    "count": 11,
-   "last_success": "2026-12-12T20:16:39+00:00"
+   "last_success": "2026-12-13T19:37:36+00:00"
   },
   "Promoracing": {
    "ok": true,
    "count": 47,
-   "last_success": "2026-12-12T20:16:39+00:00",
-   "warning": "Prezzi non letti per 1 pagina su 27 (ad esempio Cremona Circuit del 08/05/2027: nessun prezzo trovato)."
+   "last_success": "2026-12-13T19:37:36+00:00",
+   "warning": "Prezzi non letti per 1 pagina su 27 (ad esempio Cremona del 08/05/2027: nessun prezzo trovato)."
   },
   "Actionbike": {
    "ok": true,
    "count": 11,
-   "last_success": "2026-12-12T20:16:39+00:00"
+   "last_success": "2026-12-13T19:37:36+00:00"
   },
   "CR Moto": {
    "ok": true,
    "count": 49,
-   "last_success": "2026-12-12T20:16:39+00:00"
+   "last_success": "2026-12-13T19:37:36+00:00"
   }
  },
  "events": [
@@ -43,28 +43,28 @@
    "prices": [
     {
      "label": "Event: Cartagena III",
-     "amount_eur": 540
+     "amount_eur": 540.0
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/89_Timetable_Cartagena_22.-25.12.2026.pdf",
-   "notes": "Massimo 25 piloti per gruppo. Disponibile opzione trasporto Cartagena-Valencia."
+   "notes": "Massimo 25 piloti per gruppo."
   },
   {
    "organizer": "Rehm Race Days",
    "circuit": "Cartagena",
    "date_start": "2026-12-27",
    "date_end": "2026-12-31",
-   "event_type": "4h Endurance con LeMans Start",
+   "event_type": "4h Endurance",
    "prices": [
     {
      "label": "Event: Cartagena IV",
-     "amount_eur": 760
+     "amount_eur": 760.0
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/90_Timetable_Cartagena_27.-31.12.2026.pdf",
-   "notes": "Briefing in DE, EN, IT, FR. Massimo 25 piloti per gruppo."
+   "notes": "Briefing in DE, EN, IT, FR. LeMans Start. Massimo 25 piloti per gruppo."
   },
   {
    "organizer": "Rehm Race Days",
@@ -74,21 +74,21 @@
    "event_type": "Races & Endurances",
    "prices": [
     {
-     "label": "30.+31.12.2026 (2 giorni), con opzione trasporto Valencia-Cartagena",
-     "amount_eur": 540
+     "label": "Evento Valencia II, 30-31.12.2026 (2 giorni)",
+     "amount_eur": 540.0
     },
     {
-     "label": "27.-29.12.2026 (3 giorni), con opzione trasporto Valencia-Cartagena",
-     "amount_eur": 790
+     "label": "Evento Valencia II, 27-29.12.2026 (3 giorni)",
+     "amount_eur": 790.0
     },
     {
-     "label": "27.-31.12.2026 (5 giorni), con opzione trasporto Valencia-Cartagena",
-     "amount_eur": 1290
+     "label": "Evento Valencia II, 27-31.12.2026 (5 giorni)",
+     "amount_eur": 1290.0
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/91_Timetable_Valencia_27.-31.12.2026.pdf",
-   "notes": "Non è chiaro se il prezzo comprende il trasporto."
+   "notes": "Prezzi con trasporto roundtrip Valencia-Cartagena come opzione."
   },
   {
    "organizer": "Rehm Race Days",
@@ -99,12 +99,12 @@
    "prices": [
     {
      "label": "Event: Cartagena I",
-     "amount_eur": 590
+     "amount_eur": 590.0
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/92_Timetable_Cartagena_02.-05.01.2027.pdf",
-   "notes": "Massimo 25 piloti per gruppo. Opzione trasporto Cartagena-Monteblanco."
+   "notes": "Massimo 25 piloti per gruppo."
   },
   {
    "organizer": "Rehm Race Days",
@@ -115,12 +115,12 @@
    "prices": [
     {
      "label": "Event: Monteblanco",
-     "amount_eur": 630
+     "amount_eur": 630.0
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/100_Timetable_Monteblanco_18.01.-20.0.2027.pdf",
-   "notes": "Briefing in DE, EN, IT, ES, FR. MotoGP e LeMans Starts. Opzioni trasporto disponibili."
+   "notes": "Briefing in DE, EN, IT, ES, FR. MotoGP & LeMans Starts."
   },
   {
    "organizer": "Rehm Race Days",
@@ -131,12 +131,12 @@
    "prices": [
     {
      "label": "Event: Jerez I",
-     "amount_eur": 790
+     "amount_eur": 790.0
     }
    ],
    "availability": "disponibile",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/101_Timetable_Jerez_22.-24.01.2027.pdf",
-   "notes": "Solo pochi biglietti disponibili. Briefing in DE, FR, IT, ES, EN. Guida in gruppi di velocità."
+   "notes": "Pochi biglietti disponibili. Riding in Speed Groups. Briefing in DE, FR, IT, ES, EN."
   },
   {
    "organizer": "Rossocorsa",
@@ -152,7 +152,7 @@
    ],
    "availability": "non_indicata",
    "url": "https://www.rossocorsaonline.com/prove/detail/391",
-   "notes": null
+   "notes": "Prezzo indicato come 'a partire da'."
   },
   {
    "organizer": "Promoracing",
@@ -162,7 +162,7 @@
    "event_type": "PROVE MOTO",
    "prices": [
     {
-     "label": "Solo pista — 3 giorni",
+     "label": "Solo pista - 3 giorni",
      "amount_eur": 849
     }
    ],
@@ -178,13 +178,13 @@
    "event_type": "Riding split into Skill/ability Groups",
    "prices": [
     {
-     "label": "Prezzo incl. trasporto",
+     "label": "prezzo",
      "amount_eur": 1040
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.actionbike.de/en/events/sessions/event-02-andalucia-incl-transport",
-   "notes": "Versione con trasporto incluso."
+   "notes": "Include il trasporto. Guida suddivisa in gruppi per livello di abilità"
   },
   {
    "organizer": "Gully Racing",
@@ -204,7 +204,7 @@
    ],
    "availability": "non_indicata",
    "url": "https://www.gullyracing.it/prodotto?id=219",
-   "notes": "Assicurazione sanitaria Spagna (75,00 €) è un prodotto separato, non incluso nel prezzo della giornata."
+   "notes": null
   },
   {
    "organizer": "Rehm Race Days",
@@ -215,7 +215,7 @@
    "prices": [
     {
      "label": "Event: Cartagena II",
-     "amount_eur": 480
+     "amount_eur": 480.0
     }
    ],
    "availability": "non_indicata",
@@ -236,7 +236,7 @@
    ],
    "availability": "non_indicata",
    "url": "https://www.rossocorsaonline.com/prove/detail/393",
-   "notes": null
+   "notes": "Prezzo indicato come 'a partire da'."
   },
   {
    "organizer": "Promoracing",
@@ -262,13 +262,13 @@
    "event_type": "Riding split into Skill/ability Groups",
    "prices": [
     {
-     "label": "Prezzo",
+     "label": "prezzo",
      "amount_eur": 890
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.actionbike.de/en/events/sessions/event-03-misano",
-   "notes": null
+   "notes": "Guida suddivisa in gruppi per livello di abilità"
   },
   {
    "organizer": "Rehm Race Days",
@@ -279,12 +279,12 @@
    "prices": [
     {
      "label": "Event: Rijeka I",
-     "amount_eur": 590
+     "amount_eur": 590.0
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/105_Timetable_Rijeka_26.-28.03.2027.pdf",
-   "notes": "MotoGP e LeMans Starts."
+   "notes": "MotoGP & LeMans Starts."
   },
   {
    "organizer": "Promoracing",
@@ -329,12 +329,12 @@
    "prices": [
     {
      "label": "Event: Portimao I",
-     "amount_eur": 890
+     "amount_eur": 890.0
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/109_Timetable_Portimao_03.-05.04.2027.pdf",
-   "notes": "Opzioni box (Boxen PT, Perfect Box by Alf) e trasporto disponibili, senza prezzo indicato."
+   "notes": "Opzioni disponibili: Boxen PT, Perfect Box by Alf, trasporto roundtrip PT (prezzi non indicati)."
   },
   {
    "organizer": "CR Moto",
@@ -394,7 +394,7 @@
    "event_type": "Combi Race Weekend/Free Riding",
    "prices": [
     {
-     "label": "Prezzo",
+     "label": "prezzo",
      "amount_eur": 660
     }
    ],
@@ -404,13 +404,13 @@
   },
   {
    "organizer": "Promoracing",
-   "circuit": "Cremona Circuit",
+   "circuit": "Cremona",
    "date_start": "2027-04-16",
    "date_end": "2027-04-16",
    "event_type": "PROVE MOTO turni / sessione finale",
    "prices": [
     {
-     "label": "Pacchetto 5/6 turni (Venerdì 16 aprile)",
+     "label": "Pacchetto 5/6 turni (venerdì)",
      "amount_eur": 179
     }
    ],
@@ -420,13 +420,13 @@
   },
   {
    "organizer": "Promoracing",
-   "circuit": "Cremona Circuit",
+   "circuit": "Cremona",
    "date_start": "2027-04-17",
    "date_end": "2027-04-17",
    "event_type": "PROVE MOTO turni / sessione finale",
    "prices": [
     {
-     "label": "Pacchetto 5 turni con sessione finale (Sabato 17 aprile)",
+     "label": "Pacchetto 5 turni con sessione finale (sabato)",
      "amount_eur": 239
     }
    ],
@@ -436,13 +436,13 @@
   },
   {
    "organizer": "Promoracing",
-   "circuit": "Cremona Circuit",
+   "circuit": "Cremona",
    "date_start": "2027-04-18",
    "date_end": "2027-04-18",
    "event_type": "PROVE MOTO turni / sessione finale",
    "prices": [
     {
-     "label": "Pacchetto 5 turni con sessione finale (Domenica 18 aprile)",
+     "label": "Pacchetto 5 turni con sessione finale (domenica)",
      "amount_eur": 239
     }
    ],
@@ -477,12 +477,12 @@
    "prices": [
     {
      "label": "Event: Aragon I",
-     "amount_eur": 840
+     "amount_eur": 840.0
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/11/110_Timetable_Aragon_22.-24.04.2027.pdf",
-   "notes": "Opzioni trasporto Aragon-Barcelona e ex Lager Cartagena disponibili."
+   "notes": "Opzione trasporto roundtrip Aragon-Barcelona disponibile (prezzo non indicato)."
   },
   {
    "organizer": "Promoracing",
@@ -492,7 +492,7 @@
    "event_type": "PROVE MOTO turni / sessione finale ▻ SPECIAL PRICE",
    "prices": [
     {
-     "label": "Pacchetto 5 turni (venerdì)",
+     "label": "Pacchetto 5 turni - Venerdì 23 aprile",
      "amount_eur": 295
     }
    ],
@@ -546,7 +546,7 @@
    "event_type": "PROVE MOTO turni / sessione finale ▻ SPECIAL PRICE",
    "prices": [
     {
-     "label": "Pacchetto 5 turni (sabato)",
+     "label": "Pacchetto 5 turni - Sabato 24 aprile",
      "amount_eur": 329
     }
    ],
@@ -562,7 +562,7 @@
    "event_type": "PROVE MOTO turni / sessione finale ▻ SPECIAL PRICE",
    "prices": [
     {
-     "label": "Pacchetto 5 turni con sessione finale (domenica)",
+     "label": "Pacchetto 5 turni con sessione finale - Domenica 25 aprile",
      "amount_eur": 329
     }
    ],
@@ -579,12 +579,12 @@
    "prices": [
     {
      "label": "Event: Barcelona",
-     "amount_eur": 970
+     "amount_eur": 970.0
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/11/111_Timetable_Barcelona_27.-29.04.2027.pdf",
-   "notes": "Opzione trasporto ex Lager Cartagena disponibile."
+   "notes": "Opzione trasporto roundtrip da Cartagena disponibile (prezzo non indicato)."
   },
   {
    "organizer": "CR Moto",
@@ -630,7 +630,7 @@
    "event_type": null,
    "prices": [
     {
-     "label": "Prezzo",
+     "label": "prezzo",
      "amount_eur": 650
     }
    ],
@@ -640,7 +640,7 @@
   },
   {
    "organizer": "Promoracing",
-   "circuit": "Cremona Circuit",
+   "circuit": "Cremona",
    "date_start": "2027-05-08",
    "date_end": "2027-05-08",
    "event_type": "SUZUKI TESTER DAY EXPERIENCE",
@@ -651,14 +651,14 @@
   },
   {
    "organizer": "Promoracing",
-   "circuit": "Cremona Circuit",
+   "circuit": "Cremona",
    "date_start": "2027-05-09",
    "date_end": "2027-05-09",
    "event_type": "PROVE MOTO con sessione finale",
    "prices": [
     {
      "label": "Pacchetto 5 turni con sessione finale",
-     "amount_eur": 239
+     "amount_eur": 239.0
     }
    ],
    "availability": "disponibile",
@@ -709,7 +709,7 @@
    "event_type": "Prove moto",
    "prices": [
     {
-     "label": "Pacchetto 5 turni - Sabato 15 maggio",
+     "label": "Sabato 15 maggio - Pacchetto 5 turni",
      "amount_eur": 355
     }
    ],
@@ -725,7 +725,7 @@
    "event_type": "Prove moto",
    "prices": [
     {
-     "label": "Pacchetto 5 turni - Domenica 16 maggio",
+     "label": "Domenica 16 maggio - Pacchetto 5 turni",
      "amount_eur": 355
     }
    ],
@@ -885,10 +885,10 @@
      "amount_eur": 180
     }
    ],
-   "availability": "disponibile",
+   "availability": "esaurito",
    "url": "https://www.crmoto.eu/en/users/loginOrRegister?redirect=%2Fen%2Fevents%2Fregister%2F1192",
    "notes": "Prezzo valido fino all'8 febbraio 2027; prezzo barrato 276 €",
-   "status_label": "80% o più prenotato",
+   "status_label": "Sold out / lista d'attesa",
    "status_level": "bad"
   },
   {
@@ -900,12 +900,12 @@
    "prices": [
     {
      "label": "Pacchetto 5 turni",
-     "amount_eur": 249
+     "amount_eur": 249.0
     }
    ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.715/prove-moto#07",
-   "notes": "Prezzo Early Booking, valido fino al 07/05/2027"
+   "notes": "Prezzo Early Booking, valido fino al 7 maggio 2027"
   },
   {
    "organizer": "CR Moto",
@@ -933,7 +933,7 @@
    "event_type": null,
    "prices": [
     {
-     "label": "Prezzo",
+     "label": "prezzo",
      "amount_eur": 560
     }
    ],
@@ -1005,7 +1005,7 @@
    ],
    "availability": "disponibile",
    "url": "https://www.crmoto.eu/en/users/loginOrRegister?redirect=%2Fen%2Fevents%2Fregister%2F1206",
-   "notes": "Richiesto scarico di serie (stock exhaust). Prezzo valido fino all'8 febbraio 2027; prezzo barrato 499 €",
+   "notes": "Prezzo valido fino all'8 febbraio 2027; prezzo barrato 499 €",
    "status_label": "50% o più prenotato",
    "status_level": "warn"
   },
@@ -1035,7 +1035,7 @@
    "event_type": "Prove moto",
    "prices": [
     {
-     "label": "Pacchetto 5 turni - Venerdì 18 giugno",
+     "label": "Venerdì 18 giugno - Pacchetto 5 turni",
      "amount_eur": 315
     }
    ],
@@ -1051,7 +1051,7 @@
    "event_type": "Prove moto",
    "prices": [
     {
-     "label": "Pacchetto 5 turni - Sabato 19 giugno",
+     "label": "Sabato 19 giugno - Pacchetto 5 turni",
      "amount_eur": 355
     }
    ],
@@ -1067,7 +1067,7 @@
    "event_type": "Prove moto",
    "prices": [
     {
-     "label": "Pacchetto 5 turni - Domenica 20 giugno",
+     "label": "Domenica 20 giugno - Pacchetto 5 turni",
      "amount_eur": 355
     }
    ],
@@ -1113,7 +1113,7 @@
   },
   {
    "organizer": "Promoracing",
-   "circuit": "Cremona Circuit",
+   "circuit": "Cremona",
    "date_start": "2027-06-21",
    "date_end": "2027-06-21",
    "event_type": "PROVE MOTO",
@@ -1279,7 +1279,7 @@
    "event_type": null,
    "prices": [
     {
-     "label": "Prezzo",
+     "label": "prezzo",
      "amount_eur": 780
     }
    ],
@@ -1301,7 +1301,7 @@
    ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.706/prove-moto#16",
-   "notes": "Prezzo Early Booking, valido fino al 16/06/2027"
+   "notes": "Prezzo Early Booking, valido fino al 16 giugno 2027"
   },
   {
    "organizer": "Promoracing",
@@ -1317,17 +1317,17 @@
    ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.706/prove-moto#17",
-   "notes": "Prezzo Early Booking, valido fino al 16/06/2027"
+   "notes": "Prezzo Early Booking, valido fino al 16 giugno 2027"
   },
   {
    "organizer": "Promoracing",
-   "circuit": "Cremona Circuit",
+   "circuit": "Cremona",
    "date_start": "2027-07-17",
    "date_end": "2027-07-17",
    "event_type": "PROVE MOTO con sessione finale",
    "prices": [
     {
-     "label": "Sabato 17 luglio - Pacchetto 5 turni con sessione finale",
+     "label": "Pacchetto 5 turni con sessione finale - Sabato 17 luglio",
      "amount_eur": 239
     }
    ],
@@ -1349,17 +1349,17 @@
    ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.706/prove-moto#18",
-   "notes": "Prezzo Early Booking, valido fino al 16/06/2027"
+   "notes": "Prezzo Early Booking, valido fino al 16 giugno 2027"
   },
   {
    "organizer": "Promoracing",
-   "circuit": "Cremona Circuit",
+   "circuit": "Cremona",
    "date_start": "2027-07-18",
    "date_end": "2027-07-18",
    "event_type": "PROVE MOTO con sessione finale",
    "prices": [
     {
-     "label": "Domenica 18 luglio - Pacchetto 5 turni con sessione finale",
+     "label": "Pacchetto 5 turni con sessione finale - Domenica 18 luglio",
      "amount_eur": 239
     }
    ],
@@ -1411,8 +1411,8 @@
    "event_type": "PROVE MOTO turni / sessione finale",
    "prices": [
     {
-     "label": "Pacchetto 5 turni",
-     "amount_eur": 249
+     "label": "Pacchetto 5 turni (lunedì 26 luglio)",
+     "amount_eur": 249.0
     }
    ],
    "availability": "disponibile",
@@ -1427,8 +1427,8 @@
    "event_type": "PROVE MOTO turni / sessione finale",
    "prices": [
     {
-     "label": "Pacchetto 5 turni con sessione finale",
-     "amount_eur": 249
+     "label": "Pacchetto 5 turni con sessione finale (martedì 27 luglio)",
+     "amount_eur": 249.0
     }
    ],
    "availability": "disponibile",
@@ -1569,7 +1569,7 @@
    "event_type": null,
    "prices": [
     {
-     "label": "Prezzo",
+     "label": "prezzo",
      "amount_eur": 840
     }
    ],
@@ -1669,7 +1669,7 @@
    "event_type": "PROVE MOTO",
    "prices": [
     {
-     "label": "Sabato - Pacchetto 5 turni",
+     "label": "Sabato 28 agosto - Pacchetto 5 turni",
      "amount_eur": 355
     }
    ],
@@ -1685,7 +1685,7 @@
    "event_type": "PROVE MOTO",
    "prices": [
     {
-     "label": "Domenica - Pacchetto 5 turni",
+     "label": "Domenica 29 agosto - Pacchetto 5 turni",
      "amount_eur": 355
     }
    ],
@@ -1726,8 +1726,8 @@
    "availability": "disponibile",
    "url": "https://www.crmoto.eu/en/users/loginOrRegister?redirect=%2Fen%2Fevents%2Fregister%2F1220",
    "notes": "Prezzo valido fino all'8 febbraio 2027; prezzo barrato 550 €",
-   "status_label": "50% o più prenotato",
-   "status_level": "warn"
+   "status_label": "80% o più prenotato",
+   "status_level": "bad"
   },
   {
    "organizer": "CR Moto",
@@ -1774,7 +1774,7 @@
    "prices": [
     {
      "label": "Pacchetto 5 turni con sessione finale",
-     "amount_eur": 315.0
+     "amount_eur": 315
     }
    ],
    "availability": "disponibile",
@@ -1807,7 +1807,7 @@
    "event_type": null,
    "prices": [
     {
-     "label": "Prezzo",
+     "label": "prezzo",
      "amount_eur": 489
     },
     {
@@ -1839,7 +1839,7 @@
   },
   {
    "organizer": "Promoracing",
-   "circuit": "Cremona Circuit",
+   "circuit": "Cremona",
    "date_start": "2027-09-19",
    "date_end": "2027-09-19",
    "event_type": "PROVE MOTO con sessione finale",
@@ -1879,7 +1879,7 @@
    "event_type": "PROVE MOTO turni / sessione finale",
    "prices": [
     {
-     "label": "Pacchetto 5 turni - Domenica 26 settembre",
+     "label": "Domenica 26 settembre - Pacchetto 5 turni",
      "amount_eur": 355
     }
    ],
@@ -1895,7 +1895,7 @@
    "event_type": "PROVE MOTO turni / sessione finale",
    "prices": [
     {
-     "label": "Pacchetto 5 turni - Lunedì 27 settembre",
+     "label": "Lunedì 27 settembre - Pacchetto 5 turni",
      "amount_eur": 315
     }
    ],
@@ -1911,7 +1911,7 @@
    "event_type": "PROVE MOTO turni / sessione finale",
    "prices": [
     {
-     "label": "Pacchetto 5 turni con sessione finale - Martedì 28 settembre",
+     "label": "Martedì 28 settembre - Pacchetto 5 turni con sessione finale",
      "amount_eur": 315
     }
    ],
@@ -2007,8 +2007,8 @@
    "event_type": "PROVE MOTO con sessione finale",
    "prices": [
     {
-     "label": "PROVE MOTO con sessione finale - Pacchetto 5 turni con sessione finale",
-     "amount_eur": 355.0
+     "label": "Pacchetto 5 turni con sessione finale",
+     "amount_eur": 355
     }
    ],
    "availability": "disponibile",
@@ -2023,7 +2023,7 @@
    "event_type": "Combi Race Weekend/Free Riding",
    "prices": [
     {
-     "label": "Prezzo",
+     "label": "prezzo",
      "amount_eur": 590
     }
    ],
@@ -2039,7 +2039,7 @@
    "event_type": null,
    "prices": [
     {
-     "label": "Prezzo",
+     "label": "prezzo",
      "amount_eur": 530
     }
    ],
