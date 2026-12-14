@@ -1,36 +1,36 @@
 {
- "updated": "2026-12-13T19:37:36+00:00",
+ "updated": "2026-12-14T21:49:47+00:00",
  "sources": {
   "Rossocorsa": {
    "ok": true,
-   "count": 2,
-   "last_success": "2026-12-13T19:37:36+00:00"
+   "count": 21,
+   "last_success": "2026-12-14T21:49:47+00:00"
   },
   "Gully Racing": {
    "ok": true,
    "count": 3,
-   "last_success": "2026-12-13T19:37:36+00:00"
+   "last_success": "2026-12-14T21:49:47+00:00"
   },
   "Rehm Race Days": {
    "ok": true,
    "count": 11,
-   "last_success": "2026-12-13T19:37:36+00:00"
+   "last_success": "2026-12-14T21:49:47+00:00"
   },
   "Promoracing": {
    "ok": true,
    "count": 47,
-   "last_success": "2026-12-13T19:37:36+00:00",
-   "warning": "Prezzi non letti per 1 pagina su 27 (ad esempio Cremona del 08/05/2027: nessun prezzo trovato)."
+   "last_success": "2026-12-14T21:49:47+00:00",
+   "warning": "Prezzi non letti per 1 pagina su 27 (ad esempio Cremona Circuit del 08/05/2027: nessun prezzo trovato)."
   },
   "Actionbike": {
    "ok": true,
    "count": 11,
-   "last_success": "2026-12-13T19:37:36+00:00"
+   "last_success": "2026-12-14T21:49:47+00:00"
   },
   "CR Moto": {
    "ok": true,
    "count": 49,
-   "last_success": "2026-12-13T19:37:36+00:00"
+   "last_success": "2026-12-14T21:49:47+00:00"
   }
  },
  "events": [
@@ -42,8 +42,8 @@
    "event_type": null,
    "prices": [
     {
-     "label": "Event: Cartagena III",
-     "amount_eur": 540.0
+     "label": "Event: Cartagena III (22.-25.12.2026)",
+     "amount_eur": 540
     }
    ],
    "availability": "non_indicata",
@@ -58,13 +58,13 @@
    "event_type": "4h Endurance",
    "prices": [
     {
-     "label": "Event: Cartagena IV",
-     "amount_eur": 760.0
+     "label": "Event: Cartagena IV (27.-31.12.2026)",
+     "amount_eur": 760
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/90_Timetable_Cartagena_27.-31.12.2026.pdf",
-   "notes": "Briefing in DE, EN, IT, FR. LeMans Start. Massimo 25 piloti per gruppo."
+   "notes": "Briefing in tedesco, inglese, italiano e francese. LeMans Start. Massimo 25 piloti per gruppo."
   },
   {
    "organizer": "Rehm Race Days",
@@ -74,21 +74,21 @@
    "event_type": "Races & Endurances",
    "prices": [
     {
-     "label": "Evento Valencia II, 30-31.12.2026 (2 giorni)",
-     "amount_eur": 540.0
+     "label": "Event: Valencia II (30.+31.12.2026)",
+     "amount_eur": 540
     },
     {
-     "label": "Evento Valencia II, 27-29.12.2026 (3 giorni)",
-     "amount_eur": 790.0
+     "label": "Event: Valencia II (27.-29.12.2026)",
+     "amount_eur": 790
     },
     {
-     "label": "Evento Valencia II, 27-31.12.2026 (5 giorni)",
-     "amount_eur": 1290.0
+     "label": "Event: Valencia II (27.-31.12.2026)",
+     "amount_eur": 1290
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/91_Timetable_Valencia_27.-31.12.2026.pdf",
-   "notes": "Prezzi con trasporto roundtrip Valencia-Cartagena come opzione."
+   "notes": "Tariffe distinte per periodo. Trasporto andata e ritorno Valencia-Cartagena disponibile come opzione nelle tariffe."
   },
   {
    "organizer": "Rehm Race Days",
@@ -98,8 +98,8 @@
    "event_type": null,
    "prices": [
     {
-     "label": "Event: Cartagena I",
-     "amount_eur": 590.0
+     "label": "Event: Cartagena I (02.-05.01.2027)",
+     "amount_eur": 590
     }
    ],
    "availability": "non_indicata",
@@ -114,13 +114,13 @@
    "event_type": "Endurance 2h",
    "prices": [
     {
-     "label": "Event: Monteblanco",
-     "amount_eur": 630.0
+     "label": "Event: Monteblanco (18.-20.01.2027)",
+     "amount_eur": 630
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/100_Timetable_Monteblanco_18.01.-20.0.2027.pdf",
-   "notes": "Briefing in DE, EN, IT, ES, FR. MotoGP & LeMans Starts."
+   "notes": "Briefing in tedesco, inglese, italiano, spagnolo e francese. MotoGP e LeMans Starts."
   },
   {
    "organizer": "Rehm Race Days",
@@ -130,13 +130,13 @@
    "event_type": null,
    "prices": [
     {
-     "label": "Event: Jerez I",
-     "amount_eur": 790.0
+     "label": "Event: Jerez I (22.-24.01.2027)",
+     "amount_eur": 790
     }
    ],
    "availability": "disponibile",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/101_Timetable_Jerez_22.-24.01.2027.pdf",
-   "notes": "Pochi biglietti disponibili. Riding in Speed Groups. Briefing in DE, FR, IT, ES, EN."
+   "notes": "Briefing in tedesco, francese, italiano, spagnolo e inglese. Riding in speed groups. Pochi biglietti disponibili."
   },
   {
    "organizer": "Rossocorsa",
@@ -152,14 +152,14 @@
    ],
    "availability": "non_indicata",
    "url": "https://www.rossocorsaonline.com/prove/detail/391",
-   "notes": "Prezzo indicato come 'a partire da'."
+   "notes": null
   },
   {
    "organizer": "Promoracing",
    "circuit": "Portimao",
    "date_start": "2027-02-08",
    "date_end": "2027-02-10",
-   "event_type": "PROVE MOTO",
+   "event_type": "Prove moto",
    "prices": [
     {
      "label": "Solo pista - 3 giorni",
@@ -178,13 +178,13 @@
    "event_type": "Riding split into Skill/ability Groups",
    "prices": [
     {
-     "label": "prezzo",
+     "label": "Prezzo con trasporto",
      "amount_eur": 1040
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.actionbike.de/en/events/sessions/event-02-andalucia-incl-transport",
-   "notes": "Include il trasporto. Guida suddivisa in gruppi per livello di abilità"
+   "notes": "Evento con trasporto incluso (da nome evento)."
   },
   {
    "organizer": "Gully Racing",
@@ -204,7 +204,7 @@
    ],
    "availability": "non_indicata",
    "url": "https://www.gullyracing.it/prodotto?id=219",
-   "notes": null
+   "notes": "Nella pagina compare anche un'assicurazione sanitaria per la Spagna (75 €), che non è una giornata in pista e non è stata inclusa."
   },
   {
    "organizer": "Rehm Race Days",
@@ -214,13 +214,13 @@
    "event_type": null,
    "prices": [
     {
-     "label": "Event: Cartagena II",
-     "amount_eur": 480.0
+     "label": "Event: Cartagena II (26.-28.02.2027)",
+     "amount_eur": 480
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/108_Timetable_Cartagena_25.-27.02.2027.pdf",
-   "notes": "Briefing in DE, EN, IT, ES, FR."
+   "notes": "Briefing in tedesco, inglese, italiano, spagnolo e francese."
   },
   {
    "organizer": "Rossocorsa",
@@ -236,7 +236,7 @@
    ],
    "availability": "non_indicata",
    "url": "https://www.rossocorsaonline.com/prove/detail/393",
-   "notes": "Prezzo indicato come 'a partire da'."
+   "notes": null
   },
   {
    "organizer": "Promoracing",
@@ -262,13 +262,13 @@
    "event_type": "Riding split into Skill/ability Groups",
    "prices": [
     {
-     "label": "prezzo",
+     "label": "Prezzo standard",
      "amount_eur": 890
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.actionbike.de/en/events/sessions/event-03-misano",
-   "notes": "Guida suddivisa in gruppi per livello di abilità"
+   "notes": null
   },
   {
    "organizer": "Rehm Race Days",
@@ -278,20 +278,20 @@
    "event_type": "Endurance 2h",
    "prices": [
     {
-     "label": "Event: Rijeka I",
-     "amount_eur": 590.0
+     "label": "Event: Rijeka I (26.-28.03.2027)",
+     "amount_eur": 590
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/105_Timetable_Rijeka_26.-28.03.2027.pdf",
-   "notes": "MotoGP & LeMans Starts."
+   "notes": "MotoGP e LeMans Starts."
   },
   {
    "organizer": "Promoracing",
    "circuit": "Mugello",
    "date_start": "2027-03-29",
    "date_end": "2027-03-29",
-   "event_type": "PROVE MOTO ▻ SPECIAL PRICE",
+   "event_type": "Prove moto - Special price",
    "prices": [
     {
      "label": "Pacchetto 6 turni",
@@ -299,7 +299,7 @@
     }
    ],
    "availability": "disponibile",
-   "url": "https://www.promoracing.it/it/calendario/moto.692/prove-moto-▻-special-price#29",
+   "url": "https://www.promoracing.it/it/calendario/moto.692/prove-moto-#29",
    "notes": "Prezzo Early Booking, valido fino al 28 febbraio 2027"
   },
   {
@@ -328,13 +328,13 @@
    "event_type": null,
    "prices": [
     {
-     "label": "Event: Portimao I",
-     "amount_eur": 890.0
+     "label": "Event: Portimao I (03.-05.04.2027)",
+     "amount_eur": 890
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/109_Timetable_Portimao_03.-05.04.2027.pdf",
-   "notes": "Opzioni disponibili: Boxen PT, Perfect Box by Alf, trasporto roundtrip PT (prezzi non indicati)."
+   "notes": null
   },
   {
    "organizer": "CR Moto",
@@ -359,7 +359,7 @@
    "circuit": "Mugello",
    "date_start": "2027-04-09",
    "date_end": "2027-04-09",
-   "event_type": "PROVE MOTO ▻ SPECIAL PRICE",
+   "event_type": "Prove moto - Special price",
    "prices": [
     {
      "label": "Venerdì 9 Aprile - Pacchetto 5 o 6 turni",
@@ -367,7 +367,7 @@
     }
    ],
    "availability": "disponibile",
-   "url": "https://www.promoracing.it/it/calendario/moto.707/prove-moto-▻-special-price#09",
+   "url": "https://www.promoracing.it/it/calendario/moto.707/prove-moto#09",
    "notes": "Prezzo Early Booking, valido fino al 9 marzo 2027"
   },
   {
@@ -375,7 +375,7 @@
    "circuit": "Mugello",
    "date_start": "2027-04-10",
    "date_end": "2027-04-10",
-   "event_type": "PROVE MOTO ▻ SPECIAL PRICE",
+   "event_type": "Prove moto - Special price",
    "prices": [
     {
      "label": "Sabato 10 Aprile - Pacchetto 5 o 6 turni",
@@ -383,7 +383,7 @@
     }
    ],
    "availability": "disponibile",
-   "url": "https://www.promoracing.it/it/calendario/moto.707/prove-moto-▻-special-price#10",
+   "url": "https://www.promoracing.it/it/calendario/moto.707/prove-moto#10",
    "notes": "Prezzo Early Booking, valido fino al 9 marzo 2027"
   },
   {
@@ -394,7 +394,7 @@
    "event_type": "Combi Race Weekend/Free Riding",
    "prices": [
     {
-     "label": "prezzo",
+     "label": "Prezzo standard",
      "amount_eur": 660
     }
    ],
@@ -404,13 +404,13 @@
   },
   {
    "organizer": "Promoracing",
-   "circuit": "Cremona",
+   "circuit": "Cremona Circuit",
    "date_start": "2027-04-16",
    "date_end": "2027-04-16",
-   "event_type": "PROVE MOTO turni / sessione finale",
+   "event_type": "Prove moto - turni / sessione finale",
    "prices": [
     {
-     "label": "Pacchetto 5/6 turni (venerdì)",
+     "label": "Venerdì 16 aprile - Pacchetto 5/6 turni",
      "amount_eur": 179
     }
    ],
@@ -420,13 +420,13 @@
   },
   {
    "organizer": "Promoracing",
-   "circuit": "Cremona",
+   "circuit": "Cremona Circuit",
    "date_start": "2027-04-17",
    "date_end": "2027-04-17",
-   "event_type": "PROVE MOTO turni / sessione finale",
+   "event_type": "Prove moto - turni / sessione finale",
    "prices": [
     {
-     "label": "Pacchetto 5 turni con sessione finale (sabato)",
+     "label": "Sabato 17 aprile - Pacchetto 5 turni con sessione finale",
      "amount_eur": 239
     }
    ],
@@ -436,19 +436,35 @@
   },
   {
    "organizer": "Promoracing",
-   "circuit": "Cremona",
+   "circuit": "Cremona Circuit",
    "date_start": "2027-04-18",
    "date_end": "2027-04-18",
-   "event_type": "PROVE MOTO turni / sessione finale",
+   "event_type": "Prove moto - turni / sessione finale",
    "prices": [
     {
-     "label": "Pacchetto 5 turni con sessione finale (domenica)",
+     "label": "Domenica 18 aprile - Pacchetto 5 turni con sessione finale",
      "amount_eur": 239
     }
    ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.708/prove-moto-turni-sessione-finale#18",
    "notes": "Prezzo Early Booking, valido fino al 16 marzo 2027"
+  },
+  {
+   "organizer": "Rossocorsa",
+   "circuit": "Misano",
+   "date_start": "2027-04-19",
+   "date_end": "2027-04-19",
+   "event_type": null,
+   "prices": [
+    {
+     "label": "a partire da",
+     "amount_eur": 249.0
+    }
+   ],
+   "availability": "non_indicata",
+   "url": "https://www.rossocorsaonline.com/prove/detail/397",
+   "notes": null
   },
   {
    "organizer": "CR Moto",
@@ -476,28 +492,28 @@
    "event_type": null,
    "prices": [
     {
-     "label": "Event: Aragon I",
-     "amount_eur": 840.0
+     "label": "Event: Aragon I (22.-24.04.2027)",
+     "amount_eur": 840
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/11/110_Timetable_Aragon_22.-24.04.2027.pdf",
-   "notes": "Opzione trasporto roundtrip Aragon-Barcelona disponibile (prezzo non indicato)."
+   "notes": null
   },
   {
    "organizer": "Promoracing",
    "circuit": "Mugello",
    "date_start": "2027-04-23",
    "date_end": "2027-04-23",
-   "event_type": "PROVE MOTO turni / sessione finale ▻ SPECIAL PRICE",
+   "event_type": "Prove moto - turni / sessione finale - Special price",
    "prices": [
     {
-     "label": "Pacchetto 5 turni - Venerdì 23 aprile",
+     "label": "Venerdì 23 aprile - Pacchetto 5 turni",
      "amount_eur": 295
     }
    ],
    "availability": "disponibile",
-   "url": "https://www.promoracing.it/it/calendario/moto.709/prove-moto-turni-sessione-finale-▻-special-price#23",
+   "url": "https://www.promoracing.it/it/calendario/moto.709/prove-moto-turni-sessione-finale#23",
    "notes": "Prezzo Early Booking, valido fino al 23 marzo 2027"
   },
   {
@@ -543,32 +559,64 @@
    "circuit": "Mugello",
    "date_start": "2027-04-24",
    "date_end": "2027-04-24",
-   "event_type": "PROVE MOTO turni / sessione finale ▻ SPECIAL PRICE",
+   "event_type": "Prove moto - turni / sessione finale - Special price",
    "prices": [
     {
-     "label": "Pacchetto 5 turni - Sabato 24 aprile",
+     "label": "Sabato 24 aprile - Pacchetto 5 turni",
      "amount_eur": 329
     }
    ],
    "availability": "disponibile",
-   "url": "https://www.promoracing.it/it/calendario/moto.709/prove-moto-turni-sessione-finale-▻-special-price#24",
+   "url": "https://www.promoracing.it/it/calendario/moto.709/prove-moto-turni-sessione-finale#24",
    "notes": "Prezzo Early Booking, valido fino al 23 marzo 2027"
+  },
+  {
+   "organizer": "Rossocorsa",
+   "circuit": "Cremona",
+   "date_start": "2027-04-24",
+   "date_end": "2027-04-24",
+   "event_type": null,
+   "prices": [
+    {
+     "label": "a partire da",
+     "amount_eur": 249.0
+    }
+   ],
+   "availability": "non_indicata",
+   "url": "https://www.rossocorsaonline.com/prove/detail/398",
+   "notes": null
   },
   {
    "organizer": "Promoracing",
    "circuit": "Mugello",
    "date_start": "2027-04-25",
    "date_end": "2027-04-25",
-   "event_type": "PROVE MOTO turni / sessione finale ▻ SPECIAL PRICE",
+   "event_type": "Prove moto - turni / sessione finale - Special price",
    "prices": [
     {
-     "label": "Pacchetto 5 turni con sessione finale - Domenica 25 aprile",
+     "label": "Domenica 25 aprile - Pacchetto 5 turni con sessione finale",
      "amount_eur": 329
     }
    ],
    "availability": "disponibile",
-   "url": "https://www.promoracing.it/it/calendario/moto.709/prove-moto-turni-sessione-finale-▻-special-price#25",
+   "url": "https://www.promoracing.it/it/calendario/moto.709/prove-moto-turni-sessione-finale#25",
    "notes": "Prezzo Early Booking, valido fino al 23 marzo 2027"
+  },
+  {
+   "organizer": "Rossocorsa",
+   "circuit": "Mugello",
+   "date_start": "2027-04-26",
+   "date_end": "2027-04-26",
+   "event_type": null,
+   "prices": [
+    {
+     "label": "a partire da",
+     "amount_eur": 295.0
+    }
+   ],
+   "availability": "non_indicata",
+   "url": "https://www.rossocorsaonline.com/prove/detail/396",
+   "notes": null
   },
   {
    "organizer": "Rehm Race Days",
@@ -578,13 +626,45 @@
    "event_type": null,
    "prices": [
     {
-     "label": "Event: Barcelona",
-     "amount_eur": 970.0
+     "label": "Event: Barcelona (27.-29.04.2027)",
+     "amount_eur": 970
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/11/111_Timetable_Barcelona_27.-29.04.2027.pdf",
-   "notes": "Opzione trasporto roundtrip da Cartagena disponibile (prezzo non indicato)."
+   "notes": null
+  },
+  {
+   "organizer": "Rossocorsa",
+   "circuit": "Cremona",
+   "date_start": "2027-05-01",
+   "date_end": "2027-05-01",
+   "event_type": null,
+   "prices": [
+    {
+     "label": "a partire da",
+     "amount_eur": 259.0
+    }
+   ],
+   "availability": "non_indicata",
+   "url": "https://www.rossocorsaonline.com/prove/detail/411",
+   "notes": null
+  },
+  {
+   "organizer": "Rossocorsa",
+   "circuit": "Cremona",
+   "date_start": "2027-05-02",
+   "date_end": "2027-05-02",
+   "event_type": null,
+   "prices": [
+    {
+     "label": "a partire da",
+     "amount_eur": 259.0
+    }
+   ],
+   "availability": "non_indicata",
+   "url": "https://www.rossocorsaonline.com/prove/detail/412",
+   "notes": null
   },
   {
    "organizer": "CR Moto",
@@ -630,7 +710,7 @@
    "event_type": null,
    "prices": [
     {
-     "label": "prezzo",
+     "label": "Prezzo standard",
      "amount_eur": 650
     }
    ],
@@ -640,10 +720,10 @@
   },
   {
    "organizer": "Promoracing",
-   "circuit": "Cremona",
+   "circuit": "Cremona Circuit",
    "date_start": "2027-05-08",
    "date_end": "2027-05-08",
-   "event_type": "SUZUKI TESTER DAY EXPERIENCE",
+   "event_type": "Suzuki Tester Day Experience",
    "prices": [],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.710/suzuki-tester-day-experience#08",
@@ -651,19 +731,35 @@
   },
   {
    "organizer": "Promoracing",
-   "circuit": "Cremona",
+   "circuit": "Cremona Circuit",
    "date_start": "2027-05-09",
    "date_end": "2027-05-09",
-   "event_type": "PROVE MOTO con sessione finale",
+   "event_type": "Prove moto con sessione finale",
    "prices": [
     {
      "label": "Pacchetto 5 turni con sessione finale",
-     "amount_eur": 239.0
+     "amount_eur": 239
     }
    ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.711/prove-moto-con-sessione-finale#09",
    "notes": "Prezzo Early Booking, valido fino al 9 aprile 2027"
+  },
+  {
+   "organizer": "Rossocorsa",
+   "circuit": "Misano",
+   "date_start": "2027-05-10",
+   "date_end": "2027-05-10",
+   "event_type": null,
+   "prices": [
+    {
+     "label": "a partire da",
+     "amount_eur": 259.0
+    }
+   ],
+   "availability": "non_indicata",
+   "url": "https://www.rossocorsaonline.com/prove/detail/406",
+   "notes": null
   },
   {
    "organizer": "CR Moto",
@@ -692,7 +788,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 235
+     "amount_eur": 249
     }
    ],
    "availability": "disponibile",
@@ -709,7 +805,7 @@
    "event_type": "Prove moto",
    "prices": [
     {
-     "label": "Sabato 15 maggio - Pacchetto 5 turni",
+     "label": "Pacchetto 5 turni - Sabato 15 maggio",
      "amount_eur": 355
     }
    ],
@@ -725,7 +821,7 @@
    "event_type": "Prove moto",
    "prices": [
     {
-     "label": "Domenica 16 maggio - Pacchetto 5 turni",
+     "label": "Pacchetto 5 turni - Domenica 16 maggio",
      "amount_eur": 355
     }
    ],
@@ -756,16 +852,32 @@
    "circuit": "Misano",
    "date_start": "2027-05-17",
    "date_end": "2027-05-17",
-   "event_type": "PROVE MOTO con sessione finale",
+   "event_type": "Prove moto con sessione finale",
    "prices": [
     {
      "label": "Pacchetto 5 turni con sessione finale",
-     "amount_eur": 249
+     "amount_eur": 249.0
     }
    ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.713/prove-moto-con-sessione-finale#17",
    "notes": "Prezzo Early Booking, valido fino al 17 aprile 2027"
+  },
+  {
+   "organizer": "Rossocorsa",
+   "circuit": "Mugello",
+   "date_start": "2027-05-17",
+   "date_end": "2027-05-17",
+   "event_type": null,
+   "prices": [
+    {
+     "label": "a partire da",
+     "amount_eur": 319.0
+    }
+   ],
+   "availability": "non_indicata",
+   "url": "https://www.rossocorsaonline.com/prove/detail/399",
+   "notes": null
   },
   {
    "organizer": "CR Moto",
@@ -844,16 +956,32 @@
    "circuit": "Mugello",
    "date_start": "2027-06-02",
    "date_end": "2027-06-02",
-   "event_type": "PROVE MOTO",
+   "event_type": "Prove moto",
    "prices": [
     {
      "label": "Pacchetto 5 turni",
-     "amount_eur": 355
+     "amount_eur": 355.0
     }
    ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.714/prove-moto#02",
    "notes": "Prezzo Early Booking, valido fino al 2 maggio 2027"
+  },
+  {
+   "organizer": "Rossocorsa",
+   "circuit": "Misano",
+   "date_start": "2027-06-02",
+   "date_end": "2027-06-02",
+   "event_type": null,
+   "prices": [
+    {
+     "label": "a partire da",
+     "amount_eur": 269.0
+    }
+   ],
+   "availability": "non_indicata",
+   "url": "https://www.rossocorsaonline.com/prove/detail/407",
+   "notes": null
   },
   {
    "organizer": "CR Moto",
@@ -896,7 +1024,7 @@
    "circuit": "Misano",
    "date_start": "2027-06-07",
    "date_end": "2027-06-07",
-   "event_type": "PROVE MOTO",
+   "event_type": "Prove moto",
    "prices": [
     {
      "label": "Pacchetto 5 turni",
@@ -905,7 +1033,23 @@
    ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.715/prove-moto#07",
-   "notes": "Prezzo Early Booking, valido fino al 7 maggio 2027"
+   "notes": "Prezzo Early Booking, valido fino al 07/05/2027"
+  },
+  {
+   "organizer": "Rossocorsa",
+   "circuit": "Mugello",
+   "date_start": "2027-06-07",
+   "date_end": "2027-06-07",
+   "event_type": null,
+   "prices": [
+    {
+     "label": "a partire da",
+     "amount_eur": 319.0
+    }
+   ],
+   "availability": "non_indicata",
+   "url": "https://www.rossocorsaonline.com/prove/detail/400",
+   "notes": null
   },
   {
    "organizer": "CR Moto",
@@ -933,7 +1077,7 @@
    "event_type": null,
    "prices": [
     {
-     "label": "prezzo",
+     "label": "Prezzo standard",
      "amount_eur": 560
     }
    ],
@@ -964,32 +1108,32 @@
    "circuit": "Mugello",
    "date_start": "2027-06-13",
    "date_end": "2027-06-13",
-   "event_type": "PROVE MOTO",
+   "event_type": "Prove moto",
    "prices": [
     {
-     "label": "Pacchetto 5 turni - Domenica 13 giugno",
+     "label": "Domenica 13 giugno - Pacchetto 5 turni",
      "amount_eur": 355
     }
    ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.716/prove-moto#13",
-   "notes": "Prezzo Early Booking, valido fino al 13 maggio 2027"
+   "notes": "Prezzo Early Booking, valido fino al 13/05/2027"
   },
   {
    "organizer": "Promoracing",
    "circuit": "Mugello",
    "date_start": "2027-06-14",
    "date_end": "2027-06-14",
-   "event_type": "PROVE MOTO",
+   "event_type": "Prove moto",
    "prices": [
     {
-     "label": "Pacchetto 5 turni - Lunedì 14 giugno",
+     "label": "Lunedì 14 giugno - Pacchetto 5 turni",
      "amount_eur": 315
     }
    ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.716/prove-moto#14",
-   "notes": "Prezzo Early Booking, valido fino al 13 maggio 2027"
+   "notes": "Prezzo Early Booking, valido fino al 13/05/2027"
   },
   {
    "organizer": "CR Moto",
@@ -1005,7 +1149,7 @@
    ],
    "availability": "disponibile",
    "url": "https://www.crmoto.eu/en/users/loginOrRegister?redirect=%2Fen%2Fevents%2Fregister%2F1206",
-   "notes": "Prezzo valido fino all'8 febbraio 2027; prezzo barrato 499 €",
+   "notes": "Scarico di serie (stock exhaust); prezzo valido fino all'8 febbraio 2027; prezzo barrato 499 €",
    "status_label": "50% o più prenotato",
    "status_level": "warn"
   },
@@ -1113,14 +1257,14 @@
   },
   {
    "organizer": "Promoracing",
-   "circuit": "Cremona",
+   "circuit": "Cremona Circuit",
    "date_start": "2027-06-21",
    "date_end": "2027-06-21",
-   "event_type": "PROVE MOTO",
+   "event_type": "Prove moto",
    "prices": [
     {
      "label": "Pacchetto 5 turni",
-     "amount_eur": 179.0
+     "amount_eur": 179
     }
    ],
    "availability": "disponibile",
@@ -1146,6 +1290,38 @@
    "status_level": "warn"
   },
   {
+   "organizer": "Rossocorsa",
+   "circuit": "Cremona",
+   "date_start": "2027-06-26",
+   "date_end": "2027-06-26",
+   "event_type": null,
+   "prices": [
+    {
+     "label": "a partire da",
+     "amount_eur": 259.0
+    }
+   ],
+   "availability": "non_indicata",
+   "url": "https://www.rossocorsaonline.com/prove/detail/413",
+   "notes": null
+  },
+  {
+   "organizer": "Rossocorsa",
+   "circuit": "Cremona",
+   "date_start": "2027-06-27",
+   "date_end": "2027-06-27",
+   "event_type": null,
+   "prices": [
+    {
+     "label": "a partire da",
+     "amount_eur": 249.0
+    }
+   ],
+   "availability": "non_indicata",
+   "url": "https://www.rossocorsaonline.com/prove/detail/414",
+   "notes": null
+  },
+  {
    "organizer": "CR Moto",
    "circuit": "Oschersleben",
    "date_start": "2027-06-28",
@@ -1162,6 +1338,22 @@
    "notes": "Prezzo valido fino all'8 febbraio 2027; prezzo barrato 499 €",
    "status_label": "30% o più prenotato",
    "status_level": "warn"
+  },
+  {
+   "organizer": "Rossocorsa",
+   "circuit": "Mugello",
+   "date_start": "2027-06-28",
+   "date_end": "2027-06-28",
+   "event_type": null,
+   "prices": [
+    {
+     "label": "a partire da",
+     "amount_eur": 319.0
+    }
+   ],
+   "availability": "non_indicata",
+   "url": "https://www.rossocorsaonline.com/prove/detail/401",
+   "notes": null
   },
   {
    "organizer": "CR Moto",
@@ -1236,6 +1428,22 @@
    "status_level": "warn"
   },
   {
+   "organizer": "Rossocorsa",
+   "circuit": "Misano",
+   "date_start": "2027-07-08",
+   "date_end": "2027-07-08",
+   "event_type": null,
+   "prices": [
+    {
+     "label": "a partire da",
+     "amount_eur": 249.0
+    }
+   ],
+   "availability": "non_indicata",
+   "url": "https://www.rossocorsaonline.com/prove/detail/408",
+   "notes": null
+  },
+  {
    "organizer": "CR Moto",
    "circuit": "Pannoniaring",
    "date_start": "2027-07-10",
@@ -1272,6 +1480,22 @@
    "status_level": "warn"
   },
   {
+   "organizer": "Rossocorsa",
+   "circuit": "Mugello",
+   "date_start": "2027-07-12",
+   "date_end": "2027-07-12",
+   "event_type": null,
+   "prices": [
+    {
+     "label": "a partire da",
+     "amount_eur": 319.0
+    }
+   ],
+   "availability": "non_indicata",
+   "url": "https://www.rossocorsaonline.com/prove/detail/402",
+   "notes": null
+  },
+  {
    "organizer": "Actionbike",
    "circuit": "Most",
    "date_start": "2027-07-16",
@@ -1279,7 +1503,7 @@
    "event_type": null,
    "prices": [
     {
-     "label": "prezzo",
+     "label": "Prezzo standard",
      "amount_eur": 780
     }
    ],
@@ -1295,7 +1519,7 @@
    "event_type": "Prove moto",
    "prices": [
     {
-     "label": "Venerdì 16 luglio - Pacchetto 5/6 turni",
+     "label": "Pacchetto 5/6 turni - Venerdì 16 luglio",
      "amount_eur": 315
     }
    ],
@@ -1311,7 +1535,7 @@
    "event_type": "Prove moto",
    "prices": [
     {
-     "label": "Sabato 17 luglio - Pacchetto 5/6 turni",
+     "label": "Pacchetto 5/6 turni - Sabato 17 luglio",
      "amount_eur": 355
     }
    ],
@@ -1321,13 +1545,13 @@
   },
   {
    "organizer": "Promoracing",
-   "circuit": "Cremona",
+   "circuit": "Cremona Circuit",
    "date_start": "2027-07-17",
    "date_end": "2027-07-17",
-   "event_type": "PROVE MOTO con sessione finale",
+   "event_type": "Prove moto con sessione finale",
    "prices": [
     {
-     "label": "Pacchetto 5 turni con sessione finale - Sabato 17 luglio",
+     "label": "Sabato 17 luglio - Pacchetto 5 turni con sessione finale",
      "amount_eur": 239
     }
    ],
@@ -1343,7 +1567,7 @@
    "event_type": "Prove moto",
    "prices": [
     {
-     "label": "Domenica 18 luglio - Pacchetto 4 turni",
+     "label": "Pacchetto 4 turni - Domenica 18 luglio",
      "amount_eur": 269
     }
    ],
@@ -1353,13 +1577,13 @@
   },
   {
    "organizer": "Promoracing",
-   "circuit": "Cremona",
+   "circuit": "Cremona Circuit",
    "date_start": "2027-07-18",
    "date_end": "2027-07-18",
-   "event_type": "PROVE MOTO con sessione finale",
+   "event_type": "Prove moto con sessione finale",
    "prices": [
     {
-     "label": "Pacchetto 5 turni con sessione finale - Domenica 18 luglio",
+     "label": "Domenica 18 luglio - Pacchetto 5 turni con sessione finale",
      "amount_eur": 239
     }
    ],
@@ -1408,11 +1632,11 @@
    "circuit": "Misano",
    "date_start": "2027-07-26",
    "date_end": "2027-07-26",
-   "event_type": "PROVE MOTO turni / sessione finale",
+   "event_type": "Prove moto - turni / sessione finale",
    "prices": [
     {
-     "label": "Pacchetto 5 turni (lunedì 26 luglio)",
-     "amount_eur": 249.0
+     "label": "Pacchetto 5 turni",
+     "amount_eur": 249
     }
    ],
    "availability": "disponibile",
@@ -1424,11 +1648,11 @@
    "circuit": "Misano",
    "date_start": "2027-07-27",
    "date_end": "2027-07-27",
-   "event_type": "PROVE MOTO turni / sessione finale",
+   "event_type": "Prove moto - turni / sessione finale",
    "prices": [
     {
-     "label": "Pacchetto 5 turni con sessione finale (martedì 27 luglio)",
-     "amount_eur": 249.0
+     "label": "Pacchetto 5 turni con sessione finale",
+     "amount_eur": 249
     }
    ],
    "availability": "disponibile",
@@ -1504,8 +1728,8 @@
    "availability": "disponibile",
    "url": "https://www.crmoto.eu/en/users/loginOrRegister?redirect=%2Fen%2Fevents%2Fregister%2F1196",
    "notes": "Prezzo valido fino all'8 febbraio 2027; prezzo barrato 276 €",
-   "status_label": "50% o più prenotato",
-   "status_level": "warn"
+   "status_label": "80% o più prenotato",
+   "status_level": "bad"
   },
   {
    "organizer": "CR Moto",
@@ -1569,7 +1793,7 @@
    "event_type": null,
    "prices": [
     {
-     "label": "prezzo",
+     "label": "Prezzo standard",
      "amount_eur": 840
     }
    ],
@@ -1658,18 +1882,34 @@
    "availability": "disponibile",
    "url": "https://www.crmoto.eu/en/users/loginOrRegister?redirect=%2Fen%2Fevents%2Fregister%2F1204",
    "notes": "Prezzo valido fino all'8 febbraio 2027; prezzo barrato 550 €",
-   "status_label": "50% o più prenotato",
-   "status_level": "warn"
+   "status_label": "80% o più prenotato",
+   "status_level": "bad"
+  },
+  {
+   "organizer": "Rossocorsa",
+   "circuit": "Mugello",
+   "date_start": "2027-08-23",
+   "date_end": "2027-08-23",
+   "event_type": null,
+   "prices": [
+    {
+     "label": "a partire da",
+     "amount_eur": 295.0
+    }
+   ],
+   "availability": "non_indicata",
+   "url": "https://www.rossocorsaonline.com/prove/detail/403",
+   "notes": null
   },
   {
    "organizer": "Promoracing",
    "circuit": "Mugello",
    "date_start": "2027-08-28",
    "date_end": "2027-08-28",
-   "event_type": "PROVE MOTO",
+   "event_type": "Prove moto",
    "prices": [
     {
-     "label": "Sabato 28 agosto - Pacchetto 5 turni",
+     "label": "Pacchetto 5 turni - Sabato 28 agosto",
      "amount_eur": 355
     }
    ],
@@ -1682,10 +1922,10 @@
    "circuit": "Mugello",
    "date_start": "2027-08-29",
    "date_end": "2027-08-29",
-   "event_type": "PROVE MOTO",
+   "event_type": "Prove moto",
    "prices": [
     {
-     "label": "Domenica 29 agosto - Pacchetto 5 turni",
+     "label": "Pacchetto 5 turni - Domenica 29 agosto",
      "amount_eur": 355
     }
    ],
@@ -1766,11 +2006,27 @@
    "status_level": "warn"
   },
   {
+   "organizer": "Rossocorsa",
+   "circuit": "Mugello",
+   "date_start": "2027-09-13",
+   "date_end": "2027-09-13",
+   "event_type": null,
+   "prices": [
+    {
+     "label": "a partire da",
+     "amount_eur": 319.0
+    }
+   ],
+   "availability": "non_indicata",
+   "url": "https://www.rossocorsaonline.com/prove/detail/404",
+   "notes": null
+  },
+  {
    "organizer": "Promoracing",
    "circuit": "Mugello",
    "date_start": "2027-09-14",
    "date_end": "2027-09-14",
-   "event_type": "PROVE MOTO con sessione finale",
+   "event_type": "Prove moto con sessione finale",
    "prices": [
     {
      "label": "Pacchetto 5 turni con sessione finale",
@@ -1779,7 +2035,7 @@
    ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.723/prove-moto-con-sessione-finale#14",
-   "notes": "Prezzo Early Booking, valido fino al 14 agosto 2027"
+   "notes": "Prezzo Early Booking, valido fino al 14/08/2027"
   },
   {
    "organizer": "CR Moto",
@@ -1807,7 +2063,7 @@
    "event_type": null,
    "prices": [
     {
-     "label": "prezzo",
+     "label": "Prezzo standard",
      "amount_eur": 489
     },
     {
@@ -1839,14 +2095,14 @@
   },
   {
    "organizer": "Promoracing",
-   "circuit": "Cremona",
+   "circuit": "Cremona Circuit",
    "date_start": "2027-09-19",
    "date_end": "2027-09-19",
-   "event_type": "PROVE MOTO con sessione finale",
+   "event_type": "Prove moto con sessione finale",
    "prices": [
     {
      "label": "Pacchetto 5 turni con sessione finale",
-     "amount_eur": 239.0
+     "amount_eur": 239
     }
    ],
    "availability": "disponibile",
@@ -1872,59 +2128,70 @@
    "status_level": "ok"
   },
   {
+   "organizer": "Rossocorsa",
+   "circuit": "Misano",
+   "date_start": "2027-09-25",
+   "date_end": "2027-09-25",
+   "event_type": null,
+   "prices": [],
+   "availability": "non_indicata",
+   "url": "https://www.rossocorsaonline.com/prove/detail/409",
+   "notes": null
+  },
+  {
    "organizer": "Promoracing",
    "circuit": "Mugello",
    "date_start": "2027-09-26",
    "date_end": "2027-09-26",
-   "event_type": "PROVE MOTO turni / sessione finale",
+   "event_type": "Prove moto - turni / sessione finale",
    "prices": [
     {
-     "label": "Domenica 26 settembre - Pacchetto 5 turni",
+     "label": "Pacchetto 5 turni - Domenica 26 settembre",
      "amount_eur": 355
     }
    ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.725/prove-moto-turni-sessione-finale#26",
-   "notes": "Prezzo Early Booking, valido fino al 26 agosto 2027"
+   "notes": "Prezzo Early Booking, valido fino al 26/08/2027"
   },
   {
    "organizer": "Promoracing",
    "circuit": "Mugello",
    "date_start": "2027-09-27",
    "date_end": "2027-09-27",
-   "event_type": "PROVE MOTO turni / sessione finale",
+   "event_type": "Prove moto - turni / sessione finale",
    "prices": [
     {
-     "label": "Lunedì 27 settembre - Pacchetto 5 turni",
+     "label": "Pacchetto 5 turni - Lunedì 27 settembre",
      "amount_eur": 315
     }
    ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.725/prove-moto-turni-sessione-finale#27",
-   "notes": "Prezzo Early Booking, valido fino al 26 agosto 2027"
+   "notes": "Prezzo Early Booking, valido fino al 26/08/2027"
   },
   {
    "organizer": "Promoracing",
    "circuit": "Mugello",
    "date_start": "2027-09-28",
    "date_end": "2027-09-28",
-   "event_type": "PROVE MOTO turni / sessione finale",
+   "event_type": "Prove moto - turni / sessione finale",
    "prices": [
     {
-     "label": "Martedì 28 settembre - Pacchetto 5 turni con sessione finale",
+     "label": "Pacchetto 5 turni con sessione finale - Martedì 28 settembre",
      "amount_eur": 315
     }
    ],
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.725/prove-moto-turni-sessione-finale#28",
-   "notes": "Prezzo Early Booking, valido fino al 26 agosto 2027"
+   "notes": "Prezzo Early Booking, valido fino al 26/08/2027"
   },
   {
    "organizer": "Promoracing",
    "circuit": "Misano",
    "date_start": "2027-10-02",
    "date_end": "2027-10-02",
-   "event_type": "PROVE MOTO",
+   "event_type": "Prove moto",
    "prices": [
     {
      "label": "Pacchetto 5 turni",
@@ -1934,6 +2201,22 @@
    "availability": "disponibile",
    "url": "https://www.promoracing.it/it/calendario/moto.726/prove-moto#02",
    "notes": "Prezzo Early Booking, valido fino al 2 settembre 2027"
+  },
+  {
+   "organizer": "Rossocorsa",
+   "circuit": "Mugello",
+   "date_start": "2027-10-04",
+   "date_end": "2027-10-04",
+   "event_type": null,
+   "prices": [
+    {
+     "label": "a partire da",
+     "amount_eur": 319.0
+    }
+   ],
+   "availability": "non_indicata",
+   "url": "https://www.rossocorsaonline.com/prove/detail/405",
+   "notes": null
   },
   {
    "organizer": "Promoracing",
@@ -1984,11 +2267,22 @@
    "notes": "Prezzo Early Booking, valido fino al 8 settembre 2027"
   },
   {
+   "organizer": "Rossocorsa",
+   "circuit": "Misano",
+   "date_start": "2027-10-16",
+   "date_end": "2027-10-16",
+   "event_type": null,
+   "prices": [],
+   "availability": "non_indicata",
+   "url": "https://www.rossocorsaonline.com/prove/detail/410",
+   "notes": null
+  },
+  {
    "organizer": "Promoracing",
    "circuit": "Misano",
    "date_start": "2027-10-17",
    "date_end": "2027-10-17",
-   "event_type": "PROVE MOTO",
+   "event_type": "Prove moto",
    "prices": [
     {
      "label": "Pacchetto 5 turni",
@@ -2004,7 +2298,7 @@
    "circuit": "Mugello",
    "date_start": "2027-10-18",
    "date_end": "2027-10-18",
-   "event_type": "PROVE MOTO con sessione finale",
+   "event_type": "Prove moto con sessione finale",
    "prices": [
     {
      "label": "Pacchetto 5 turni con sessione finale",
@@ -2023,13 +2317,13 @@
    "event_type": "Combi Race Weekend/Free Riding",
    "prices": [
     {
-     "label": "prezzo",
+     "label": "Prezzo standard",
      "amount_eur": 590
     }
    ],
    "availability": "non_indicata",
    "url": "https://www.actionbike.de/en/events/sessions/event-11-rijeka",
-   "notes": null
+   "notes": "Data di inizio indicata come 21.10.2027 nella pagina."
   },
   {
    "organizer": "Actionbike",
@@ -2039,7 +2333,7 @@
    "event_type": null,
    "prices": [
     {
-     "label": "prezzo",
+     "label": "Prezzo standard",
      "amount_eur": 530
     }
    ],
