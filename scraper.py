@@ -20,7 +20,9 @@ HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; PisteLibereBot/1.0)"}
 
 # Per aggiungere un organizzatore basta aggiungere una riga qui.
 SITES = [
-    {"organizer": "Rossocorsa", "url": "https://www.rossocorsaonline.com/prove"},
+    {"organizer": "Rossocorsa", "url": "https://www.rossocorsaonline.com/prove", "keep_repeats": True,
+     "traffic_light": True, "booked_levels": True,
+     "hint": "Dopo ogni evento c'è una riga 'SEMAFORO: ...' che indica i posti di quell'evento: appartiene all'evento che la precede. Nel campo booked scrivi: 'posti_disponibili' (verde), 'posti_in_esaurimento' (giallo), 'posti_esauriti' (rosso), oppure 'posti_esauriti_lista_attesa' se il rosso è accompagnato dalla scritta Lista d'attesa al posto di PRENOTA!. Se il semaforo non è indicato, booked è null."},
     {"organizer": "Gully Racing", "url": "https://www.gullyracing.it/calendario", "keep_repeats": True},
     {"organizer": "Rehm Race Days", "url": "https://www.rehmracedays.com/it/rehm-race-calendario/"},
     {"organizer": "Promoracing", "url": "https://www.promoracing.it/it/calendario/moto", "details": True,
@@ -88,6 +90,11 @@ BOOKED = {
     "80_piu": ("80% o più prenotato", "bad", "disponibile"),
     "sold_out": ("Sold out", "bad", "esaurito"),
     "sold_out_lista_attesa": ("Sold out / lista d'attesa", "bad", "esaurito"),
+    # Rossocorsa: semaforo dei posti
+    "posti_disponibili": ("Posti disponibili", "ok", "disponibile"),
+    "posti_in_esaurimento": ("Posti in esaurimento", "warn", "disponibile"),
+    "posti_esauriti": ("Posti esauriti", "bad", "esaurito"),
+    "posti_esauriti_lista_attesa": ("Posti esauriti / lista d'attesa", "bad", "esaurito"),
 }
 
 
@@ -148,11 +155,22 @@ def remove_noise_info(text):
     return cleaned[0].upper() + cleaned[1:]
 
 
-def page_to_text(html, base_url, keep_repeats=False):
+def page_to_text(html, base_url, keep_repeats=False, traffic_light=False):
     """Toglie il codice, tiene il testo e i link, scarta le righe ripetute (rumore)."""
     soup = BeautifulSoup(html, "html.parser")
     for tag in soup(["script", "style", "noscript", "svg", "nav", "footer"]):
         tag.decompose()
+    if traffic_light:
+        # Rossocorsa: tre lucine, quella accesa ha la classe "active-color" (1 verde, 2 giallo, 3 rosso)
+        states = {"1": "posti disponibili (verde)", "2": "posti in esaurimento (giallo)", "3": "posti esauriti (rosso)"}
+        for tl in soup.find_all(id="traffic-light"):
+            state = "non indicato"
+            for sp in tl.find_all("span"):
+                classes = sp.get("class") or []
+                num = next((c[5:] for c in classes if c in ("color1", "color2", "color3")), None)
+                if "active-color" in classes and num:
+                    state = states[num]
+            tl.replace_with(f"SEMAFORO: {state}")
     # Alcuni siti (Gully) mettono il link dell'evento in un attributo onclick invece che in un <a>.
     for tag in soup.find_all(onclick=True):
         m = re.search(r"['\"](/[^'\"]+|https?://[^'\"]+)['\"]", tag["onclick"])
@@ -384,7 +402,7 @@ def main():
             resp.raise_for_status()
             if resp.encoding and resp.encoding.lower() == "iso-8859-1":
                 resp.encoding = resp.apparent_encoding
-            text = page_to_text(resp.text, site["url"], site.get("keep_repeats", False))
+            text = page_to_text(resp.text, site["url"], site.get("keep_repeats", False), site.get("traffic_light", False))
             raw = extract(client, org, text, today, site.get("hint", ""))
             found = [e for e in (clean_event(x, site, today) for x in raw) if e]
             if not found:
