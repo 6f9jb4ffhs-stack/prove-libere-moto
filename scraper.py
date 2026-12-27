@@ -23,7 +23,9 @@ SITES = [
     {"organizer": "Rossocorsa", "url": "https://www.rossocorsaonline.com/prove", "keep_repeats": True,
      "traffic_light": True, "booked_levels": True,
      "hint": "Dopo ogni evento c'è una riga 'SEMAFORO: ...' che indica i posti di quell'evento: appartiene all'evento che la precede. Nel campo booked scrivi: 'posti_disponibili' (verde), 'posti_in_esaurimento' (giallo), 'posti_esauriti' (rosso), oppure 'posti_esauriti_lista_attesa' se il rosso è accompagnato dalla scritta Lista d'attesa al posto di PRENOTA!. Se il semaforo non è indicato, booked è null."},
-    {"organizer": "Gully Racing", "url": "https://www.gullyracing.it/calendario", "keep_repeats": True},
+    {"organizer": "Gully Racing", "url": "https://www.gullyracing.it/calendario", "keep_repeats": True,
+     "traffic_light": "gully", "row_status": True, "booked_levels": True,
+     "hint": "Ogni riga di prezzo è fatta così: descrizione, una riga 'SEMAFORO: ...' e l'importo. Per ogni voce di prices aggiungi il campo status: 'posti_disponibili' (verde), 'posti_in_esaurimento' (giallo), 'posti_esauriti' (rosso), oppure null se il semaforo non è indicato. Non scrivere il campo booked."},
     {"organizer": "Rehm Race Days", "url": "https://www.rehmracedays.com/it/rehm-race-calendario/"},
     {"organizer": "Promoracing", "url": "https://www.promoracing.it/it/calendario/moto", "details": True,
      "box_url": "https://www.promoracing.it/inc/php/box-item.php?lng=it&box={id}",
@@ -96,6 +98,8 @@ BOOKED = {
     "posti_esauriti": ("Posti esauriti", "bad", "esaurito"),
     "posti_esauriti_lista_attesa": ("Posti esauriti / lista d'attesa", "bad", "esaurito"),
 }
+# dal migliore al peggiore: l'evento mostra lo stato migliore tra le sue righe di prezzo (Gully)
+STATUS_RANK = ["posti_disponibili", "posti_in_esaurimento", "posti_esauriti"]
 
 
 # Nomi dei circuiti: ogni variante viene ricondotta al nome mostrato nell'app.
@@ -160,7 +164,7 @@ def page_to_text(html, base_url, keep_repeats=False, traffic_light=False):
     soup = BeautifulSoup(html, "html.parser")
     for tag in soup(["script", "style", "noscript", "svg", "nav", "footer"]):
         tag.decompose()
-    if traffic_light:
+    if traffic_light is True:
         # Rossocorsa: tre lucine, quella accesa ha la classe "active-color" (1 verde, 2 giallo, 3 rosso)
         states = {"1": "posti disponibili (verde)", "2": "posti in esaurimento (giallo)", "3": "posti esauriti (rosso)"}
         for tl in soup.find_all(id="traffic-light"):
@@ -170,6 +174,20 @@ def page_to_text(html, base_url, keep_repeats=False, traffic_light=False):
                 num = next((c[5:] for c in classes if c in ("color1", "color2", "color3")), None)
                 if "active-color" in classes and num:
                     state = states[num]
+            tl.replace_with(f"SEMAFORO: {state}")
+    elif traffic_light == "gully":
+        # Gully: ogni riga di prezzo ha il suo semaforo, tre <div class="light"> dove quello acceso ha anche green, yellow o red
+        by_color = {"green": "posti disponibili (verde)", "yellow": "posti in esaurimento (giallo)", "red": "posti esauriti (rosso)"}
+        by_position = {1: by_color["green"], 2: by_color["yellow"], 3: by_color["red"]}
+        for tl in soup.find_all(class_="traffic-light"):
+            state = "non indicato"
+            for pos, light in enumerate(tl.find_all("div", class_="light"), 1):
+                classes = light.get("class") or []
+                color = next((c for c in classes if c in by_color), None)
+                if color:
+                    state = by_color[color]
+                elif len(classes) > 1:            # colore con un nome che non conosciamo: vale la posizione
+                    state = by_position.get(pos, state)
             tl.replace_with(f"SEMAFORO: {state}")
     # Alcuni siti (Gully) mettono il link dell'evento in un attributo onclick invece che in un <a>.
     for tag in soup.find_all(onclick=True):
@@ -219,8 +237,13 @@ def clean_event(ev, site, today):
         circuit = re.sub(r"\s+(?:[IVX]{1,4}|\d{1,2})$", "", circuit).strip()  # toglie "II", "2" finali
         if not circuit:
             return None
+        raw_prices = ev.get("prices") or []
+        if site.get("row_status"):                       # Gully: le righe esaurite (rosso) non sono più acquistabili
+            purchasable = [p for p in raw_prices if isinstance(p, dict) and p.get("status") != "posti_esauriti"]
+            if purchasable:                              # se tutte le righe sono esaurite restano tutte: l'evento è "esaurito"
+                raw_prices = purchasable
         prices = []
-        for p in ev.get("prices") or []:
+        for p in raw_prices:
             amount = p.get("amount_eur")
             if isinstance(amount, (int, float)) and amount > 0:
                 prices.append({"label": str(p.get("label") or "").strip(), "amount_eur": amount})
@@ -239,7 +262,11 @@ def clean_event(ev, site, today):
             "url": url,
             "notes": (ev.get("notes") or None),
         }
-        booked = BOOKED.get(ev.get("booked")) if site.get("booked_levels") else None
+        booked_key = ev.get("booked")
+        if site.get("row_status"):                       # Gully: stato migliore tra le righe di prezzo
+            row_states = [p.get("status") for p in (ev.get("prices") or []) if isinstance(p, dict) and p.get("status") in STATUS_RANK]
+            booked_key = min(row_states, key=STATUS_RANK.index) if row_states else None
+        booked = BOOKED.get(booked_key) if site.get("booked_levels") else None
         if booked:
             event["status_label"], event["status_level"], event["availability"] = booked
         return event
