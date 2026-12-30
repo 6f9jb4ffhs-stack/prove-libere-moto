@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-29T13:12:13+00:00",
+ "updated": "2026-12-30T12:25:22+00:00",
  "sources": {
   "Rossocorsa": {
    "ok": true,
    "count": 26,
-   "last_success": "2026-12-29T13:12:13+00:00"
+   "last_success": "2026-12-30T12:25:22+00:00"
   },
   "Gully Racing": {
    "ok": true,
    "count": 28,
-   "last_success": "2026-12-29T13:12:13+00:00"
+   "last_success": "2026-12-30T12:25:22+00:00"
   },
   "Rehm Race Days": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-29T13:12:13+00:00"
+   "last_success": "2026-12-30T12:25:22+00:00"
   },
   "Promoracing": {
-   "ok": true,
+   "ok": false,
+   "error": "0 eventi trovati: controlla la pagina o il testo estratto",
    "count": 47,
-   "last_success": "2026-12-29T13:12:13+00:00",
-   "warning": "Prezzi non letti per 1 pagina su 27 (ad esempio Cremona Circuit del 08/05/2027: nessun prezzo trovato)."
+   "last_success": "2026-12-29T13:12:13+00:00"
   },
   "Actionbike": {
    "ok": false,
@@ -31,7 +31,7 @@
   "CR Moto": {
    "ok": true,
    "count": 51,
-   "last_success": "2026-12-29T13:12:13+00:00"
+   "last_success": "2026-12-30T12:25:22+00:00"
   }
  },
  "events": [
@@ -40,11 +40,11 @@
    "circuit": "Cartagena",
    "date_start": "2026-12-27",
    "date_end": "2026-12-31",
-   "event_type": "4h Endurance",
+   "event_type": "4h Endurance with LeMans Start",
    "prices": [],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/90_Timetable_Cartagena_27.-31.12.2026.pdf",
-   "notes": "Briefing in German, English, Italian & French; LeMans Start; maximum 25 riders per group"
+   "notes": "Briefing DE, EN, IT, FR; maximum 25 riders per group"
   },
   {
    "organizer": "Rehm Race Days",
@@ -87,7 +87,7 @@
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/100_Timetable_Monteblanco_18.01.-20.0.2027.pdf",
-   "notes": "Briefing in German, English, Italian, Spanish & French; MotoGP & LeMans Starts"
+   "notes": "Briefing DE, EN, IT, ES, FR; MotoGP & LeMans Starts"
   },
   {
    "organizer": "Rehm Race Days",
@@ -103,14 +103,14 @@
    ],
    "availability": "disponibile",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/101_Timetable_Jerez_22.-24.01.2027.pdf",
-   "notes": "Solo pochi biglietti disponibili; briefing in German, French, Italian, Spanish & English; riding in speed groups"
+   "notes": "Solo pochi biglietti disponibili; briefing DE, FR, IT, ES, EN; riding in speed groups"
   },
   {
    "organizer": "Rossocorsa",
    "circuit": "Valencia",
    "date_start": "2027-02-05",
    "date_end": "2027-02-07",
-   "event_type": "prove",
+   "event_type": null,
    "prices": [
     {
      "label": "a partire da",
@@ -191,14 +191,14 @@
    ],
    "availability": "non_indicata",
    "url": "https://www.rehmracedays.com/wp-content/uploads/2026/09/108_Timetable_Cartagena_25.-27.02.2027.pdf",
-   "notes": "Briefing in German, English, Italian, Spanish & French"
+   "notes": "Briefing DE, EN, IT, ES, FR"
   },
   {
    "organizer": "Rossocorsa",
    "circuit": "Jerez",
    "date_start": "2027-03-05",
    "date_end": "2027-03-07",
-   "event_type": "prove",
+   "event_type": null,
    "prices": [
     {
      "label": "a partire da",
@@ -284,7 +284,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 550
+     "amount_eur": 550.0
     }
    ],
    "availability": "disponibile",
@@ -318,7 +318,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 310
+     "amount_eur": 310.0
     }
    ],
    "availability": "disponibile",
@@ -348,7 +348,7 @@
     },
     {
      "label": "2 GIORNI (VEN+SAB) PREZZO SCONTATO",
-     "amount_eur": 399.0
+     "amount_eur": 395.0
     },
     {
      "label": "2 GIORNI (VEN+SAB) PREZZO INTERO",
@@ -530,7 +530,7 @@
    "circuit": "Misano",
    "date_start": "2027-04-19",
    "date_end": "2027-04-19",
-   "event_type": "prove",
+   "event_type": null,
    "prices": [
     {
      "label": "a partire da",
@@ -552,7 +552,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 199
+     "amount_eur": 199.0
     }
    ],
    "availability": "disponibile",
@@ -602,7 +602,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 269
+     "amount_eur": 269.0
     }
    ],
    "availability": "disponibile",
@@ -654,7 +654,7 @@
    "circuit": "Cremona",
    "date_start": "2027-04-24",
    "date_end": "2027-04-24",
-   "event_type": "prove",
+   "event_type": null,
    "prices": [
     {
      "label": "a partire da",
@@ -688,7 +688,7 @@
    "circuit": "Mugello",
    "date_start": "2027-04-26",
    "date_end": "2027-04-26",
-   "event_type": "prove",
+   "event_type": null,
    "prices": [
     {
      "label": "a partire da",
@@ -722,7 +722,7 @@
    "circuit": "Cremona",
    "date_start": "2027-05-01",
    "date_end": "2027-05-01",
-   "event_type": "prove",
+   "event_type": null,
    "prices": [
     {
      "label": "a partire da",
@@ -740,7 +740,7 @@
    "circuit": "Cremona",
    "date_start": "2027-05-01",
    "date_end": "2027-05-02",
-   "event_type": "prove",
+   "event_type": null,
    "prices": [
     {
      "label": "a partire da",
@@ -758,7 +758,7 @@
    "circuit": "Cremona",
    "date_start": "2027-05-02",
    "date_end": "2027-05-02",
-   "event_type": "prove",
+   "event_type": null,
    "prices": [
     {
      "label": "a partire da",
@@ -780,7 +780,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 275
+     "amount_eur": 275.0
     }
    ],
    "availability": "disponibile",
@@ -798,7 +798,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 295
+     "amount_eur": 295.0
     }
    ],
    "availability": "disponibile",
@@ -899,7 +899,7 @@
    "circuit": "Misano",
    "date_start": "2027-05-10",
    "date_end": "2027-05-10",
-   "event_type": "prove",
+   "event_type": null,
    "prices": [
     {
      "label": "a partire da",
@@ -921,7 +921,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 185
+     "amount_eur": 185.0
     }
    ],
    "availability": "disponibile",
@@ -981,7 +981,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 259
+     "amount_eur": 259.0
     }
    ],
    "availability": "disponibile",
@@ -1091,7 +1091,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 450
+     "amount_eur": 450.0
     }
    ],
    "availability": "esaurito",
@@ -1121,7 +1121,7 @@
    "circuit": "Mugello",
    "date_start": "2027-05-17",
    "date_end": "2027-05-17",
-   "event_type": "prove",
+   "event_type": null,
    "prices": [
     {
      "label": "a partire da",
@@ -1143,7 +1143,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 199
+     "amount_eur": 199.0
     }
    ],
    "availability": "esaurito",
@@ -1161,7 +1161,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 269
+     "amount_eur": 269.0
     }
    ],
    "availability": "disponibile",
@@ -1179,7 +1179,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 445
+     "amount_eur": 445.0
     }
    ],
    "availability": "disponibile",
@@ -1197,7 +1197,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 249
+     "amount_eur": 249.0
     }
    ],
    "availability": "disponibile",
@@ -1237,7 +1237,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 309
+     "amount_eur": 309.0
     }
    ],
    "availability": "disponibile",
@@ -1267,7 +1267,7 @@
    "circuit": "Misano",
    "date_start": "2027-06-02",
    "date_end": "2027-06-02",
-   "event_type": "prove",
+   "event_type": null,
    "prices": [
     {
      "label": "a partire da",
@@ -1289,7 +1289,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 650
+     "amount_eur": 650.0
     }
    ],
    "availability": "esaurito",
@@ -1307,7 +1307,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 185
+     "amount_eur": 185.0
     }
    ],
    "availability": "disponibile",
@@ -1337,7 +1337,7 @@
    "circuit": "Mugello",
    "date_start": "2027-06-07",
    "date_end": "2027-06-07",
-   "event_type": "prove",
+   "event_type": null,
    "prices": [
     {
      "label": "a partire da",
@@ -1359,7 +1359,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 171
+     "amount_eur": 171.0
     }
    ],
    "availability": "disponibile",
@@ -1393,7 +1393,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 240
+     "amount_eur": 240.0
     }
    ],
    "availability": "disponibile",
@@ -1443,12 +1443,12 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 387
+     "amount_eur": 387.0
     }
    ],
    "availability": "disponibile",
    "url": "https://www.crmoto.eu/en/users/loginOrRegister?redirect=%2Fen%2Fevents%2Fregister%2F1206",
-   "notes": "Richiesto scarico di serie (stock exhaust). Prezzo valido fino all'8 febbraio 2027; prezzo barrato 499 €",
+   "notes": "Prezzo valido fino all'8 febbraio 2027; prezzo barrato 499 €",
    "status_label": "80% o più prenotato",
    "status_level": "bad"
   },
@@ -1461,7 +1461,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 285
+     "amount_eur": 285.0
     }
    ],
    "availability": "disponibile",
@@ -1629,7 +1629,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 399
+     "amount_eur": 399.0
     }
    ],
    "availability": "esaurito",
@@ -1647,7 +1647,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 171
+     "amount_eur": 171.0
     }
    ],
    "availability": "disponibile",
@@ -1703,7 +1703,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 170
+     "amount_eur": 170.0
     }
    ],
    "availability": "disponibile",
@@ -1717,7 +1717,7 @@
    "circuit": "Cremona",
    "date_start": "2027-06-26",
    "date_end": "2027-06-26",
-   "event_type": "prove",
+   "event_type": null,
    "prices": [
     {
      "label": "a partire da",
@@ -1735,7 +1735,7 @@
    "circuit": "Cremona",
    "date_start": "2027-06-26",
    "date_end": "2027-06-27",
-   "event_type": "prove",
+   "event_type": null,
    "prices": [
     {
      "label": "a partire da",
@@ -1753,7 +1753,7 @@
    "circuit": "Cremona",
    "date_start": "2027-06-27",
    "date_end": "2027-06-27",
-   "event_type": "prove",
+   "event_type": null,
    "prices": [
     {
      "label": "a partire da",
@@ -1775,7 +1775,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 399
+     "amount_eur": 399.0
     }
    ],
    "availability": "disponibile",
@@ -1789,7 +1789,7 @@
    "circuit": "Mugello",
    "date_start": "2027-06-28",
    "date_end": "2027-06-28",
-   "event_type": "prove",
+   "event_type": null,
    "prices": [
     {
      "label": "a partire da",
@@ -1811,7 +1811,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 249
+     "amount_eur": 249.0
     }
    ],
    "availability": "disponibile",
@@ -1829,7 +1829,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 359
+     "amount_eur": 359.0
     }
    ],
    "availability": "disponibile",
@@ -1847,7 +1847,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 295
+     "amount_eur": 295.0
     }
    ],
    "availability": "disponibile",
@@ -1865,7 +1865,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 185
+     "amount_eur": 185.0
     }
    ],
    "availability": "disponibile",
@@ -1879,7 +1879,7 @@
    "circuit": "Misano",
    "date_start": "2027-07-08",
    "date_end": "2027-07-08",
-   "event_type": "prove",
+   "event_type": null,
    "prices": [
     {
      "label": "a partire da",
@@ -1901,7 +1901,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 249
+     "amount_eur": 249.0
     }
    ],
    "availability": "disponibile",
@@ -1945,7 +1945,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 171
+     "amount_eur": 171.0
     }
    ],
    "availability": "disponibile",
@@ -1959,7 +1959,7 @@
    "circuit": "Mugello",
    "date_start": "2027-07-12",
    "date_end": "2027-07-12",
-   "event_type": "prove",
+   "event_type": null,
    "prices": [
     {
      "label": "a partire da",
@@ -2077,7 +2077,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 720
+     "amount_eur": 720.0
     }
    ],
    "availability": "disponibile",
@@ -2095,7 +2095,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 450
+     "amount_eur": 450.0
     }
    ],
    "availability": "esaurito",
@@ -2145,7 +2145,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 399
+     "amount_eur": 399.0
     }
    ],
    "availability": "disponibile",
@@ -2163,7 +2163,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 599
+     "amount_eur": 599.0
     }
    ],
    "availability": "esaurito",
@@ -2181,7 +2181,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 539
+     "amount_eur": 539.0
     }
    ],
    "availability": "disponibile",
@@ -2199,7 +2199,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 185
+     "amount_eur": 185.0
     }
    ],
    "availability": "disponibile",
@@ -2217,7 +2217,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 171
+     "amount_eur": 171.0
     }
    ],
    "availability": "disponibile",
@@ -2235,7 +2235,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 310
+     "amount_eur": 310.0
     }
    ],
    "availability": "disponibile",
@@ -2253,7 +2253,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 199
+     "amount_eur": 199.0
     }
    ],
    "availability": "disponibile",
@@ -2303,7 +2303,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 255
+     "amount_eur": 255.0
     }
    ],
    "availability": "disponibile",
@@ -2353,7 +2353,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 469
+     "amount_eur": 469.0
     }
    ],
    "availability": "disponibile",
@@ -2367,7 +2367,7 @@
    "circuit": "Mugello",
    "date_start": "2027-08-23",
    "date_end": "2027-08-23",
-   "event_type": "prove",
+   "event_type": null,
    "prices": [
     {
      "label": "a partire da",
@@ -2481,7 +2481,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 329
+     "amount_eur": 329.0
     }
    ],
    "availability": "disponibile",
@@ -2499,7 +2499,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 399
+     "amount_eur": 399.0
     }
    ],
    "availability": "disponibile",
@@ -2517,7 +2517,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 475
+     "amount_eur": 475.0
     }
    ],
    "availability": "disponibile",
@@ -2557,7 +2557,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 539
+     "amount_eur": 539.0
     }
    ],
    "availability": "disponibile",
@@ -2677,7 +2677,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 171
+     "amount_eur": 171.0
     }
    ],
    "availability": "disponibile",
@@ -2691,7 +2691,7 @@
    "circuit": "Mugello",
    "date_start": "2027-09-13",
    "date_end": "2027-09-13",
-   "event_type": "prove",
+   "event_type": null,
    "prices": [
     {
      "label": "a partire da",
@@ -2729,7 +2729,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 170
+     "amount_eur": 170.0
     }
    ],
    "availability": "disponibile",
@@ -2763,7 +2763,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 310
+     "amount_eur": 310.0
     }
    ],
    "availability": "disponibile",
@@ -2777,7 +2777,7 @@
    "circuit": "Cremona",
    "date_start": "2027-09-17",
    "date_end": "2027-09-17",
-   "event_type": "prove",
+   "event_type": null,
    "prices": [
     {
      "label": "a partire da",
@@ -2795,7 +2795,7 @@
    "circuit": "Cremona",
    "date_start": "2027-09-17",
    "date_end": "2027-09-18",
-   "event_type": "prove",
+   "event_type": null,
    "prices": [
     {
      "label": "a partire da",
@@ -2813,7 +2813,7 @@
    "circuit": "Cremona",
    "date_start": "2027-09-18",
    "date_end": "2027-09-18",
-   "event_type": "prove",
+   "event_type": null,
    "prices": [
     {
      "label": "a partire da",
@@ -2851,7 +2851,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 285
+     "amount_eur": 285.0
     }
    ],
    "availability": "disponibile",
@@ -2865,7 +2865,7 @@
    "circuit": "Misano",
    "date_start": "2027-09-25",
    "date_end": "2027-09-25",
-   "event_type": "prove",
+   "event_type": null,
    "prices": [],
    "availability": "disponibile",
    "url": "https://www.rossocorsaonline.com/prove/detail/409",
@@ -3024,7 +3024,7 @@
    "circuit": "Mugello",
    "date_start": "2027-10-04",
    "date_end": "2027-10-04",
-   "event_type": "prove",
+   "event_type": null,
    "prices": [
     {
      "label": "a partire da",
@@ -3134,7 +3134,7 @@
    "circuit": "Misano",
    "date_start": "2027-10-16",
    "date_end": "2027-10-16",
-   "event_type": "prove",
+   "event_type": null,
    "prices": [],
    "availability": "disponibile",
    "url": "https://www.rossocorsaonline.com/prove/detail/410",
@@ -3237,7 +3237,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 530
+     "amount_eur": 530.0
     }
    ],
    "availability": "disponibile",
@@ -3255,7 +3255,7 @@
    "prices": [
     {
      "label": "",
-     "amount_eur": 485
+     "amount_eur": 485.0
     }
    ],
    "availability": "disponibile",
