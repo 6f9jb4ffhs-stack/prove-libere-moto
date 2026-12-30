@@ -119,6 +119,7 @@ CIRCUIT_NAMES = {
     "Misano World Circuit": "Misano",
     "Mugello Circuit": "Mugello",
     "Barcelona": "Barcellona",
+    "Cremona Circuit": "Cremona",
 }
 
 
